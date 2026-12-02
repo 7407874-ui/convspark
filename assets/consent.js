@@ -70,4 +70,28 @@
       window.dispatchEvent(new Event("convspark-consent-open"));
     }
   };
+
+  var BEACON = "https://static.cloudflareinsights.com/beacon.min.js";
+  var BEACON_TOKEN = "7c58ef6e6c9d43f58a180e02978b7d06";
+
+  function productionHost() {
+    var host = String(location.hostname || "").toLowerCase();
+    return host === "convspark.com" || host === "www.convspark.com";
+  }
+
+  function loadAnalytics() {
+    if (!productionHost()) return;
+    if (!window.convsparkConsent.has("analytics")) return;
+    if (document.querySelector("script[data-cf-beacon]")) return;
+    var script = document.createElement("script");
+    script.src = BEACON;
+    script.defer = true;
+    script.setAttribute("data-cf-beacon", "{\"token\":\"" + BEACON_TOKEN + "\"}");
+    document.head.appendChild(script);
+  }
+
+  loadAnalytics();
+  window.convsparkConsent.onChange(function (state) {
+    if (state && state.analytics === true) loadAnalytics();
+  });
 })();

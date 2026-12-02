@@ -40,6 +40,7 @@ const chrome = spawn("google-chrome", [
   "--disable-gpu",
   "--no-sandbox",
   "--remote-debugging-port=9333",
+  "--host-resolver-rules=MAP convspark.com 127.0.0.1, MAP www.convspark.com 127.0.0.1",
   `--user-data-dir=/tmp/chrome-convspark-${process.pid}`,
   "about:blank"
 ], { stdio: "ignore" });
@@ -62,8 +63,12 @@ await new Promise((resolve, reject) => {
 });
 let nextId = 0;
 const pending = new Map();
+const requestedUrls = [];
 ws.addEventListener("message", (event) => {
   const message = JSON.parse(event.data);
+  if (message.method === "Network.requestWillBeSent" && message.params?.request?.url) {
+    requestedUrls.push(message.params.request.url);
+  }
   if (message.id && pending.has(message.id)) {
     const { resolve, reject } = pending.get(message.id);
     pending.delete(message.id);
@@ -83,6 +88,7 @@ const { targetId } = await send("Target.createTarget", { url: "about:blank" });
 const { sessionId } = await send("Target.attachToTarget", { targetId, flatten: true });
 await send("Page.enable", {}, sessionId);
 await send("Runtime.enable", {}, sessionId);
+await send("Network.enable", {}, sessionId);
 
 async function evaluate(expression) {
   for (let attempt = 0; attempt < 6; attempt++) {
@@ -618,6 +624,50 @@ await check("Swedish browser sees the language suggestion", async () => {
   const text = await evaluate("document.getElementById('suggest-text').textContent");
   const visible = await evaluate("document.getElementById('suggest').hidden === false");
   assert(visible === true && text.includes("Sverige"), text || "banner hidden");
+});
+
+await check("analytics beacon waits for consent on the production host", async () => {
+  const beacon = "https://static.cloudflareinsights.com/beacon.min.js";
+  async function seen() {
+    return requestedUrls.filter((url) => url.includes("cloudflareinsights.com"));
+  }
+  requestedUrls.length = 0;
+  await go(`http://127.0.0.1:${port}/en/`);
+  await evaluate("localStorage.clear()");
+  requestedUrls.length = 0;
+  await go(`http://127.0.0.1:${port}/en/`);
+  await delay(400);
+  assert((await seen()).length === 0, `beacon on localhost before consent ${(await seen()).join(" ")}`);
+  await evaluate("document.getElementById('consent-accept').click()");
+  await delay(400);
+  assert((await seen()).length === 0, `beacon on localhost after consent ${(await seen()).join(" ")}`);
+
+  requestedUrls.length = 0;
+  await go(`http://convspark.com:${port}/en/`);
+  await evaluate("localStorage.clear()");
+  requestedUrls.length = 0;
+  await go(`http://convspark.com:${port}/en/`);
+  await delay(500);
+  assert((await seen()).length === 0, `beacon before consent ${(await seen()).join(" ")}`);
+  const necessary = await evaluate(`(() => {
+    document.getElementById("consent-necessary").click();
+    return document.querySelector("script[data-cf-beacon]") ? "loaded" : "absent";
+  })()`);
+  await delay(400);
+  assert(necessary === "absent", necessary);
+  assert((await seen()).length === 0, `beacon after necessary only ${(await seen()).join(" ")}`);
+  await evaluate("localStorage.clear(); location.reload()");
+  await delay(600);
+  requestedUrls.length = 0;
+  await go(`http://convspark.com:${port}/en/`);
+  await delay(400);
+  assert((await seen()).length === 0, `beacon before accept ${(await seen()).join(" ")}`);
+  await evaluate("document.getElementById('consent-accept').click()");
+  await delay(800);
+  const hits = await seen();
+  assert(hits.some((url) => url.startsWith(beacon)), hits.join(" ") || "no beacon request");
+  const markup = await evaluate("document.querySelector('script[data-cf-beacon]') && document.querySelector('script[data-cf-beacon]').getAttribute('data-cf-beacon')");
+  assert(markup && markup.includes("7c58ef6e6c9d43f58a180e02978b7d06"), markup || "missing beacon tag");
 });
 
 await check("missing page uses 404", async () => {

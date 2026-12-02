@@ -37,7 +37,7 @@ test("internal links resolve and scripts stay local", () => {
   for (const file of htmlFiles) {
     if (file.endsWith(`${join(root, "404.html")}`)) continue;
     const html = readFileSync(file, "utf8");
-    if (/adsbygoogle|googlesyndication|google-analytics|gtag\(/.test(html)) {
+    if (/adsbygoogle|googlesyndication|google-analytics|gtag\(|cloudflareinsights|beacon\.min\.js/.test(html)) {
       externalScripts.push(rel(file));
     }
     for (const match of html.matchAll(/\s(?:href|src)="([^"]+)"/g)) {
