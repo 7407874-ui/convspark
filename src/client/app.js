@@ -182,10 +182,14 @@ function initConsent() {
 }
 
 function initAds() {
-  if (!window.CONVSPARK || window.CONVSPARK.ADS_ENABLED !== true) return;
+  const allowed = window.CONVSPARK && window.CONVSPARK.ADS_ENABLED === true
+    && window.convsparkConsent && window.convsparkConsent.has("ads");
   document.querySelectorAll("[data-ad-slot]").forEach((slot) => {
-    slot.hidden = false;
+    slot.hidden = !allowed;
   });
+  if (!window.convsparkConsent || window.convsparkConsent.__adsBound) return;
+  window.convsparkConsent.__adsBound = true;
+  window.convsparkConsent.onChange(initAds);
 }
 
 function parseNumber(raw) {

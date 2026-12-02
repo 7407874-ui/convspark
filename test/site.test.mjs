@@ -111,5 +111,9 @@ test("hreflang, canonical and sitemap stay consistent", () => {
   assert.equal(existsSync(join(root, "de", "datenschutz", "index.html")), false);
   assert.match(readFileSync(join(root, "de", "index.html"), "utf8"), /href="\.\.\/en\/privacy\/"/);
   assert.equal(existsSync(join(root, "ads.txt")), false);
+  assert.equal(svPolicy.includes("data-ad-slot"), false);
+  assert.equal(enPolicy.includes("data-ad-slot"), false);
+  assert.equal(readFileSync(join(root, "en", "cm-to-inches", "index.html"), "utf8").includes("ad-side"), false);
+  assert.equal(readFileSync(join(root, "en", "cm-to-inches", "index.html"), "utf8").includes("ad-top"), false);
   assert.match(readFileSync(join(root, "en-GB", "litres-to-gallons", "index.html"), "utf8"), /litre/);
 });

@@ -26,37 +26,17 @@ Kända faktorer som testerna låser: 1 tum = 2,54 cm, 0 °C = 32 °F, 1 mile = 1
 
 ## Annonser senare
 
-Annonsytorna är avstängda. Den enda flaggan finns i `assets/config.js`:
+Annonsytorna är avstängda. Flaggan i `assets/config.js` ska vara `ADS_ENABLED: false` tills ett riktigt AdSense-utgivar-id finns. Det finns ingen `ads.txt` och ingen annonstagg i repot. Lägg inte in en platshållare.
 
-```js
-window.CONVSPARK = { ADS_ENABLED: false };
-```
+Två ytor kan visas, båda i flödet, aldrig klistrade över innehållet: `mid` under omvandlaren och `bottom` efter frågorna. Integritetssidan har ingen yta. Etiketten är ”Annons” eller ”Ad”. Ytorna förblir dolda tills både flaggan är sann och besökaren har godkänt annonser i `window.convsparkConsent`.
 
-Sätt den till `true` och kör generatorn igen, så att `?v=` på skripten byts (GitHub Pages cachar filer). Ytorna har fasta min-höjder: topp 50 px på mobil och 90 px på desktop, mitten 100 px (bara mobil), sidan 250 px (bara desktop) och botten 90 px. Etiketten är översatt (”Annons” / ”Ad”). Inga popup-annonser, inga helsidesannonser och inga klistrade lager.
+När det riktiga id:t finns, i den här ordningen:
 
-Lägg inte in ett annonsnätverk förrän besökaren har sagt ja. Sidan exponerar `window.convsparkConsent`:
+1. Skapa `ads.txt` i roten med en rad, där `pub-XXXX` byts mot det riktiga id:t: `google.com, pub-XXXX, DIRECT, f08c47fec0942fa0`
+2. Ladda AdSense-skriptet bara efter `convsparkConsent.has("ads")`, och bara om flaggan är sann. Ingen Google-certifierad CMP-snippet ska läggas in förrän den koden har lämnats över.
+3. Kör generatorn så att cache-nyckeln byts.
 
-```html
-<script src="assets/consent.js"></script>
-<script>
-  function loadAds() {
-    if (!window.CONVSPARK || window.CONVSPARK.ADS_ENABLED !== true) return;
-    if (!window.convsparkConsent.has("ads")) return;
-    var slot = document.querySelector('[data-ad-frame="top"]');
-    var script = document.createElement("script");
-    script.src = "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXX";
-    script.async = true;
-    script.crossOrigin = "anonymous";
-    document.head.appendChild(script);
-  }
-  loadAds();
-  window.convsparkConsent.onChange(function (state) {
-    if (state.ads) loadAds();
-  });
-</script>
-```
-
-Byt ut exemplet mot nätverkets riktiga kod och lägg själva annonsmärkningen inuti `[data-ad-frame="top"]`, `"mid"`, `"side"` och `"bottom"`. Ingenting av det ska in i repot förrän det är dags. Sidan sätter inga cookies idag.
+Gör inte steg 1 eller 2 med ett påhittat id.
 
 ## Domänen convspark.com
 

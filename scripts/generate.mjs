@@ -273,7 +273,6 @@ ${jsonScript(jsonld)}
 <div class="wrap">
 ${notices(ui)}
 ${header(path, ui, links, lang, search)}
-${ad(ui.adLabel, "top", "ad-top")}
 <main id="content">
 ${main}
 </main>
@@ -452,7 +451,7 @@ for (const lang of LANGS) {
       <section class="home-categories"><h2>${esc(ui.categoriesHeading)}</h2><div class="cards">${cards}</div></section>
       <section class="home-popular"><h2>${esc(ui.popularHeading)}</h2><div class="pills">${popular}</div></section>
       ${ad(ui.adLabel, "bottom", "ad-bottom")}
-    </div><aside class="sidebar">${ad(ui.adLabel, "side", "ad-side")}</aside></div>`;
+    </div></div>`;
   renderPage({
     file: `${lang}/index.html`,
     path,
@@ -481,8 +480,7 @@ for (const lang of LANGS) {
     ])]),
     main: `${crumbs(aboutPath, ui, [{ label: ui.homeName, path }, { label: ui.aboutName, path: aboutPath }])}
       <h1>${esc(ui.aboutTitle)}</h1>
-      ${ui.aboutParas.map((para) => `<p>${esc(para)}</p>`).join("")}
-      ${ad(ui.adLabel, "bottom", "ad-bottom")}`
+      ${ui.aboutParas.map((para) => `<p>${esc(para)}</p>`).join("")}`
   });
 
   if (PRIVACY_LANGS.includes(lang)) {
@@ -527,7 +525,7 @@ for (const lang of LANGS) {
         ${ad(ui.adLabel, "mid", "ad-mid")}
         ${tableHtml(fallback.from, fallback.to, lang, ui)}
         ${ad(ui.adLabel, "bottom", "ad-bottom")}
-      </div><aside class="sidebar">${ad(ui.adLabel, "side", "ad-side")}${relatedHtml(category.id, lang, "")}</aside></div>`;
+      </div><aside class="sidebar">${relatedHtml(category.id, lang, "")}</aside></div>`;
     renderPage({
       file: `${lang}/${row.slug}/index.html`,
       path: catPath,
@@ -583,7 +581,7 @@ for (const pair of PAIRS) {
           <article><h3>${esc(question2)}</h3><p>${esc(answer2)}</p></article>
         </section>
         ${ad(ui.adLabel, "bottom", "ad-bottom")}
-      </div><aside class="sidebar">${ad(ui.adLabel, "side", "ad-side")}${relatedHtml(pair.category, lang, slug)}</aside></div>`;
+      </div><aside class="sidebar">${relatedHtml(pair.category, lang, slug)}</aside></div>`;
     renderPage({
       file: `${lang}/${slug}/index.html`,
       path,

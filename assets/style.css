@@ -398,6 +398,7 @@ caption { text-align: start; font-weight: 650; margin-bottom: 0.4rem; }
   cursor: pointer;
 }
 .ad-slot {
+  position: static;
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -410,10 +411,8 @@ caption { text-align: start; font-weight: 650; margin-bottom: 0.4rem; }
   margin: 0 0 1rem;
 }
 .ad-label { margin: 0; font-size: 0.75rem; letter-spacing: 0.06em; text-transform: uppercase; }
-.ad-top { min-height: 50px; }
 .ad-mid { min-height: 100px; }
 .ad-bottom { min-height: 90px; }
-.ad-side { min-height: 250px; }
 .ad-slot[hidden] { display: none !important; }
 
 @media (min-width: 800px) {
@@ -423,12 +422,7 @@ caption { text-align: start; font-weight: 650; margin-bottom: 0.4rem; }
 }
 @media (min-width: 960px) {
   .layout { grid-template-columns: minmax(0, 1fr) 300px; align-items: start; }
-  .ad-top { min-height: 90px; }
-  .ad-mid { display: none !important; }
   .cards { grid-template-columns: repeat(4, 1fr); }
-}
-@media (max-width: 959.98px) {
-  .ad-side { display: none !important; }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {

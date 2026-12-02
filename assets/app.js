@@ -1,5 +1,5 @@
-import { convert, describeConversion, formatNumber, tidy } from "./convert.js?v=e389a4e7ac";
-import { rankItems } from "./search.js?v=e389a4e7ac";
+import { convert, describeConversion, formatNumber, tidy } from "./convert.js?v=515fda8449";
+import { rankItems } from "./search.js?v=515fda8449";
 
 const root = document.body.dataset.root || "";
 const pageLang = document.documentElement.dataset.lang || "";
@@ -182,10 +182,14 @@ function initConsent() {
 }
 
 function initAds() {
-  if (!window.CONVSPARK || window.CONVSPARK.ADS_ENABLED !== true) return;
+  const allowed = window.CONVSPARK && window.CONVSPARK.ADS_ENABLED === true
+    && window.convsparkConsent && window.convsparkConsent.has("ads");
   document.querySelectorAll("[data-ad-slot]").forEach((slot) => {
-    slot.hidden = false;
+    slot.hidden = !allowed;
   });
+  if (!window.convsparkConsent || window.convsparkConsent.__adsBound) return;
+  window.convsparkConsent.__adsBound = true;
+  window.convsparkConsent.onChange(initAds);
 }
 
 function parseNumber(raw) {
