@@ -5,6 +5,25 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Page not found – ConvSpark</title>
 <meta name="robots" content="noindex">
+<meta id="theme-color" name="theme-color" content="#f3efe6">
+<meta id="color-scheme" name="color-scheme" content="light dark">
+<script>
+(function () {
+  var mode = "auto";
+  try {
+    var stored = localStorage.getItem("convspark.theme");
+    if (stored === "light" || stored === "dark" || stored === "auto") mode = stored;
+  } catch (e) {}
+  var root = document.documentElement;
+  root.setAttribute("data-theme", mode);
+  var dark = mode === "dark" || (mode !== "light" && window.matchMedia("(prefers-color-scheme: dark)").matches);
+  root.style.colorScheme = dark ? "dark" : "light";
+  var theme = document.getElementById("theme-color");
+  if (theme) theme.setAttribute("content", dark ? "#141311" : "#f3efe6");
+  var scheme = document.getElementById("color-scheme");
+  if (scheme) scheme.setAttribute("content", mode === "auto" ? "light dark" : (dark ? "dark" : "light"));
+})();
+</script>
 <script>
 (function () {
   var path = location.pathname;
@@ -12,7 +31,7 @@
   var index = path.indexOf(marker);
   var root = index !== -1 ? path.slice(0, index + marker.length) : "/";
   document.write('<link rel="icon" href="' + root + 'assets/favicon.svg">');
-  document.write('<link rel="stylesheet" href="' + root + 'assets/style.css?v=6cfedfd9dc">');
+  document.write('<link rel="stylesheet" href="' + root + 'assets/style.css?v=1ad69df0dc">');
   window.__ROOT = root;
 })();
 </script>

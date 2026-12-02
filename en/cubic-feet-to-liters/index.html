@@ -3,6 +3,25 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta id="theme-color" name="theme-color" content="#f3efe6">
+<meta id="color-scheme" name="color-scheme" content="light dark">
+<script>
+(function () {
+  var mode = "auto";
+  try {
+    var stored = localStorage.getItem("convspark.theme");
+    if (stored === "light" || stored === "dark" || stored === "auto") mode = stored;
+  } catch (e) {}
+  var root = document.documentElement;
+  root.setAttribute("data-theme", mode);
+  var dark = mode === "dark" || (mode !== "light" && window.matchMedia("(prefers-color-scheme: dark)").matches);
+  root.style.colorScheme = dark ? "dark" : "light";
+  var theme = document.getElementById("theme-color");
+  if (theme) theme.setAttribute("content", dark ? "#141311" : "#f3efe6");
+  var scheme = document.getElementById("color-scheme");
+  if (scheme) scheme.setAttribute("content", mode === "auto" ? "light dark" : (dark ? "dark" : "light"));
+})();
+</script>
 <title>cubic foot to liter – ConvSpark</title>
 <meta name="description" content="Convert cubic foot to liter. 1 cubic foot = 28.31684659 liter.">
 <meta name="robots" content="index,follow">
@@ -19,11 +38,9 @@
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="cubic foot to liter – ConvSpark">
 <meta name="twitter:description" content="Convert cubic foot to liter. 1 cubic foot = 28.31684659 liter.">
-<meta name="theme-color" content="#f3efe6" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#141311" media="(prefers-color-scheme: dark)">
-<link rel="icon" href="../../assets/favicon.svg?v=6cfedfd9dc" type="image/svg+xml">
+<link rel="icon" href="../../assets/favicon.svg?v=1ad69df0dc" type="image/svg+xml">
 <link rel="manifest" href="../../manifest.webmanifest">
-<link rel="stylesheet" href="../../assets/style.css?v=6cfedfd9dc">
+<link rel="stylesheet" href="../../assets/style.css?v=1ad69df0dc">
 <script>try{if(localStorage.getItem("convspark.consent"))document.documentElement.classList.add("consent-known");}catch(e){}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://convspark.com/en/"},{"@type":"ListItem","position":2,"name":"Volume","item":"https://convspark.com/en/volume/"},{"@type":"ListItem","position":3,"name":"cubic foot to liter","item":"https://convspark.com/en/cubic-feet-to-liters/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How many liter are in 1 cubic foot?","acceptedAnswer":{"@type":"Answer","text":"1 cubic foot equals 28.31684659 liter."}},{"@type":"Question","name":"How do I convert cubic foot to liter?","acceptedAnswer":{"@type":"Answer","text":"Use l = ft³ × 28.31684659. Type a value and the result updates as you write."}}]}]}</script>
 </head>
@@ -65,6 +82,18 @@
         <input id="q" name="q" type="search" autocomplete="off" placeholder="Search, for example cm to inches" aria-autocomplete="list" aria-controls="search-results" aria-expanded="false" data-empty="No matches.">
         <ul id="search-results" class="search-results" role="listbox" hidden></ul>
       </form>
+      <div class="theme">
+        <button type="button" class="theme-btn" id="theme-button" aria-haspopup="menu" aria-expanded="false" aria-controls="theme-menu" aria-label="Color theme: Auto" data-label-group="Color theme" data-label-auto="Auto" data-label-light="Light" data-label-dark="Dark">
+          <svg class="theme-icon theme-icon-auto" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 0 0 16z" fill="currentColor" stroke="none"/></svg>
+          <svg class="theme-icon theme-icon-light" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4 12H2M22 12h-2M5 5l1.5 1.5M17.5 17.5L19 19M19 5l-1.5 1.5M6.5 17.5L5 19"/></svg>
+          <svg class="theme-icon theme-icon-dark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 14.5A8.5 8.5 0 0 1 9.5 3 7 7 0 1 0 21 14.5z"/></svg>
+        </button>
+        <ul id="theme-menu" class="menu" role="menu" hidden>
+          <li role="none"><button type="button" role="menuitemradio" data-theme-choice="auto" aria-checked="true">Auto</button></li>
+          <li role="none"><button type="button" role="menuitemradio" data-theme-choice="light" aria-checked="false">Light</button></li>
+          <li role="none"><button type="button" role="menuitemradio" data-theme-choice="dark" aria-checked="false">Dark</button></li>
+        </ul>
+      </div>
       <nav class="lang" aria-label="Language">
         <button type="button" class="lang-btn" data-lang-button aria-expanded="false" aria-controls="lang-menu">
           <img class="flag" src="../../assets/flags/en.svg" alt="" width="20" height="14">
@@ -121,9 +150,9 @@
       <p>ConvSpark runs entirely in your browser.</p>
     </footer>
 </div>
-<script src="../../assets/config.js?v=6cfedfd9dc"></script>
-<script src="../../assets/consent.js?v=6cfedfd9dc"></script>
-<script src="../../assets/suggest.js?v=6cfedfd9dc"></script>
-<script type="module" src="../../assets/app.js?v=6cfedfd9dc"></script>
+<script src="../../assets/config.js?v=1ad69df0dc"></script>
+<script src="../../assets/consent.js?v=1ad69df0dc"></script>
+<script src="../../assets/suggest.js?v=1ad69df0dc"></script>
+<script type="module" src="../../assets/app.js?v=1ad69df0dc"></script>
 </body>
 </html>

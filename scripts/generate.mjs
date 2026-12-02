@@ -121,6 +121,42 @@ function langLinks(path, links, current) {
     return `<li><a href="${esc(href)}" hreflang="${esc(UI[lang].html)}" lang="${esc(UI[lang].html)}" data-lang="${lang}"${currentAttr}><img class="flag" src="${esc(rel(path, `assets/flags/${lang}.svg`))}" alt="" width="20" height="14">${esc(UI[lang].name)}</a></li>`;
   }).join("");
 }
+const themeBoot = `<meta id="theme-color" name="theme-color" content="#f3efe6">
+<meta id="color-scheme" name="color-scheme" content="light dark">
+<script>
+(function () {
+  var mode = "auto";
+  try {
+    var stored = localStorage.getItem("convspark.theme");
+    if (stored === "light" || stored === "dark" || stored === "auto") mode = stored;
+  } catch (e) {}
+  var root = document.documentElement;
+  root.setAttribute("data-theme", mode);
+  var dark = mode === "dark" || (mode !== "light" && window.matchMedia("(prefers-color-scheme: dark)").matches);
+  root.style.colorScheme = dark ? "dark" : "light";
+  var theme = document.getElementById("theme-color");
+  if (theme) theme.setAttribute("content", dark ? "#141311" : "#f3efe6");
+  var scheme = document.getElementById("color-scheme");
+  if (scheme) scheme.setAttribute("content", mode === "auto" ? "light dark" : (dark ? "dark" : "light"));
+})();
+</script>`;
+
+function themeControl(ui) {
+  const icon = (cls, body) => `<svg class="theme-icon ${cls}" viewBox="0 0 24 24" aria-hidden="true" focusable="false">${body}</svg>`;
+  return `<div class="theme">
+        <button type="button" class="theme-btn" id="theme-button" aria-haspopup="menu" aria-expanded="false" aria-controls="theme-menu" aria-label="${esc(ui.themeGroup)}: ${esc(ui.themeAuto)}" data-label-group="${esc(ui.themeGroup)}" data-label-auto="${esc(ui.themeAuto)}" data-label-light="${esc(ui.themeLight)}" data-label-dark="${esc(ui.themeDark)}">
+          ${icon("theme-icon-auto", '<circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 0 0 16z" fill="currentColor" stroke="none"/>')}
+          ${icon("theme-icon-light", '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4 12H2M22 12h-2M5 5l1.5 1.5M17.5 17.5L19 19M19 5l-1.5 1.5M6.5 17.5L5 19"/>')}
+          ${icon("theme-icon-dark", '<path d="M21 14.5A8.5 8.5 0 0 1 9.5 3 7 7 0 1 0 21 14.5z"/>')}
+        </button>
+        <ul id="theme-menu" class="menu" role="menu" hidden>
+          <li role="none"><button type="button" role="menuitemradio" data-theme-choice="auto" aria-checked="true">${esc(ui.themeAuto)}</button></li>
+          <li role="none"><button type="button" role="menuitemradio" data-theme-choice="light" aria-checked="false">${esc(ui.themeLight)}</button></li>
+          <li role="none"><button type="button" role="menuitemradio" data-theme-choice="dark" aria-checked="false">${esc(ui.themeDark)}</button></li>
+        </ul>
+      </div>`;
+}
+
 function header(path, ui, links, current, withSearch) {
   const home = rel(path, `${current}/`);
   const search = withSearch ? `<form class="search" role="search" action="${esc(home)}" method="get">
@@ -131,6 +167,7 @@ function header(path, ui, links, current, withSearch) {
   return `<header class="top">
       <a class="brand" href="${esc(home)}">${LOGO}<span>ConvSpark</span></a>
       ${search}
+      ${themeControl(ui)}
       <nav class="lang" aria-label="${esc(ui.langLabel)}">
         <button type="button" class="lang-btn" data-lang-button aria-expanded="false" aria-controls="lang-menu">
           <img class="flag" src="${esc(rel(path, `assets/flags/${current}.svg`))}" alt="" width="20" height="14">
@@ -188,6 +225,7 @@ function documentHtml({ path, lang, title, description, links, jsonld, main, sea
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+${themeBoot}
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(description)}">
 <meta name="robots" content="${robots}">
@@ -202,8 +240,6 @@ ${alternateTags(links)}
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="${esc(title)}">
 <meta name="twitter:description" content="${esc(description)}">
-<meta name="theme-color" content="#f3efe6" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#141311" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="${esc(asset(path, "favicon.svg"))}" type="image/svg+xml">
 <link rel="manifest" href="${esc(rel(path, "manifest.webmanifest"))}">
 <link rel="stylesheet" href="${esc(asset(path, "style.css"))}">
@@ -615,6 +651,7 @@ write("404.html", `<!DOCTYPE html>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(UI.en.notFoundTitle)} – ConvSpark</title>
 <meta name="robots" content="noindex">
+${themeBoot}
 <script>
 (function () {
   var path = location.pathname;

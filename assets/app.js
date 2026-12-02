@@ -1,5 +1,5 @@
-import { convert, describeConversion, formatNumber, tidy } from "./convert.js?v=6cfedfd9dc";
-import { rankItems } from "./search.js?v=6cfedfd9dc";
+import { convert, describeConversion, formatNumber, tidy } from "./convert.js?v=1ad69df0dc";
+import { rankItems } from "./search.js?v=1ad69df0dc";
 
 const root = document.body.dataset.root || "";
 const pageLang = document.documentElement.dataset.lang || "";
@@ -47,6 +47,10 @@ function initLangMenu() {
     button.setAttribute("aria-expanded", "false");
   }
   function open() {
+    const themeMenu = document.getElementById("theme-menu");
+    if (themeMenu) themeMenu.hidden = true;
+    const themeButton = document.getElementById("theme-button");
+    if (themeButton) themeButton.setAttribute("aria-expanded", "false");
     menu.hidden = false;
     button.setAttribute("aria-expanded", "true");
   }
@@ -405,6 +409,76 @@ document.querySelectorAll("a[data-lang]").forEach((link) => {
   link.addEventListener("click", () => saveLangChoice(link.dataset.lang, "manual"));
 });
 
+function resolvedDark(mode) {
+  return mode === "dark" || (mode !== "light" && window.matchMedia("(prefers-color-scheme: dark)").matches);
+}
+
+function applyTheme(mode, persist) {
+  if (mode !== "light" && mode !== "dark") mode = "auto";
+  const rootEl = document.documentElement;
+  rootEl.setAttribute("data-theme", mode);
+  const dark = resolvedDark(mode);
+  rootEl.style.colorScheme = dark ? "dark" : "light";
+  const themeMeta = document.getElementById("theme-color");
+  if (themeMeta) themeMeta.setAttribute("content", dark ? "#141311" : "#f3efe6");
+  const schemeMeta = document.getElementById("color-scheme");
+  if (schemeMeta) schemeMeta.setAttribute("content", mode === "auto" ? "light dark" : (dark ? "dark" : "light"));
+  if (persist) {
+    try { localStorage.setItem("convspark.theme", mode); } catch (error) {}
+  }
+  const button = document.getElementById("theme-button");
+  if (button) {
+    const names = { auto: button.dataset.labelAuto, light: button.dataset.labelLight, dark: button.dataset.labelDark };
+    button.setAttribute("aria-label", `${button.dataset.labelGroup}: ${names[mode]}`);
+  }
+  document.querySelectorAll("[data-theme-choice]").forEach((item) => {
+    item.setAttribute("aria-checked", item.dataset.themeChoice === mode ? "true" : "false");
+  });
+}
+
+function initTheme() {
+  const button = document.getElementById("theme-button");
+  const menu = document.getElementById("theme-menu");
+  if (!button || !menu) return;
+  applyTheme(document.documentElement.getAttribute("data-theme") || "auto", false);
+  function close() {
+    menu.hidden = true;
+    button.setAttribute("aria-expanded", "false");
+  }
+  function open() {
+    const langMenu = document.getElementById("lang-menu");
+    const langButton = document.querySelector("[data-lang-button]");
+    if (langMenu) langMenu.hidden = true;
+    if (langButton) langButton.setAttribute("aria-expanded", "false");
+    menu.hidden = false;
+    button.setAttribute("aria-expanded", "true");
+  }
+  button.addEventListener("click", () => {
+    if (menu.hidden) open();
+    else close();
+  });
+  menu.querySelectorAll("[data-theme-choice]").forEach((item) => {
+    item.addEventListener("click", () => {
+      applyTheme(item.dataset.themeChoice, true);
+      close();
+      button.focus();
+    });
+  });
+  document.addEventListener("click", (event) => {
+    if (!button.contains(event.target) && !menu.contains(event.target)) close();
+  });
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape") close();
+  });
+  const media = window.matchMedia("(prefers-color-scheme: dark)");
+  const onChange = () => {
+    if ((document.documentElement.getAttribute("data-theme") || "auto") === "auto") applyTheme("auto", false);
+  };
+  if (media.addEventListener) media.addEventListener("change", onChange);
+  else if (media.addListener) media.addListener(onChange);
+}
+
+initTheme();
 initLangMenu();
 initSuggest();
 initConsent();

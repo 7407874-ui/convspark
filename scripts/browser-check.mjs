@@ -259,6 +259,110 @@ await check("search under subdirectory and domain root", async () => {
   assert(swedishEmpty === "Inga träffar.", swedishEmpty);
 });
 
+function themeProbe(expression) {
+  return evaluate(`(() => {
+    const lum = (color) => {
+      const parts = (color.match(/[\\d.]+/g) || []).slice(0, 3).map(Number);
+      const lin = parts.map((v) => {
+        const c = v / 255;
+        return c <= 0.03928 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4;
+      });
+      return 0.2126 * lin[0] + 0.7152 * lin[1] + 0.0722 * lin[2];
+    };
+    const ratio = (fg, bg) => {
+      const a = lum(fg);
+      const b = lum(bg);
+      return (Math.max(a, b) + 0.05) / (Math.min(a, b) + 0.05);
+    };
+    const style = (sel) => getComputedStyle(document.querySelector(sel));
+    const body = style("body");
+    const card = document.querySelector(".card");
+    const cardStyle = card ? getComputedStyle(card) : null;
+    const cardText = card ? getComputedStyle(card.querySelector("span") || card) : null;
+    const input = style("#q");
+    const consent = style("#consent");
+    const ad = style(".ad-slot");
+    ${expression}
+  })()`);
+}
+
+await check("theme auto, light and dark", async () => {
+  for (const width of [375, 1280]) {
+    await setSize(width, width === 375 ? 812 : 800);
+    for (const base of ["", "/convspark"]) {
+      await evaluate("localStorage.removeItem('convspark.theme')");
+      await send("Emulation.setEmulatedMedia", { features: [{ name: "prefers-color-scheme", value: "dark" }] }, sessionId);
+      await go(`http://127.0.0.1:${port}${base}/sv/`);
+      const autoDark = await themeProbe(`return {
+        mode: document.documentElement.getAttribute("data-theme"),
+        scheme: getComputedStyle(document.documentElement).colorScheme,
+        theme: document.getElementById("theme-color").content,
+        bg: lum(body.backgroundColor),
+        text: ratio(body.color, body.backgroundColor),
+        card: cardStyle ? ratio(cardStyle.color, cardStyle.backgroundColor) : 0,
+        cardMuted: cardText ? ratio(cardText.color, cardStyle.backgroundColor) : 0,
+        field: ratio(input.color, input.backgroundColor),
+        consent: ratio(consent.color, consent.backgroundColor),
+        ad: ratio(ad.color, ad.backgroundColor),
+        label: document.getElementById("theme-button").getAttribute("aria-label")
+      };`);
+      assert(autoDark.mode === "auto", `${base} ${width} mode ${autoDark.mode}`);
+      assert(autoDark.scheme === "dark", `${base} ${width} scheme ${autoDark.scheme}`);
+      assert(autoDark.theme === "#141311", autoDark.theme);
+      assert(autoDark.bg < 0.2, `expected dark background ${autoDark.bg}`);
+      for (const key of ["text", "card", "cardMuted", "field", "consent", "ad"]) {
+        assert(autoDark[key] >= 4.5, `${base} ${width} ${key} contrast ${autoDark[key]}`);
+      }
+      assert(autoDark.label.includes("Färgläge") && autoDark.label.includes("Auto"), autoDark.label);
+      await evaluate(`document.querySelector('[data-theme-choice="light"]').click()`);
+      const forcedLight = await themeProbe(`return {
+        mode: document.documentElement.getAttribute("data-theme"),
+        scheme: getComputedStyle(document.documentElement).colorScheme,
+        theme: document.getElementById("theme-color").content,
+        bg: lum(body.backgroundColor),
+        saved: localStorage.getItem("convspark.theme"),
+        label: document.getElementById("theme-button").getAttribute("aria-label"),
+        text: ratio(body.color, body.backgroundColor)
+      };`);
+      assert(forcedLight.mode === "light" && forcedLight.saved === "light", JSON.stringify(forcedLight));
+      assert(forcedLight.scheme === "light" && forcedLight.theme === "#f3efe6", JSON.stringify(forcedLight));
+      assert(forcedLight.bg > 0.8 && forcedLight.text >= 4.5, JSON.stringify(forcedLight));
+      assert(forcedLight.label.includes("Ljust"), forcedLight.label);
+      await send("Emulation.setEmulatedMedia", { features: [{ name: "prefers-color-scheme", value: "light" }] }, sessionId);
+      await evaluate(`document.querySelector('[data-theme-choice="dark"]').click()`);
+      const forcedDark = await themeProbe(`return {
+        mode: document.documentElement.getAttribute("data-theme"),
+        scheme: getComputedStyle(document.documentElement).colorScheme,
+        theme: document.getElementById("theme-color").content,
+        bg: lum(body.backgroundColor),
+        saved: localStorage.getItem("convspark.theme")
+      };`);
+      assert(forcedDark.mode === "dark" && forcedDark.saved === "dark", JSON.stringify(forcedDark));
+      assert(forcedDark.scheme === "dark" && forcedDark.theme === "#141311", JSON.stringify(forcedDark));
+      assert(forcedDark.bg < 0.2, JSON.stringify(forcedDark));
+      await go(`http://127.0.0.1:${port}${base}/en/cm-to-inches/`);
+      const kept = await evaluate(`({
+        mode: document.documentElement.getAttribute("data-theme"),
+        label: document.getElementById("theme-button").getAttribute("aria-label"),
+        scheme: getComputedStyle(document.documentElement).colorScheme
+      })`);
+      assert(kept.mode === "dark" && kept.scheme === "dark", JSON.stringify(kept));
+      assert(kept.label.includes("Color theme") && kept.label.includes("Dark"), kept.label);
+      await evaluate(`document.querySelector('[data-theme-choice="auto"]').click()`);
+      await send("Emulation.setEmulatedMedia", { features: [{ name: "prefers-color-scheme", value: "light" }] }, sessionId);
+      await delay(100);
+      const backToLight = await evaluate(`({
+        mode: document.documentElement.getAttribute("data-theme"),
+        scheme: getComputedStyle(document.documentElement).colorScheme,
+        theme: document.getElementById("theme-color").content
+      })`);
+      assert(backToLight.mode === "auto" && backToLight.scheme === "light" && backToLight.theme === "#f3efe6", JSON.stringify(backToLight));
+    }
+  }
+  await evaluate("localStorage.removeItem('convspark.theme')");
+  await send("Emulation.setEmulatedMedia", { features: [{ name: "prefers-color-scheme", value: "light" }] }, sessionId);
+});
+
 await check("desktop pages", async () => {
   await setSize(1280, 800);
   for (const path of ["/en/", "/en/cm-to-inches/", "/sv/", "/sv/cm-till-tum/", "/sv/langd/"]) {
