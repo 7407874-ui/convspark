@@ -40,7 +40,7 @@ test("internal links resolve and scripts stay local", () => {
     }
     for (const match of html.matchAll(/\s(?:href|src)="([^"]+)"/g)) {
       const href = match[1];
-      if (href.startsWith("http://") || href.startsWith("https://") || href.startsWith("#") || href.startsWith("data:")) {
+      if (href.startsWith("mailto:") || href.startsWith("http://") || href.startsWith("https://") || href.startsWith("#") || href.startsWith("data:")) {
         if ((href.startsWith("http://") || href.startsWith("https://")) && /<script[^>]+src=/.test(match[0]) === false) {
           const script = new RegExp(`<script[^>]+src="${href.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}"`);
           if (script.test(html)) externalScripts.push(`${rel(file)} ${href}`);

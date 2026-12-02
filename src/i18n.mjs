@@ -12,7 +12,7 @@ const REQUIRED = [
   "fromLabel", "toLabel", "amountLabel", "resultLabel", "swapLabel",
   "decimalsLabel", "significantLabel", "digitsLabel", "copyLabel", "copiedLabel", "copyFail",
   "tableHeading", "formulaHeading", "relatedHeading", "aboutName", "aboutSlug", "privacyName", "privacySlug",
-  "cookieSettings", "footerNote", "adLabel", "homeName", "langLabel",
+  "cookieSettings", "footerNote", "reportLink", "reportSubject", "reportPrompt", "adLabel", "homeName", "langLabel",
   "consentTitle", "consentText", "consentAccept", "consentNecessary", "consentSettings", "consentSave",
   "consentNecessaryLabel", "consentNecessaryHelp", "consentAdsLabel", "consentAdsHelp",
   "consentAnalyticsLabel", "consentAnalyticsHelp", "notFoundTitle", "notFoundBody",

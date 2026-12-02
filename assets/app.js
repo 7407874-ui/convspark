@@ -1,5 +1,5 @@
-import { convert, describeConversion, formatNumber, tidy } from "./convert.js?v=1b3ad80e49";
-import { rankItems } from "./search.js?v=1b3ad80e49";
+import { convert, describeConversion, formatNumber, tidy } from "./convert.js?v=fe5aec4789";
+import { rankItems } from "./search.js?v=fe5aec4789";
 
 const root = document.body.dataset.root || "";
 const pageLang = document.documentElement.dataset.lang || "";
@@ -512,6 +512,21 @@ function initTheme() {
   watchPopover(button, menu);
 }
 
+function initReport() {
+  const link = document.getElementById("report-problem");
+  if (!link) return;
+  const subject = `${link.dataset.subject || ""}${document.title}`;
+  const body = [
+    link.dataset.prompt || "",
+    "",
+    `URL: ${location.href}`,
+    `Lang: ${document.documentElement.dataset.lang || ""}`,
+    `User-Agent: ${navigator.userAgent}`
+  ].join("\n");
+  link.href = `mailto:error@convspark.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+}
+
+initReport();
 initTheme();
 initLangMenu();
 initSuggest();

@@ -183,6 +183,7 @@ function footer(path, lang) {
       <nav aria-label="ConvSpark">
         <a href="${esc(rel(path, `${lang}/${ui.aboutSlug}/`))}">${esc(ui.aboutName)}</a>
         <a href="${esc(rel(path, `${lang}/${ui.privacySlug}/`))}">${esc(ui.privacyName)}</a>
+        <a id="report-problem" href="mailto:error@convspark.com" data-subject="${esc(ui.reportSubject)}" data-prompt="${esc(ui.reportPrompt)}">${esc(ui.reportLink)}</a>
         <button type="button" class="text-link" id="cookie-settings">${esc(ui.cookieSettings)}</button>
       </nav>
       <p>${esc(ui.footerNote)}</p>
@@ -645,7 +646,7 @@ write("manifest.webmanifest", JSON.stringify({
 
 const langList = LANGS.map((lang) => ({ id: lang, name: UI[lang].name }));
 write("404.html", `<!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -669,6 +670,18 @@ ${themeBoot}
   <h1>${esc(UI.en.notFoundTitle)}</h1>
   <p>${esc(UI.en.notFoundBody)}</p>
   <ul class="lang-list" id="missing-langs"></ul>
+  <footer class="footer">
+    <p><a id="report-problem" href="mailto:error@convspark.com" data-subject="Problem report convspark: " data-prompt="Please describe the problem. What happened, and what did you expect?">Report a problem</a></p>
+  </footer>
+  <script>
+  (function () {
+    var link = document.getElementById("report-problem");
+    if (!link) return;
+    var subject = (link.getAttribute("data-subject") || "") + document.title;
+    var body = (link.getAttribute("data-prompt") || "") + "\\n\\nURL: " + location.href + "\\nLang: " + (document.documentElement.getAttribute("data-lang") || "") + "\\nUser-Agent: " + navigator.userAgent;
+    link.href = "mailto:error@convspark.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+  })();
+  </script>
   <noscript>
     <p><a href="${SITE}/">convspark.com</a></p>
     <p><a href="https://7407874-ui.github.io/convspark/">7407874-ui.github.io/convspark</a></p>

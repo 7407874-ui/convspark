@@ -512,6 +512,21 @@ function initTheme() {
   watchPopover(button, menu);
 }
 
+function initReport() {
+  const link = document.getElementById("report-problem");
+  if (!link) return;
+  const subject = `${link.dataset.subject || ""}${document.title}`;
+  const body = [
+    link.dataset.prompt || "",
+    "",
+    `URL: ${location.href}`,
+    `Lang: ${document.documentElement.dataset.lang || ""}`,
+    `User-Agent: ${navigator.userAgent}`
+  ].join("\n");
+  link.href = `mailto:error@convspark.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+}
+
+initReport();
 initTheme();
 initLangMenu();
 initSuggest();

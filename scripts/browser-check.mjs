@@ -419,6 +419,51 @@ await check("desktop pages", async () => {
   }
 });
 
+await check("report link mailto", async () => {
+  const pages = [
+    { path: "/sv/", text: "Rapportera ett fel", subject: "Felanmälan convspark: ", prompt: "Beskriv felet här. Vad hände, och vad förväntade du dig?", lang: "sv" },
+    { path: "/sv/langd/", text: "Rapportera ett fel", subject: "Felanmälan convspark: ", prompt: "Beskriv felet här. Vad hände, och vad förväntade du dig?", lang: "sv" },
+    { path: "/sv/cm-till-tum/", text: "Rapportera ett fel", subject: "Felanmälan convspark: ", prompt: "Beskriv felet här. Vad hände, och vad förväntade du dig?", lang: "sv" },
+    { path: "/en/", text: "Report a problem", subject: "Problem report convspark: ", prompt: "Please describe the problem. What happened, and what did you expect?", lang: "en" },
+    { path: "/en/length/", text: "Report a problem", subject: "Problem report convspark: ", prompt: "Please describe the problem. What happened, and what did you expect?", lang: "en" },
+    { path: "/en/cm-to-inches/", text: "Report a problem", subject: "Problem report convspark: ", prompt: "Please describe the problem. What happened, and what did you expect?", lang: "en" }
+  ];
+  for (const width of [375, 1280]) {
+    await setSize(width, width === 375 ? 812 : 800);
+    for (const page of pages) {
+      await go(`http://127.0.0.1:${port}${page.path}`);
+      const info = await evaluate(`(() => {
+        const link = document.querySelector("footer #report-problem");
+        const href = link ? link.href : "";
+        const parsed = href ? new URL(href) : null;
+        const params = parsed ? new URLSearchParams(parsed.search) : new URLSearchParams();
+        const vw = document.documentElement.clientWidth;
+        return {
+          text: link ? link.textContent.trim() : "",
+          email: parsed ? parsed.pathname : "",
+          subject: params.get("subject") || "",
+          body: params.get("body") || "",
+          raw: link ? link.getAttribute("href") : "",
+          title: document.title,
+          here: location.href,
+          lang: document.documentElement.dataset.lang || "",
+          ua: navigator.userAgent,
+          scroll: document.documentElement.scrollWidth <= vw + 1
+        };
+      })()`);
+      assert(info.text === page.text, `${page.path} ${width} text ${info.text}`);
+      assert(info.email === "error@convspark.com", info.email);
+      assert(info.subject === page.subject + info.title, info.subject);
+      assert(info.body.startsWith(page.prompt), info.body.slice(0, 80));
+      assert(info.body.includes("URL: " + info.here), "missing url");
+      assert(info.body.includes("Lang: " + page.lang), info.body);
+      assert(info.body.includes("User-Agent: " + info.ua), "missing ua");
+      assert(info.scroll, `scroll ${page.path} ${width}`);
+      if (page.lang === "sv") assert(info.raw.includes(encodeURIComponent("Felanmälan")), info.raw.slice(0, 180));
+    }
+  }
+});
+
 await check("root routes to English", async () => {
   await go(`http://127.0.0.1:${port}/`);
   await delay(300);

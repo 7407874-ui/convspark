@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -31,7 +31,7 @@
   var index = path.indexOf(marker);
   var root = index !== -1 ? path.slice(0, index + marker.length) : "/";
   document.write('<link rel="icon" href="' + root + 'assets/favicon.svg">');
-  document.write('<link rel="stylesheet" href="' + root + 'assets/style.css?v=1b3ad80e49">');
+  document.write('<link rel="stylesheet" href="' + root + 'assets/style.css?v=fe5aec4789">');
   window.__ROOT = root;
 })();
 </script>
@@ -41,6 +41,18 @@
   <h1>Page not found</h1>
   <p>That page does not exist. Choose a language to continue.</p>
   <ul class="lang-list" id="missing-langs"></ul>
+  <footer class="footer">
+    <p><a id="report-problem" href="mailto:error@convspark.com" data-subject="Problem report convspark: " data-prompt="Please describe the problem. What happened, and what did you expect?">Report a problem</a></p>
+  </footer>
+  <script>
+  (function () {
+    var link = document.getElementById("report-problem");
+    if (!link) return;
+    var subject = (link.getAttribute("data-subject") || "") + document.title;
+    var body = (link.getAttribute("data-prompt") || "") + "\n\nURL: " + location.href + "\nLang: " + (document.documentElement.getAttribute("data-lang") || "") + "\nUser-Agent: " + navigator.userAgent;
+    link.href = "mailto:error@convspark.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+  })();
+  </script>
   <noscript>
     <p><a href="https://convspark.com/">convspark.com</a></p>
     <p><a href="https://7407874-ui.github.io/convspark/">7407874-ui.github.io/convspark</a></p>
