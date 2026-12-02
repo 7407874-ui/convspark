@@ -1,7 +1,8 @@
 /** Client-side search. Whole phrases are not required to appear in order. */
 
 const STOP = new Set([
-  "till", "to", "para", "dao", "hadi", "ksi", "bol", "och", "and", "und"
+  "till", "to", "para", "dao", "hadi", "ksi", "bol", "och", "and", "und",
+  "til", "na", "uz", "se", "en", "a", "y", "the"
 ]);
 
 export function normalize(text, locale = "en") {
@@ -9,7 +10,7 @@ export function normalize(text, locale = "en") {
 }
 
 export function words(text, locale = "en") {
-  return normalize(text, locale).split(/[^a-z0-9]+/).filter(Boolean);
+  return normalize(text, locale).split(/[^\p{L}\p{N}]+/u).filter(Boolean);
 }
 
 export function queryTokens(text, locale = "en") {
@@ -24,6 +25,7 @@ export function wordMatches(token, word) {
     const rest = token.slice(word.length);
     if (rest === "s" || rest === "es" || rest === "er" || rest === "ar" || rest === "or") return true;
   }
+  if (word.length >= 2 && token.length > word.length && token.includes(word)) return true;
   return false;
 }
 
@@ -43,6 +45,11 @@ export function rankItems(items, query, locale = "en") {
     let score = item.k === "pair" ? 50 : item.k === "unit" ? 20 : 10;
     for (const token of tokens) {
       if (hay.includes(token)) score += 5;
+      let covered = 0;
+      for (const word of hay) {
+        if (word.length >= 2 && token.includes(word) && word.length > covered) covered = word.length;
+      }
+      score += covered;
     }
     ranked.push({ item, score });
   }

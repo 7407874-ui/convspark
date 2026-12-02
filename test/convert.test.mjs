@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { convert } from "../assets/convert.js";
-import { ACTIVE_LANGS, LANGS } from "../src/meta.mjs";
+import { ACTIVE_LANGS, LANG_ORDER, LANGS } from "../src/meta.mjs";
 import { UI } from "../src/i18n.mjs";
 import { PAIRS } from "../src/pairs.mjs";
 import { UNIT_BY_ID } from "../src/units.mjs";
@@ -57,10 +57,12 @@ test("round trip", () => {
 });
 
 test("published languages are a subset of prepared languages", () => {
-  assert.deepEqual(ACTIVE_LANGS, ["sv", "en"]);
+  assert.deepEqual(ACTIVE_LANGS, LANG_ORDER.filter((code) => ACTIVE_LANGS.includes(code)));
+  assert.ok(ACTIVE_LANGS.includes("sv") && ACTIVE_LANGS.includes("en") && ACTIVE_LANGS.includes("en-GB"));
   for (const lang of ACTIVE_LANGS) assert.ok(LANGS.includes(lang));
-  assert.equal(LANGS.length, 21);
   for (const lang of LANGS) assert.ok(UI[lang], lang);
+  assert.equal(UI["en-GB"].html, "en-GB");
+  assert.match(UI["en-GB"].categories.volume.blurb, /litre/i);
 });
 
 test("at least 40 conversion pairs", () => {

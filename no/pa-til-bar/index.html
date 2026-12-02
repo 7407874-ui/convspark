@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="nb" dir="ltr" data-lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta id="theme-color" name="theme-color" content="#f3efe6">
+<meta id="color-scheme" name="color-scheme" content="light dark">
+<script>
+(function () {
+  var mode = "auto";
+  try {
+    var stored = localStorage.getItem("convspark.theme");
+    if (stored === "light" || stored === "dark" || stored === "auto") mode = stored;
+  } catch (e) {}
+  var root = document.documentElement;
+  root.setAttribute("data-theme", mode);
+  var dark = mode === "dark" || (mode !== "light" && window.matchMedia("(prefers-color-scheme: dark)").matches);
+  root.style.colorScheme = dark ? "dark" : "light";
+  var theme = document.getElementById("theme-color");
+  if (theme) theme.setAttribute("content", dark ? "#141311" : "#f3efe6");
+  var scheme = document.getElementById("color-scheme");
+  if (scheme) scheme.setAttribute("content", mode === "auto" ? "light dark" : (dark ? "dark" : "light"));
+})();
+</script>
+<title>pascal til bar – ConvSpark</title>
+<meta name="description" content="Regn om pascal til bar. 1 pascal = 0,00001 bar.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://convspark.com/no/pa-til-bar/">
+<link rel="alternate" hreflang="en" href="https://convspark.com/en/pa-to-bar/">
+<link rel="alternate" hreflang="en-GB" href="https://convspark.com/en-GB/pa-to-bar/">
+<link rel="alternate" hreflang="de" href="https://convspark.com/de/pa-in-bar/">
+<link rel="alternate" hreflang="fr" href="https://convspark.com/fr/pa-en-bar/">
+<link rel="alternate" hreflang="es" href="https://convspark.com/es/pa-a-bar/">
+<link rel="alternate" hreflang="nb" href="https://convspark.com/no/pa-til-bar/">
+<link rel="alternate" hreflang="fi" href="https://convspark.com/fi/pa-ksi-bar/">
+<link rel="alternate" hreflang="pt" href="https://convspark.com/pt/pa-para-bar/">
+<link rel="alternate" hreflang="sv" href="https://convspark.com/sv/pa-till-bar/">
+<link rel="alternate" hreflang="x-default" href="https://convspark.com/en/pa-to-bar/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ConvSpark">
+<meta property="og:title" content="pascal til bar – ConvSpark">
+<meta property="og:description" content="Regn om pascal til bar. 1 pascal = 0,00001 bar.">
+<meta property="og:url" content="https://convspark.com/no/pa-til-bar/">
+<meta property="og:locale" content="nb_NO">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="pascal til bar – ConvSpark">
+<meta name="twitter:description" content="Regn om pascal til bar. 1 pascal = 0,00001 bar.">
+<link rel="icon" href="../../assets/favicon.svg?v=dbb5358bf6" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="stylesheet" href="../../assets/style.css?v=dbb5358bf6">
+<script>try{if(localStorage.getItem("convspark.consent"))document.documentElement.classList.add("consent-known");}catch(e){}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Start","item":"https://convspark.com/no/"},{"@type":"ListItem","position":2,"name":"Trykk","item":"https://convspark.com/no/trykk/"},{"@type":"ListItem","position":3,"name":"pascal til bar","item":"https://convspark.com/no/pa-til-bar/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Hvor mange bar er det i 1 pascal?","acceptedAnswer":{"@type":"Answer","text":"1 pascal tilsvarer 0,00001 bar."}},{"@type":"Question","name":"Hvordan regner jeg om pascal til bar?","acceptedAnswer":{"@type":"Answer","text":"Bruk bar = Pa × 0,00001. Skriv en verdi, så oppdateres resultatet mens du skriver."}}]}]}</script>
+</head>
+<body data-lang="no" data-root="../" data-search="../search.json">
+<a class="skip" href="#content">Hopp til innhold</a>
+<div class="wrap">
+<aside id="suggest" class="banner" hidden>
+      <p id="suggest-text"></p>
+      <div class="banner-actions">
+        <button type="button" class="btn primary" id="suggest-yes"></button>
+        <button type="button" class="btn ghost" id="suggest-no"></button>
+      </div>
+    </aside>
+    <section id="consent" class="banner" aria-labelledby="consent-title">
+      <h2 id="consent-title">Informasjonskapsler og lagring</h2>
+      <p>ConvSpark setter ingen informasjonskapsler og laster ikke annonser, analyse eller annet innhold fra tredjeparter. Språkvalget og dette valget lagres i localStorage på denne enheten. Annonser eller analyse lastes senere bare etter at du har godtatt dem.</p>
+      <div class="banner-actions">
+        <button type="button" class="btn primary" id="consent-accept">Godta alle</button>
+        <button type="button" class="btn ghost" id="consent-necessary">Bare nødvendige</button>
+        <button type="button" class="btn ghost" id="consent-settings" aria-expanded="false" aria-controls="consent-panel">Innstillinger</button>
+      </div>
+      <div id="consent-panel" hidden>
+        <div class="checks">
+          <label><input type="checkbox" checked disabled> <span><strong>Nødvendige</strong><br><span class="hint">Lagrer dette valget og språket i localStorage på enheten. Alltid på.</span></span></label>
+          <label><input type="checkbox" id="consent-ads"> <span><strong>Annonser</strong><br><span class="hint">Reservert for et fremtidig annonsenettverk. Ingenting lastes i dag.</span></span></label>
+          <label><input type="checkbox" id="consent-analytics"> <span><strong>Analyse</strong><br><span class="hint">Reservert for fremtidig måling. Ingenting lastes i dag.</span></span></label>
+        </div>
+        <p><button type="button" class="btn primary" id="consent-save">Lagre valg</button></p>
+      </div>
+    </section>
+<header class="top">
+      <a class="brand" href="../../no/"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+  <rect x="1" y="1" width="30" height="30" rx="8" fill="currentColor"/>
+  <path d="M7 18h5.2l1.6-4 2.7 7 1.7-4H25" fill="none" stroke="#fff7ef" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="23.5" cy="9" r="1.6" fill="#ffb089"/>
+</svg><span>ConvSpark</span></a>
+      <form class="search" role="search" action="../../no/" method="get">
+        <label class="sr-only" for="q">Søk etter enheter og omregninger</label>
+        <input id="q" name="q" type="search" autocomplete="off" placeholder="Søk, for eksempel cm til tommer" aria-autocomplete="list" aria-controls="search-results" aria-expanded="false" data-empty="Ingen treff.">
+        <ul id="search-results" class="search-results" role="listbox" hidden></ul>
+      </form>
+      <div class="theme">
+        <button type="button" class="theme-btn" id="theme-button" aria-haspopup="menu" aria-expanded="false" aria-controls="theme-menu" aria-label="undefined: undefined" data-label-group="undefined" data-label-auto="undefined" data-label-light="undefined" data-label-dark="undefined">
+          <svg class="theme-icon theme-icon-auto" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 0 0 16z" fill="currentColor" stroke="none"/></svg>
+          <svg class="theme-icon theme-icon-light" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4 12H2M22 12h-2M5 5l1.5 1.5M17.5 17.5L19 19M19 5l-1.5 1.5M6.5 17.5L5 19"/></svg>
+          <svg class="theme-icon theme-icon-dark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 14.5A8.5 8.5 0 0 1 9.5 3 7 7 0 1 0 21 14.5z"/></svg>
+        </button>
+        <ul id="theme-menu" class="menu" role="menu" hidden>
+          <li role="none"><button type="button" role="menuitemradio" data-theme-choice="auto" aria-checked="true">undefined</button></li>
+          <li role="none"><button type="button" role="menuitemradio" data-theme-choice="light" aria-checked="false">undefined</button></li>
+          <li role="none"><button type="button" role="menuitemradio" data-theme-choice="dark" aria-checked="false">undefined</button></li>
+        </ul>
+      </div>
+      <nav class="lang" aria-label="Språk">
+        <button type="button" class="lang-btn" data-lang-button aria-expanded="false" aria-controls="lang-menu">
+          <img class="flag" src="../../assets/flags/no.svg?v=dbb5358bf6" alt="" width="20" height="14">
+          <span>Norsk</span>
+        </button>
+        <ul id="lang-menu" class="menu" hidden><li><a href="../../en/pa-to-bar/" hreflang="en" lang="en" data-lang="en"><img class="flag" src="../../assets/flags/en.svg?v=dbb5358bf6" alt="" width="20" height="14">English</a></li><li><a href="../../en-GB/pa-to-bar/" hreflang="en-GB" lang="en-GB" data-lang="en-GB"><img class="flag" src="../../assets/flags/en-GB.svg?v=dbb5358bf6" alt="" width="20" height="14">English (UK)</a></li><li><a href="../../de/pa-in-bar/" hreflang="de" lang="de" data-lang="de"><img class="flag" src="../../assets/flags/de.svg?v=dbb5358bf6" alt="" width="20" height="14">Deutsch</a></li><li><a href="../../fr/pa-en-bar/" hreflang="fr" lang="fr" data-lang="fr"><img class="flag" src="../../assets/flags/fr.svg?v=dbb5358bf6" alt="" width="20" height="14">Français</a></li><li><a href="../../es/pa-a-bar/" hreflang="es" lang="es" data-lang="es"><img class="flag" src="../../assets/flags/es.svg?v=dbb5358bf6" alt="" width="20" height="14">Español</a></li><li><a href="../../no/pa-til-bar/" hreflang="nb" lang="nb" data-lang="no" aria-current="page"><img class="flag" src="../../assets/flags/no.svg?v=dbb5358bf6" alt="" width="20" height="14">Norsk</a></li><li><a href="../../fi/pa-ksi-bar/" hreflang="fi" lang="fi" data-lang="fi"><img class="flag" src="../../assets/flags/fi.svg?v=dbb5358bf6" alt="" width="20" height="14">Suomi</a></li><li><a href="../../pt/pa-para-bar/" hreflang="pt" lang="pt" data-lang="pt"><img class="flag" src="../../assets/flags/pt.svg?v=dbb5358bf6" alt="" width="20" height="14">Português</a></li><li><a href="../../sv/pa-till-bar/" hreflang="sv" lang="sv" data-lang="sv"><img class="flag" src="../../assets/flags/sv.svg?v=dbb5358bf6" alt="" width="20" height="14">Svenska</a></li></ul>
+      </nav>
+    </header>
+<aside class="ad-slot ad-top" data-ad-slot="top" hidden><p class="ad-label">Annonse</p><div class="ad-frame" data-ad-frame="top"></div></aside>
+<main id="content">
+<nav class="crumbs" aria-label="Brødsmulesti"><ol><li><a href="../../no/">Start</a></li><li><a href="../../no/trykk/">Trykk</a></li><li aria-current="page">pascal til bar</li></ol></nav>
+      <div class="layout"><div class="primary">
+        <h1>pascal til bar</h1>
+        <p>Regn om pascal til bar. Resultatet oppdateres mens du skriver.</p>
+        <noscript><p>Direkte omregning trenger JavaScript. Tabellen lenger ned stemmer likevel.</p></noscript>
+        <form id="converter" class="panel" action="#content" data-line="{amount} {from} = {value} {to}" data-invalid="Skriv et tall." data-copied="Kopiert" data-copyfail="Kunne ikke kopiere">
+      <div class="field"><label for="amount">Verdi</label><input id="amount" name="amount" type="text" inputmode="decimal" autocomplete="off" value="1"></div>
+      <div class="unit-row">
+        <div class="field"><label for="from">Fra</label><select id="from"><option value="Pa" selected>pascal (Pa)</option><option value="kPa">kilopascal (kPa)</option><option value="MPa">megapascal (MPa)</option><option value="bar">bar (bar)</option><option value="mbar">millibar (mbar)</option><option value="atm">atmosfære (atm)</option><option value="psi">pund per kvadrattomme (psi)</option><option value="torr">torr (Torr)</option><option value="mmHg">millimeter kvikksølv (mmHg)</option><option value="inHg">tomme kvikksølv (inHg)</option></select></div>
+        <button type="button" class="btn ghost swap" id="swap">Bytt retning</button>
+        <div class="field"><label for="to">Til</label><select id="to"><option value="Pa">pascal (Pa)</option><option value="kPa">kilopascal (kPa)</option><option value="MPa">megapascal (MPa)</option><option value="bar" selected>bar (bar)</option><option value="mbar">millibar (mbar)</option><option value="atm">atmosfære (atm)</option><option value="psi">pund per kvadrattomme (psi)</option><option value="torr">torr (Torr)</option><option value="mmHg">millimeter kvikksølv (mmHg)</option><option value="inHg">tomme kvikksølv (inHg)</option></select></div>
+      </div>
+      <p id="result" class="result" aria-live="polite"></p>
+      <fieldset class="precision"><legend>Presisjon</legend>
+        <label><input type="radio" name="precision" value="sig" checked> Signifikante sifre</label>
+        <label><input type="radio" name="precision" value="dec"> Desimaler</label>
+        <label for="digits">Antall</label>
+        <input id="digits" type="number" min="1" max="12" value="10">
+      </fieldset>
+      <div class="actions"><button type="button" class="btn primary" id="copy">Kopier resultat</button></div>
+      <p id="copy-status" class="sr-only" aria-live="polite"></p>
+    </form>
+    <script type="application/json" id="conv-data">{"units":[{"id":"Pa","symbol":"Pa","name":"pascal","type":"factor","factor":1,"samples":[1,10,100,1000,10000,101325]},{"id":"kPa","symbol":"kPa","name":"kilopascal","type":"factor","factor":1000,"samples":[1,10,50,100,101.325,200]},{"id":"MPa","symbol":"MPa","name":"megapascal","type":"factor","factor":1000000,"samples":[1,2,5,10,20]},{"id":"bar","symbol":"bar","name":"bar","type":"factor","factor":100000,"samples":[1,1.01325,2,5,10]},{"id":"mbar","symbol":"mbar","name":"millibar","type":"factor","factor":100,"samples":[1,10,100,500,1000,1013.25]},{"id":"atm","symbol":"atm","name":"atmosfære","type":"factor","factor":101325,"samples":[1,2,5,10]},{"id":"psi","symbol":"psi","name":"pund per kvadrattomme","type":"factor","factor":6894.757293168361,"samples":[1,14.5038,15,30,50,100]},{"id":"torr","symbol":"Torr","name":"torr","type":"factor","factor":133.32236842105263,"samples":[1,10,100,760]},{"id":"mmHg","symbol":"mmHg","name":"millimeter kvikksølv","type":"factor","factor":133.32236842105263,"samples":[1,10,40,80,120,760]},{"id":"inHg","symbol":"inHg","name":"tomme kvikksølv","type":"factor","factor":3386.3881578947367,"samples":[1,2,15,29.92,30]}],"from":"Pa","to":"bar"}</script>
+        <p id="formula" class="formula">bar = Pa × 0,00001</p>
+        <aside class="ad-slot ad-mid" data-ad-slot="mid" hidden><p class="ad-label">Annonse</p><div class="ad-frame" data-ad-frame="mid"></div></aside>
+        <div class="table-wrap"><table>
+      <caption>Vanlige verdier</caption>
+      <thead><tr><th id="table-from" scope="col">pascal</th><th id="table-to" scope="col">bar</th></tr></thead>
+      <tbody id="value-body"><tr><td>1</td><td>0,00001</td></tr><tr><td>10</td><td>0,0001</td></tr><tr><td>100</td><td>0,001</td></tr><tr><td>1 000</td><td>0,01</td></tr><tr><td>10 000</td><td>0,1</td></tr><tr><td>101 325</td><td>1,01325</td></tr></tbody>
+    </table></div>
+        <section class="faq" aria-labelledby="faq-title"><h2 id="faq-title">Omregning</h2>
+          <article><h3>Hvor mange bar er det i 1 pascal?</h3><p>1 pascal tilsvarer 0,00001 bar.</p></article>
+          <article><h3>Hvordan regner jeg om pascal til bar?</h3><p>Bruk bar = Pa × 0,00001. Skriv en verdi, så oppdateres resultatet mens du skriver.</p></article>
+        </section>
+        <aside class="ad-slot ad-bottom" data-ad-slot="bottom" hidden><p class="ad-label">Annonse</p><div class="ad-frame" data-ad-frame="bottom"></div></aside>
+      </div><aside class="sidebar"><aside class="ad-slot ad-side" data-ad-slot="side" hidden><p class="ad-label">Annonse</p><div class="ad-frame" data-ad-frame="side"></div></aside><section class="sidebar-block"><h2>Flere omregninger</h2><div class="pills"><a href="../bar-til-psi/">bar til pund per kvadrattomme</a><a href="../psi-til-bar/">pund per kvadrattomme til bar</a><a href="../atmosfaere-til-bar/">atmosfære til bar</a><a href="../bar-til-kpa/">bar til kilopascal</a><a href="../mmhg-til-kpa/">millimeter kvikksølv til kilopascal</a></div></section></aside></div>
+</main>
+<footer class="footer">
+      <nav aria-label="ConvSpark">
+        <a href="../../no/om/">Om siden</a>
+        <a href="../../no/personvern/">Personvern</a>
+        <a id="report-problem" href="mailto:error@convspark.com" data-subject="Feilmelding convspark: " data-prompt="Beskriv feilen. Hva skjedde, og hva forventet du?">Rapporter en feil</a>
+        <button type="button" class="text-link" id="cookie-settings">Innstillinger for informasjonskapsler</button>
+      </nav>
+      <p>ConvSpark kjører helt i nettleseren.</p>
+    </footer>
+</div>
+<script src="../../assets/config.js?v=dbb5358bf6"></script>
+<script src="../../assets/consent.js?v=dbb5358bf6"></script>
+<script src="../../assets/suggest.js?v=dbb5358bf6"></script>
+<script type="module" src="../../assets/app.js?v=dbb5358bf6"></script>
+</body>
+</html>

@@ -1,14 +1,15 @@
-import { convert, describeConversion, formatNumber, tidy } from "./convert.js?v=261a60ea66";
-import { rankItems } from "./search.js?v=261a60ea66";
+import { convert, describeConversion, formatNumber, tidy } from "./convert.js?v=dbb5358bf6";
+import { rankItems } from "./search.js?v=dbb5358bf6";
 
 const root = document.body.dataset.root || "";
 const pageLang = document.documentElement.dataset.lang || "";
 const locale = document.documentElement.lang || "en";
-const LANGS = ["sv","en"];
+const LANGS = ["en","en-GB","de","fr","es","no","fi","pt","sv"];
 
 function mapLang(tag) {
   if (!tag) return null;
   const value = String(tag).toLowerCase();
+  if (value === "en-gb" || value.startsWith("en-gb")) return LANGS.includes("en-GB") ? "en-GB" : (LANGS.includes("en") ? "en" : null);
   let code = value.split("-")[0];
   if (value.startsWith("zh")) code = "zh";
   if (value === "nb" || value === "nn" || value.startsWith("no")) code = "no";

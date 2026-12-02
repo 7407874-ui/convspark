@@ -1,16 +1,42 @@
-/** Every language the data files are prepared for. Publishing is controlled by ACTIVE_LANGS. */
-export const LANGS = [
+/** Languages whose name and slug arrays live in the unit files. */
+export const CORE_LANGS = [
   "en", "sv", "de", "fr", "es", "pt", "it", "no", "da", "fi",
   "pl", "cs", "hu", "ru", "uk", "et", "lt", "lv", "sw", "zh", "hi"
 ];
 
-/** Languages the generator publishes. Order is the language-switcher order. */
-export const ACTIVE_LANGS = ["sv", "en"];
+/** Tomato25 switcher order. Published languages keep this order. */
+export const LANG_ORDER = [
+  "en", "en-GB", "de", "fr", "es", "no", "fi", "pt", "zh", "hi",
+  "ru", "sv", "uk", "hu", "cs", "it", "sw", "pl", "et", "lt",
+  "lv", "da", "ar", "bn", "id", "ur", "ja", "pcm", "mr", "vi",
+  "te", "ha", "tr", "pnb", "tl", "ta", "fa", "ko", "th"
+];
+
+/**
+ * Languages with complete unit names and UI packs.
+ * en-GB is cloned from English. Later languages are merged from unit-extra and i18n-extra.
+ */
+export const LANGS = [...CORE_LANGS, "en-GB"];
+
+/** Right-to-left pages. Layout follows the dir attribute. */
+export const RTL_LANGS = new Set(["ar", "ur", "fa", "pnb"]);
+
+/**
+ * Languages the generator publishes. Order is the language switcher.
+ * Grow this set in batches and regenerate before each push.
+ */
+const READY = new Set([
+  "en", "en-GB", "de", "fr", "es", "no", "fi", "pt", "sv"
+]);
+
+export const ACTIVE_LANGS = LANG_ORDER.filter((code) => READY.has(code));
 
 export const HTML_LANG = {
-  en: "en", sv: "sv", de: "de", fr: "fr", es: "es", pt: "pt", it: "it",
+  en: "en", "en-GB": "en-GB", sv: "sv", de: "de", fr: "fr", es: "es", pt: "pt", it: "it",
   no: "nb", da: "da", fi: "fi", pl: "pl", cs: "cs", hu: "hu", ru: "ru",
-  uk: "uk", et: "et", lt: "lt", lv: "lv", sw: "sw", zh: "zh-Hans", hi: "hi"
+  uk: "uk", et: "et", lt: "lt", lv: "lv", sw: "sw", zh: "zh-Hans", hi: "hi",
+  ar: "ar", bn: "bn", id: "id", ur: "ur", ja: "ja", pcm: "pcm", mr: "mr", vi: "vi",
+  te: "te", ha: "ha", tr: "tr", pnb: "pnb", tl: "tl", ta: "ta", fa: "fa", ko: "ko", th: "th"
 };
 
 export const SITE = "https://convspark.com";
@@ -44,10 +70,10 @@ export const MPG_UK = (100 * (GAL_UK_M3 / LITRE)) / (MILE / 1000);
 export const ACRE = 4046.8564224;
 
 export function L(values, label = "translation") {
-  if (!Array.isArray(values) || values.length !== LANGS.length) {
-    throw new Error(`${label}: expected ${LANGS.length} values, got ${values && values.length}`);
+  if (!Array.isArray(values) || values.length !== CORE_LANGS.length) {
+    throw new Error(`${label}: expected ${CORE_LANGS.length} values, got ${values && values.length}`);
   }
-  return Object.fromEntries(LANGS.map((lang, index) => [lang, values[index]]));
+  return Object.fromEntries(CORE_LANGS.map((lang, index) => [lang, values[index]]));
 }
 
 export function slugs(value, label = "slug") {

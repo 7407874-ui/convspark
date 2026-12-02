@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="nb" dir="ltr" data-lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta id="theme-color" name="theme-color" content="#f3efe6">
+<meta id="color-scheme" name="color-scheme" content="light dark">
+<script>
+(function () {
+  var mode = "auto";
+  try {
+    var stored = localStorage.getItem("convspark.theme");
+    if (stored === "light" || stored === "dark" || stored === "auto") mode = stored;
+  } catch (e) {}
+  var root = document.documentElement;
+  root.setAttribute("data-theme", mode);
+  var dark = mode === "dark" || (mode !== "light" && window.matchMedia("(prefers-color-scheme: dark)").matches);
+  root.style.colorScheme = dark ? "dark" : "light";
+  var theme = document.getElementById("theme-color");
+  if (theme) theme.setAttribute("content", dark ? "#141311" : "#f3efe6");
+  var scheme = document.getElementById("color-scheme");
+  if (scheme) scheme.setAttribute("content", mode === "auto" ? "light dark" : (dark ? "dark" : "light"));
+})();
+</script>
+<title>acre til hektar – ConvSpark</title>
+<meta name="description" content="Regn om acre til hektar. 1 acre = 0,4046856422 hektar.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://convspark.com/no/acre-til-hektar/">
+<link rel="alternate" hreflang="en" href="https://convspark.com/en/acres-to-hectares/">
+<link rel="alternate" hreflang="en-GB" href="https://convspark.com/en-GB/acres-to-hectares/">
+<link rel="alternate" hreflang="de" href="https://convspark.com/de/acre-in-hektar/">
+<link rel="alternate" hreflang="fr" href="https://convspark.com/fr/acres-en-hectares/">
+<link rel="alternate" hreflang="es" href="https://convspark.com/es/acres-a-hectareas/">
+<link rel="alternate" hreflang="nb" href="https://convspark.com/no/acre-til-hektar/">
+<link rel="alternate" hreflang="fi" href="https://convspark.com/fi/eekkeria-ksi-hehtaaria/">
+<link rel="alternate" hreflang="pt" href="https://convspark.com/pt/acres-para-hectares/">
+<link rel="alternate" hreflang="sv" href="https://convspark.com/sv/acre-till-hektar/">
+<link rel="alternate" hreflang="x-default" href="https://convspark.com/en/acres-to-hectares/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ConvSpark">
+<meta property="og:title" content="acre til hektar – ConvSpark">
+<meta property="og:description" content="Regn om acre til hektar. 1 acre = 0,4046856422 hektar.">
+<meta property="og:url" content="https://convspark.com/no/acre-til-hektar/">
+<meta property="og:locale" content="nb_NO">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="acre til hektar – ConvSpark">
+<meta name="twitter:description" content="Regn om acre til hektar. 1 acre = 0,4046856422 hektar.">
+<link rel="icon" href="../../assets/favicon.svg?v=dbb5358bf6" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="stylesheet" href="../../assets/style.css?v=dbb5358bf6">
+<script>try{if(localStorage.getItem("convspark.consent"))document.documentElement.classList.add("consent-known");}catch(e){}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Start","item":"https://convspark.com/no/"},{"@type":"ListItem","position":2,"name":"Areal","item":"https://convspark.com/no/areal/"},{"@type":"ListItem","position":3,"name":"acre til hektar","item":"https://convspark.com/no/acre-til-hektar/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Hvor mange hektar er det i 1 acre?","acceptedAnswer":{"@type":"Answer","text":"1 acre tilsvarer 0,4046856422 hektar."}},{"@type":"Question","name":"Hvordan regner jeg om acre til hektar?","acceptedAnswer":{"@type":"Answer","text":"Bruk ha = acre × 0,4046856422. Skriv en verdi, så oppdateres resultatet mens du skriver."}}]}]}</script>
+</head>
+<body data-lang="no" data-root="../" data-search="../search.json">
+<a class="skip" href="#content">Hopp til innhold</a>
+<div class="wrap">
+<aside id="suggest" class="banner" hidden>
+      <p id="suggest-text"></p>
+      <div class="banner-actions">
+        <button type="button" class="btn primary" id="suggest-yes"></button>
+        <button type="button" class="btn ghost" id="suggest-no"></button>
+      </div>
+    </aside>
+    <section id="consent" class="banner" aria-labelledby="consent-title">
+      <h2 id="consent-title">Informasjonskapsler og lagring</h2>
+      <p>ConvSpark setter ingen informasjonskapsler og laster ikke annonser, analyse eller annet innhold fra tredjeparter. Språkvalget og dette valget lagres i localStorage på denne enheten. Annonser eller analyse lastes senere bare etter at du har godtatt dem.</p>
+      <div class="banner-actions">
+        <button type="button" class="btn primary" id="consent-accept">Godta alle</button>
+        <button type="button" class="btn ghost" id="consent-necessary">Bare nødvendige</button>
+        <button type="button" class="btn ghost" id="consent-settings" aria-expanded="false" aria-controls="consent-panel">Innstillinger</button>
+      </div>
+      <div id="consent-panel" hidden>
+        <div class="checks">
+          <label><input type="checkbox" checked disabled> <span><strong>Nødvendige</strong><br><span class="hint">Lagrer dette valget og språket i localStorage på enheten. Alltid på.</span></span></label>
+          <label><input type="checkbox" id="consent-ads"> <span><strong>Annonser</strong><br><span class="hint">Reservert for et fremtidig annonsenettverk. Ingenting lastes i dag.</span></span></label>
+          <label><input type="checkbox" id="consent-analytics"> <span><strong>Analyse</strong><br><span class="hint">Reservert for fremtidig måling. Ingenting lastes i dag.</span></span></label>
+        </div>
+        <p><button type="button" class="btn primary" id="consent-save">Lagre valg</button></p>
+      </div>
+    </section>
+<header class="top">
+      <a class="brand" href="../../no/"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+  <rect x="1" y="1" width="30" height="30" rx="8" fill="currentColor"/>
+  <path d="M7 18h5.2l1.6-4 2.7 7 1.7-4H25" fill="none" stroke="#fff7ef" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="23.5" cy="9" r="1.6" fill="#ffb089"/>
+</svg><span>ConvSpark</span></a>
+      <form class="search" role="search" action="../../no/" method="get">
+        <label class="sr-only" for="q">Søk etter enheter og omregninger</label>
+        <input id="q" name="q" type="search" autocomplete="off" placeholder="Søk, for eksempel cm til tommer" aria-autocomplete="list" aria-controls="search-results" aria-expanded="false" data-empty="Ingen treff.">
+        <ul id="search-results" class="search-results" role="listbox" hidden></ul>
+      </form>
+      <div class="theme">
+        <button type="button" class="theme-btn" id="theme-button" aria-haspopup="menu" aria-expanded="false" aria-controls="theme-menu" aria-label="undefined: undefined" data-label-group="undefined" data-label-auto="undefined" data-label-light="undefined" data-label-dark="undefined">
+          <svg class="theme-icon theme-icon-auto" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 0 0 16z" fill="currentColor" stroke="none"/></svg>
+          <svg class="theme-icon theme-icon-light" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4 12H2M22 12h-2M5 5l1.5 1.5M17.5 17.5L19 19M19 5l-1.5 1.5M6.5 17.5L5 19"/></svg>
+          <svg class="theme-icon theme-icon-dark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 14.5A8.5 8.5 0 0 1 9.5 3 7 7 0 1 0 21 14.5z"/></svg>
+        </button>
+        <ul id="theme-menu" class="menu" role="menu" hidden>
+          <li role="none"><button type="button" role="menuitemradio" data-theme-choice="auto" aria-checked="true">undefined</button></li>
+          <li role="none"><button type="button" role="menuitemradio" data-theme-choice="light" aria-checked="false">undefined</button></li>
+          <li role="none"><button type="button" role="menuitemradio" data-theme-choice="dark" aria-checked="false">undefined</button></li>
+        </ul>
+      </div>
+      <nav class="lang" aria-label="Språk">
+        <button type="button" class="lang-btn" data-lang-button aria-expanded="false" aria-controls="lang-menu">
+          <img class="flag" src="../../assets/flags/no.svg?v=dbb5358bf6" alt="" width="20" height="14">
+          <span>Norsk</span>
+        </button>
+        <ul id="lang-menu" class="menu" hidden><li><a href="../../en/acres-to-hectares/" hreflang="en" lang="en" data-lang="en"><img class="flag" src="../../assets/flags/en.svg?v=dbb5358bf6" alt="" width="20" height="14">English</a></li><li><a href="../../en-GB/acres-to-hectares/" hreflang="en-GB" lang="en-GB" data-lang="en-GB"><img class="flag" src="../../assets/flags/en-GB.svg?v=dbb5358bf6" alt="" width="20" height="14">English (UK)</a></li><li><a href="../../de/acre-in-hektar/" hreflang="de" lang="de" data-lang="de"><img class="flag" src="../../assets/flags/de.svg?v=dbb5358bf6" alt="" width="20" height="14">Deutsch</a></li><li><a href="../../fr/acres-en-hectares/" hreflang="fr" lang="fr" data-lang="fr"><img class="flag" src="../../assets/flags/fr.svg?v=dbb5358bf6" alt="" width="20" height="14">Français</a></li><li><a href="../../es/acres-a-hectareas/" hreflang="es" lang="es" data-lang="es"><img class="flag" src="../../assets/flags/es.svg?v=dbb5358bf6" alt="" width="20" height="14">Español</a></li><li><a href="../../no/acre-til-hektar/" hreflang="nb" lang="nb" data-lang="no" aria-current="page"><img class="flag" src="../../assets/flags/no.svg?v=dbb5358bf6" alt="" width="20" height="14">Norsk</a></li><li><a href="../../fi/eekkeria-ksi-hehtaaria/" hreflang="fi" lang="fi" data-lang="fi"><img class="flag" src="../../assets/flags/fi.svg?v=dbb5358bf6" alt="" width="20" height="14">Suomi</a></li><li><a href="../../pt/acres-para-hectares/" hreflang="pt" lang="pt" data-lang="pt"><img class="flag" src="../../assets/flags/pt.svg?v=dbb5358bf6" alt="" width="20" height="14">Português</a></li><li><a href="../../sv/acre-till-hektar/" hreflang="sv" lang="sv" data-lang="sv"><img class="flag" src="../../assets/flags/sv.svg?v=dbb5358bf6" alt="" width="20" height="14">Svenska</a></li></ul>
+      </nav>
+    </header>
+<aside class="ad-slot ad-top" data-ad-slot="top" hidden><p class="ad-label">Annonse</p><div class="ad-frame" data-ad-frame="top"></div></aside>
+<main id="content">
+<nav class="crumbs" aria-label="Brødsmulesti"><ol><li><a href="../../no/">Start</a></li><li><a href="../../no/areal/">Areal</a></li><li aria-current="page">acre til hektar</li></ol></nav>
+      <div class="layout"><div class="primary">
+        <h1>acre til hektar</h1>
+        <p>Regn om acre til hektar. Resultatet oppdateres mens du skriver.</p>
+        <noscript><p>Direkte omregning trenger JavaScript. Tabellen lenger ned stemmer likevel.</p></noscript>
+        <form id="converter" class="panel" action="#content" data-line="{amount} {from} = {value} {to}" data-invalid="Skriv et tall." data-copied="Kopiert" data-copyfail="Kunne ikke kopiere">
+      <div class="field"><label for="amount">Verdi</label><input id="amount" name="amount" type="text" inputmode="decimal" autocomplete="off" value="1"></div>
+      <div class="unit-row">
+        <div class="field"><label for="from">Fra</label><select id="from"><option value="cm2">kvadratcentimeter (cm²)</option><option value="m2">kvadratmeter (m²)</option><option value="km2">kvadratkilometer (km²)</option><option value="ha">hektar (ha)</option><option value="acre" selected>acre (acre)</option><option value="in2">kvadrattomme (in²)</option><option value="ft2">kvadratfot (ft²)</option><option value="yd2">kvadratyard (yd²)</option><option value="mi2">kvadratmil (mi²)</option></select></div>
+        <button type="button" class="btn ghost swap" id="swap">Bytt retning</button>
+        <div class="field"><label for="to">Til</label><select id="to"><option value="cm2">kvadratcentimeter (cm²)</option><option value="m2">kvadratmeter (m²)</option><option value="km2">kvadratkilometer (km²)</option><option value="ha" selected>hektar (ha)</option><option value="acre">acre (acre)</option><option value="in2">kvadrattomme (in²)</option><option value="ft2">kvadratfot (ft²)</option><option value="yd2">kvadratyard (yd²)</option><option value="mi2">kvadratmil (mi²)</option></select></div>
+      </div>
+      <p id="result" class="result" aria-live="polite"></p>
+      <fieldset class="precision"><legend>Presisjon</legend>
+        <label><input type="radio" name="precision" value="sig" checked> Signifikante sifre</label>
+        <label><input type="radio" name="precision" value="dec"> Desimaler</label>
+        <label for="digits">Antall</label>
+        <input id="digits" type="number" min="1" max="12" value="10">
+      </fieldset>
+      <div class="actions"><button type="button" class="btn primary" id="copy">Kopier resultat</button></div>
+      <p id="copy-status" class="sr-only" aria-live="polite"></p>
+    </form>
+    <script type="application/json" id="conv-data">{"units":[{"id":"cm2","symbol":"cm²","name":"kvadratcentimeter","type":"factor","factor":0.0001,"samples":[1,10,50,100,500,1000]},{"id":"m2","symbol":"m²","name":"kvadratmeter","type":"factor","factor":1,"samples":[1,2,5,10,20,50,100]},{"id":"km2","symbol":"km²","name":"kvadratkilometer","type":"factor","factor":1000000,"samples":[1,2,5,10,100]},{"id":"ha","symbol":"ha","name":"hektar","type":"factor","factor":10000,"samples":[1,2,5,10,50,100]},{"id":"acre","symbol":"acre","name":"acre","type":"factor","factor":4046.8564224,"samples":[1,2,5,10,40,100]},{"id":"in2","symbol":"in²","name":"kvadrattomme","type":"factor","factor":0.00064516,"samples":[1,10,12,50,100,144]},{"id":"ft2","symbol":"ft²","name":"kvadratfot","type":"factor","factor":0.09290304,"samples":[1,10,50,100,200,1000]},{"id":"yd2","symbol":"yd²","name":"kvadratyard","type":"factor","factor":0.83612736,"samples":[1,2,5,10,50,100]},{"id":"mi2","symbol":"mi²","name":"kvadratmil","type":"factor","factor":2589988.110336,"samples":[1,2,5,10]}],"from":"acre","to":"ha"}</script>
+        <p id="formula" class="formula">ha = acre × 0,4046856422</p>
+        <aside class="ad-slot ad-mid" data-ad-slot="mid" hidden><p class="ad-label">Annonse</p><div class="ad-frame" data-ad-frame="mid"></div></aside>
+        <div class="table-wrap"><table>
+      <caption>Vanlige verdier</caption>
+      <thead><tr><th id="table-from" scope="col">acre</th><th id="table-to" scope="col">hektar</th></tr></thead>
+      <tbody id="value-body"><tr><td>1</td><td>0,4046856422</td></tr><tr><td>2</td><td>0,8093712845</td></tr><tr><td>5</td><td>2,023428211</td></tr><tr><td>10</td><td>4,046856422</td></tr><tr><td>40</td><td>16,18742569</td></tr><tr><td>100</td><td>40,46856422</td></tr></tbody>
+    </table></div>
+        <section class="faq" aria-labelledby="faq-title"><h2 id="faq-title">Omregning</h2>
+          <article><h3>Hvor mange hektar er det i 1 acre?</h3><p>1 acre tilsvarer 0,4046856422 hektar.</p></article>
+          <article><h3>Hvordan regner jeg om acre til hektar?</h3><p>Bruk ha = acre × 0,4046856422. Skriv en verdi, så oppdateres resultatet mens du skriver.</p></article>
+        </section>
+        <aside class="ad-slot ad-bottom" data-ad-slot="bottom" hidden><p class="ad-label">Annonse</p><div class="ad-frame" data-ad-frame="bottom"></div></aside>
+      </div><aside class="sidebar"><aside class="ad-slot ad-side" data-ad-slot="side" hidden><p class="ad-label">Annonse</p><div class="ad-frame" data-ad-frame="side"></div></aside><section class="sidebar-block"><h2>Flere omregninger</h2><div class="pills"><a href="../m2-til-ft2/">kvadratmeter til kvadratfot</a><a href="../ft2-til-m2/">kvadratfot til kvadratmeter</a><a href="../hektar-til-acre/">hektar til acre</a><a href="../km2-til-mi2/">kvadratkilometer til kvadratmil</a><a href="../m2-til-hektar/">kvadratmeter til hektar</a></div></section></aside></div>
+</main>
+<footer class="footer">
+      <nav aria-label="ConvSpark">
+        <a href="../../no/om/">Om siden</a>
+        <a href="../../no/personvern/">Personvern</a>
+        <a id="report-problem" href="mailto:error@convspark.com" data-subject="Feilmelding convspark: " data-prompt="Beskriv feilen. Hva skjedde, og hva forventet du?">Rapporter en feil</a>
+        <button type="button" class="text-link" id="cookie-settings">Innstillinger for informasjonskapsler</button>
+      </nav>
+      <p>ConvSpark kjører helt i nettleseren.</p>
+    </footer>
+</div>
+<script src="../../assets/config.js?v=dbb5358bf6"></script>
+<script src="../../assets/consent.js?v=dbb5358bf6"></script>
+<script src="../../assets/suggest.js?v=dbb5358bf6"></script>
+<script type="module" src="../../assets/app.js?v=dbb5358bf6"></script>
+</body>
+</html>

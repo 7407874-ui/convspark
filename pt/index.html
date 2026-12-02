@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt" dir="ltr" data-lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta id="theme-color" name="theme-color" content="#f3efe6">
+<meta id="color-scheme" name="color-scheme" content="light dark">
+<script>
+(function () {
+  var mode = "auto";
+  try {
+    var stored = localStorage.getItem("convspark.theme");
+    if (stored === "light" || stored === "dark" || stored === "auto") mode = stored;
+  } catch (e) {}
+  var root = document.documentElement;
+  root.setAttribute("data-theme", mode);
+  var dark = mode === "dark" || (mode !== "light" && window.matchMedia("(prefers-color-scheme: dark)").matches);
+  root.style.colorScheme = dark ? "dark" : "light";
+  var theme = document.getElementById("theme-color");
+  if (theme) theme.setAttribute("content", dark ? "#141311" : "#f3efe6");
+  var scheme = document.getElementById("color-scheme");
+  if (scheme) scheme.setAttribute("content", mode === "auto" ? "light dark" : (dark ? "dark" : "light"));
+})();
+</script>
+<title>ConvSpark — conversor de unidades</title>
+<meta name="description" content="Converta comprimento, massa, temperatura, volume e mais. Grátis, sem conta e sem rastreio.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://convspark.com/pt/">
+<link rel="alternate" hreflang="en" href="https://convspark.com/en/">
+<link rel="alternate" hreflang="en-GB" href="https://convspark.com/en-GB/">
+<link rel="alternate" hreflang="de" href="https://convspark.com/de/">
+<link rel="alternate" hreflang="fr" href="https://convspark.com/fr/">
+<link rel="alternate" hreflang="es" href="https://convspark.com/es/">
+<link rel="alternate" hreflang="nb" href="https://convspark.com/no/">
+<link rel="alternate" hreflang="fi" href="https://convspark.com/fi/">
+<link rel="alternate" hreflang="pt" href="https://convspark.com/pt/">
+<link rel="alternate" hreflang="sv" href="https://convspark.com/sv/">
+<link rel="alternate" hreflang="x-default" href="https://convspark.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ConvSpark">
+<meta property="og:title" content="ConvSpark — conversor de unidades">
+<meta property="og:description" content="Converta comprimento, massa, temperatura, volume e mais. Grátis, sem conta e sem rastreio.">
+<meta property="og:url" content="https://convspark.com/pt/">
+<meta property="og:locale" content="pt_PT">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="ConvSpark — conversor de unidades">
+<meta name="twitter:description" content="Converta comprimento, massa, temperatura, volume e mais. Grátis, sem conta e sem rastreio.">
+<link rel="icon" href="../assets/favicon.svg?v=dbb5358bf6" type="image/svg+xml">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="stylesheet" href="../assets/style.css?v=dbb5358bf6">
+<script>try{if(localStorage.getItem("convspark.consent"))document.documentElement.classList.add("consent-known");}catch(e){}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"ConvSpark","url":"https://convspark.com/pt/","inLanguage":"pt","potentialAction":{"@type":"SearchAction","target":"https://convspark.com/pt/?q={search_term_string}","query-input":"required name=search_term_string"}},{"@type":"WebApplication","name":"ConvSpark","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","url":"https://convspark.com/pt/","inLanguage":"pt","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}]}</script>
+</head>
+<body data-lang="pt" data-root="" data-search="search.json">
+<a class="skip" href="#content">Saltar para o conteúdo</a>
+<div class="wrap">
+<aside id="suggest" class="banner" hidden>
+      <p id="suggest-text"></p>
+      <div class="banner-actions">
+        <button type="button" class="btn primary" id="suggest-yes"></button>
+        <button type="button" class="btn ghost" id="suggest-no"></button>
+      </div>
+    </aside>
+    <section id="consent" class="banner" aria-labelledby="consent-title">
+      <h2 id="consent-title">Cookies e armazenamento</h2>
+      <p>O ConvSpark não define cookies e não carrega anúncios, análise nem outro conteúdo de terceiros. A escolha de idioma e esta escolha ficam no localStorage deste dispositivo. Anúncios ou análise futuros só carregam depois de os permitir.</p>
+      <div class="banner-actions">
+        <button type="button" class="btn primary" id="consent-accept">Aceitar tudo</button>
+        <button type="button" class="btn ghost" id="consent-necessary">Apenas os necessários</button>
+        <button type="button" class="btn ghost" id="consent-settings" aria-expanded="false" aria-controls="consent-panel">Definições</button>
+      </div>
+      <div id="consent-panel" hidden>
+        <div class="checks">
+          <label><input type="checkbox" checked disabled> <span><strong>Necessários</strong><br><span class="hint">Guarda esta escolha e o seu idioma no localStorage deste dispositivo. Sempre ativos.</span></span></label>
+          <label><input type="checkbox" id="consent-ads"> <span><strong>Anúncios</strong><br><span class="hint">Reservado a uma rede de anúncios futura. Hoje não se carrega nada.</span></span></label>
+          <label><input type="checkbox" id="consent-analytics"> <span><strong>Análise</strong><br><span class="hint">Reservado a medição futura. Hoje não se carrega nada.</span></span></label>
+        </div>
+        <p><button type="button" class="btn primary" id="consent-save">Guardar</button></p>
+      </div>
+    </section>
+<header class="top">
+      <a class="brand" href="../pt/"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+  <rect x="1" y="1" width="30" height="30" rx="8" fill="currentColor"/>
+  <path d="M7 18h5.2l1.6-4 2.7 7 1.7-4H25" fill="none" stroke="#fff7ef" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="23.5" cy="9" r="1.6" fill="#ffb089"/>
+</svg><span>ConvSpark</span></a>
+      <form class="search" role="search" action="../pt/" method="get">
+        <label class="sr-only" for="q">Procurar unidades e conversões</label>
+        <input id="q" name="q" type="search" autocomplete="off" placeholder="Procure, por exemplo cm para polegadas" aria-autocomplete="list" aria-controls="search-results" aria-expanded="false" data-empty="Sem resultados.">
+        <ul id="search-results" class="search-results" role="listbox" hidden></ul>
+      </form>
+      <div class="theme">
+        <button type="button" class="theme-btn" id="theme-button" aria-haspopup="menu" aria-expanded="false" aria-controls="theme-menu" aria-label="undefined: undefined" data-label-group="undefined" data-label-auto="undefined" data-label-light="undefined" data-label-dark="undefined">
+          <svg class="theme-icon theme-icon-auto" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 0 0 16z" fill="currentColor" stroke="none"/></svg>
+          <svg class="theme-icon theme-icon-light" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4 12H2M22 12h-2M5 5l1.5 1.5M17.5 17.5L19 19M19 5l-1.5 1.5M6.5 17.5L5 19"/></svg>
+          <svg class="theme-icon theme-icon-dark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 14.5A8.5 8.5 0 0 1 9.5 3 7 7 0 1 0 21 14.5z"/></svg>
+        </button>
+        <ul id="theme-menu" class="menu" role="menu" hidden>
+          <li role="none"><button type="button" role="menuitemradio" data-theme-choice="auto" aria-checked="true">undefined</button></li>
+          <li role="none"><button type="button" role="menuitemradio" data-theme-choice="light" aria-checked="false">undefined</button></li>
+          <li role="none"><button type="button" role="menuitemradio" data-theme-choice="dark" aria-checked="false">undefined</button></li>
+        </ul>
+      </div>
+      <nav class="lang" aria-label="Idioma">
+        <button type="button" class="lang-btn" data-lang-button aria-expanded="false" aria-controls="lang-menu">
+          <img class="flag" src="../assets/flags/pt.svg?v=dbb5358bf6" alt="" width="20" height="14">
+          <span>Português</span>
+        </button>
+        <ul id="lang-menu" class="menu" hidden><li><a href="../en/" hreflang="en" lang="en" data-lang="en"><img class="flag" src="../assets/flags/en.svg?v=dbb5358bf6" alt="" width="20" height="14">English</a></li><li><a href="../en-GB/" hreflang="en-GB" lang="en-GB" data-lang="en-GB"><img class="flag" src="../assets/flags/en-GB.svg?v=dbb5358bf6" alt="" width="20" height="14">English (UK)</a></li><li><a href="../de/" hreflang="de" lang="de" data-lang="de"><img class="flag" src="../assets/flags/de.svg?v=dbb5358bf6" alt="" width="20" height="14">Deutsch</a></li><li><a href="../fr/" hreflang="fr" lang="fr" data-lang="fr"><img class="flag" src="../assets/flags/fr.svg?v=dbb5358bf6" alt="" width="20" height="14">Français</a></li><li><a href="../es/" hreflang="es" lang="es" data-lang="es"><img class="flag" src="../assets/flags/es.svg?v=dbb5358bf6" alt="" width="20" height="14">Español</a></li><li><a href="../no/" hreflang="nb" lang="nb" data-lang="no"><img class="flag" src="../assets/flags/no.svg?v=dbb5358bf6" alt="" width="20" height="14">Norsk</a></li><li><a href="../fi/" hreflang="fi" lang="fi" data-lang="fi"><img class="flag" src="../assets/flags/fi.svg?v=dbb5358bf6" alt="" width="20" height="14">Suomi</a></li><li><a href="../pt/" hreflang="pt" lang="pt" data-lang="pt" aria-current="page"><img class="flag" src="../assets/flags/pt.svg?v=dbb5358bf6" alt="" width="20" height="14">Português</a></li><li><a href="../sv/" hreflang="sv" lang="sv" data-lang="sv"><img class="flag" src="../assets/flags/sv.svg?v=dbb5358bf6" alt="" width="20" height="14">Svenska</a></li></ul>
+      </nav>
+    </header>
+<aside class="ad-slot ad-top" data-ad-slot="top" hidden><p class="ad-label">Anúncio</p><div class="ad-frame" data-ad-frame="top"></div></aside>
+<main id="content">
+<h1>Conversor de unidades</h1><p class="lead">Um conversor de unidades claro, que fica no navegador.</p>
+    <div class="layout"><div class="primary">
+      <aside class="ad-slot ad-mid" data-ad-slot="mid" hidden><p class="ad-label">Anúncio</p><div class="ad-frame" data-ad-frame="mid"></div></aside>
+      <section class="home-categories"><h2>Categorias</h2><div class="cards"><a class="card" href="comprimento/"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h16v8H4z"/><path d="M8 8v3M12 8v4M16 8v3"/></svg></span><strong>Comprimento</strong><span>Metros, polegadas, milhas e outros comprimentos.</span></a><a class="card" href="peso/"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v2"/><path d="M8 7h8l1 12H7L8 7z"/><path d="M9 11h6"/></svg></span><strong>Massa</strong><span>Quilogramas, libras, onças e toneladas.</span></a><a class="card" href="temperatura/"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14.5V6a2 2 0 1 1 4 0v8.5a3.5 3.5 0 1 1-4 0z"/><path d="M12 10v5"/></svg></span><strong>Temperatura</strong><span>Celsius, Fahrenheit, kelvin e Rankine.</span></a><a class="card" href="volume/"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4h8l-1 16H9L8 4z"/><path d="M8.5 9h7"/></svg></span><strong>Volume</strong><span>Litros, galões, metros cúbicos e mais.</span></a><a class="card" href="area/"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="5" width="14" height="14" rx="2"/><path d="M9 15l3-6 3 6"/></svg></span><strong>Área</strong><span>Metros quadrados, acres e hectares.</span></a><a class="card" href="velocidade/"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 16a7 7 0 1 1 14 0"/><path d="M12 16l4-4"/><path d="M7 19h10"/></svg></span><strong>Velocidade</strong><span>km/h, mph, nós e metros por segundo.</span></a><a class="card" href="tempo/"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><path d="M12 8v4.5L15 15"/></svg></span><strong>Tempo</strong><span>Segundos, minutos, horas, dias e anos.</span></a><a class="card" href="dados/"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="4" width="12" height="16" rx="2"/><path d="M9 8h6M9 12h6M9 16h3"/></svg></span><strong>Dados</strong><span>Bytes e bits, com prefixos decimais e binários.</span></a><a class="card" href="energia/"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M13 3L6 13h5l-1 8 8-12h-5l0-6z"/></svg></span><strong>Energia</strong><span>Joules, calorias, quilowatts-hora e BTU.</span></a><a class="card" href="pressao/"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><path d="M12 12l3-4"/><path d="M12 7v1"/></svg></span><strong>Pressão</strong><span>Pascal, bar, psi e atmosferas.</span></a><a class="card" href="potencia/"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M9 8V4M15 8V4"/><path d="M8 8h8v5a4 4 0 0 1-8 0V8z"/><path d="M12 17v3"/></svg></span><strong>Potência</strong><span>Watts, quilowatts e cavalos.</span></a><a class="card" href="angulo/"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 18h14"/><path d="M5 18L17 7"/><path d="M8 18a4 4 0 0 1 3.2-3.9"/></svg></span><strong>Ângulo</strong><span>Graus, radianos e grados.</span></a><a class="card" href="frequencia/"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h2l2-5 3 10 2-5h2l2 3 1-1h2"/></svg></span><strong>Frequência</strong><span>Hertz e rotações por minuto.</span></a><a class="card" href="combustivel/"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s5 5.2 5 9a5 5 0 0 1-10 0c0-3.8 5-9 5-9z"/></svg></span><strong>Consumo</strong><span>L/100 km, mpg e quilómetros por litro.</span></a><a class="card" href="forca/"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h12"/><path d="M13 7l5 5-5 5"/><path d="M4 7v10"/></svg></span><strong>Força</strong><span>Newtons, quilograma-força e libra-força.</span></a><a class="card" href="cozinha/"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M8 10h8v2a4 4 0 0 1-8 0v-2z"/><path d="M12 16v3M9 20h6"/><path d="M8 7V4M12 7V3M16 7V4"/></svg></span><strong>Cozinha</strong><span>Chávenas, colheres e mililitros.</span></a></div></section>
+      <section class="home-popular"><h2>Conversões comuns</h2><div class="pills"><a href="cm-para-polegadas/">centímetro para polegada</a><a href="km-para-milhas/">quilómetro para milha</a><a href="kg-para-libras/">quilograma para libra</a><a href="celsius-para-fahrenheit/">grau Celsius para grau Fahrenheit</a><a href="litros-para-galoes/">litro para galão americano</a><a href="mps-para-kmh/">metro por segundo para quilómetro por hora</a><a href="mb-para-gb/">megabyte para gigabyte</a><a href="kwh-para-mj/">quilowatt-hora para megajoule</a><a href="bar-para-psi/">bar para libra por polegada quadrada</a><a href="cv-para-kw/">cavalo-vapor para quilowatt</a></div></section>
+      <aside class="ad-slot ad-bottom" data-ad-slot="bottom" hidden><p class="ad-label">Anúncio</p><div class="ad-frame" data-ad-frame="bottom"></div></aside>
+    </div><aside class="sidebar"><aside class="ad-slot ad-side" data-ad-slot="side" hidden><p class="ad-label">Anúncio</p><div class="ad-frame" data-ad-frame="side"></div></aside></aside></div>
+</main>
+<footer class="footer">
+      <nav aria-label="ConvSpark">
+        <a href="../pt/sobre/">Sobre</a>
+        <a href="../pt/privacidade/">Privacidade</a>
+        <a id="report-problem" href="mailto:error@convspark.com" data-subject="Relato de erro convspark: " data-prompt="Descreva o problema. O que aconteceu e o que esperava?">Comunicar um problema</a>
+        <button type="button" class="text-link" id="cookie-settings">Definições de cookies</button>
+      </nav>
+      <p>O ConvSpark corre inteiramente no seu navegador.</p>
+    </footer>
+</div>
+<script src="../assets/config.js?v=dbb5358bf6"></script>
+<script src="../assets/consent.js?v=dbb5358bf6"></script>
+<script src="../assets/suggest.js?v=dbb5358bf6"></script>
+<script type="module" src="../assets/app.js?v=dbb5358bf6"></script>
+</body>
+</html>

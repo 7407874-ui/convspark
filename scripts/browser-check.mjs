@@ -1,3 +1,4 @@
+import { ACTIVE_LANGS } from "../src/meta.mjs";
 import { spawn } from "node:child_process";
 import { createServer } from "node:http";
 import { existsSync, readFileSync, statSync } from "node:fs";
@@ -158,7 +159,7 @@ await check("mobile converter", async () => {
     document.querySelector("[data-lang-button]").click();
     document.querySelectorAll("#lang-menu a").length
   `);
-  assert(languages === 2, `language menu has ${languages} links`);
+  assert(languages === ACTIVE_LANGS.length, `language menu has ${languages} links`);
   const accepted = await evaluate(`
     document.getElementById("consent-accept").click();
     localStorage.getItem("convspark.consent")

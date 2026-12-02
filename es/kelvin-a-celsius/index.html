@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es" dir="ltr" data-lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta id="theme-color" name="theme-color" content="#f3efe6">
+<meta id="color-scheme" name="color-scheme" content="light dark">
+<script>
+(function () {
+  var mode = "auto";
+  try {
+    var stored = localStorage.getItem("convspark.theme");
+    if (stored === "light" || stored === "dark" || stored === "auto") mode = stored;
+  } catch (e) {}
+  var root = document.documentElement;
+  root.setAttribute("data-theme", mode);
+  var dark = mode === "dark" || (mode !== "light" && window.matchMedia("(prefers-color-scheme: dark)").matches);
+  root.style.colorScheme = dark ? "dark" : "light";
+  var theme = document.getElementById("theme-color");
+  if (theme) theme.setAttribute("content", dark ? "#141311" : "#f3efe6");
+  var scheme = document.getElementById("color-scheme");
+  if (scheme) scheme.setAttribute("content", mode === "auto" ? "light dark" : (dark ? "dark" : "light"));
+})();
+</script>
+<title>kelvin a grado Celsius – ConvSpark</title>
+<meta name="description" content="Convertir kelvin a grado Celsius. 1 kelvin = -272,15 grado Celsius.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://convspark.com/es/kelvin-a-celsius/">
+<link rel="alternate" hreflang="en" href="https://convspark.com/en/kelvin-to-celsius/">
+<link rel="alternate" hreflang="en-GB" href="https://convspark.com/en-GB/kelvin-to-celsius/">
+<link rel="alternate" hreflang="de" href="https://convspark.com/de/kelvin-in-celsius/">
+<link rel="alternate" hreflang="fr" href="https://convspark.com/fr/kelvin-en-celsius/">
+<link rel="alternate" hreflang="es" href="https://convspark.com/es/kelvin-a-celsius/">
+<link rel="alternate" hreflang="nb" href="https://convspark.com/no/kelvin-til-celsius/">
+<link rel="alternate" hreflang="fi" href="https://convspark.com/fi/kelvin-ksi-celsius/">
+<link rel="alternate" hreflang="pt" href="https://convspark.com/pt/kelvin-para-celsius/">
+<link rel="alternate" hreflang="sv" href="https://convspark.com/sv/kelvin-till-celsius/">
+<link rel="alternate" hreflang="x-default" href="https://convspark.com/en/kelvin-to-celsius/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ConvSpark">
+<meta property="og:title" content="kelvin a grado Celsius – ConvSpark">
+<meta property="og:description" content="Convertir kelvin a grado Celsius. 1 kelvin = -272,15 grado Celsius.">
+<meta property="og:url" content="https://convspark.com/es/kelvin-a-celsius/">
+<meta property="og:locale" content="es_ES">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="kelvin a grado Celsius – ConvSpark">
+<meta name="twitter:description" content="Convertir kelvin a grado Celsius. 1 kelvin = -272,15 grado Celsius.">
+<link rel="icon" href="../../assets/favicon.svg?v=dbb5358bf6" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="stylesheet" href="../../assets/style.css?v=dbb5358bf6">
+<script>try{if(localStorage.getItem("convspark.consent"))document.documentElement.classList.add("consent-known");}catch(e){}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://convspark.com/es/"},{"@type":"ListItem","position":2,"name":"Temperatura","item":"https://convspark.com/es/temperatura/"},{"@type":"ListItem","position":3,"name":"kelvin a grado Celsius","item":"https://convspark.com/es/kelvin-a-celsius/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿Cuántos grado Celsius hay en 1 kelvin?","acceptedAnswer":{"@type":"Answer","text":"1 kelvin equivale a -272,15 grado Celsius."}},{"@type":"Question","name":"¿Cómo convierto kelvin a grado Celsius?","acceptedAnswer":{"@type":"Answer","text":"Usa °C = K × 1 − 273,15. Escribe un valor y el resultado se actualiza al escribir."}}]}]}</script>
+</head>
+<body data-lang="es" data-root="../" data-search="../search.json">
+<a class="skip" href="#content">Saltar al contenido</a>
+<div class="wrap">
+<aside id="suggest" class="banner" hidden>
+      <p id="suggest-text"></p>
+      <div class="banner-actions">
+        <button type="button" class="btn primary" id="suggest-yes"></button>
+        <button type="button" class="btn ghost" id="suggest-no"></button>
+      </div>
+    </aside>
+    <section id="consent" class="banner" aria-labelledby="consent-title">
+      <h2 id="consent-title">Cookies y almacenamiento</h2>
+      <p>ConvSpark no pone cookies y no carga anuncios, analítica ni otro contenido de terceros. La elección de idioma y esta elección se guardan en localStorage de este dispositivo. Si más adelante hay anuncios o analítica, solo se cargan después de que lo permitas.</p>
+      <div class="banner-actions">
+        <button type="button" class="btn primary" id="consent-accept">Aceptar todo</button>
+        <button type="button" class="btn ghost" id="consent-necessary">Solo las necesarias</button>
+        <button type="button" class="btn ghost" id="consent-settings" aria-expanded="false" aria-controls="consent-panel">Ajustes</button>
+      </div>
+      <div id="consent-panel" hidden>
+        <div class="checks">
+          <label><input type="checkbox" checked disabled> <span><strong>Necesarias</strong><br><span class="hint">Guarda esta elección y tu idioma en localStorage de este dispositivo. Siempre activas.</span></span></label>
+          <label><input type="checkbox" id="consent-ads"> <span><strong>Anuncios</strong><br><span class="hint">Reservado para una red publicitaria futura. Hoy no se carga nada.</span></span></label>
+          <label><input type="checkbox" id="consent-analytics"> <span><strong>Analítica</strong><br><span class="hint">Reservado para una medición futura. Hoy no se carga nada.</span></span></label>
+        </div>
+        <p><button type="button" class="btn primary" id="consent-save">Guardar</button></p>
+      </div>
+    </section>
+<header class="top">
+      <a class="brand" href="../../es/"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+  <rect x="1" y="1" width="30" height="30" rx="8" fill="currentColor"/>
+  <path d="M7 18h5.2l1.6-4 2.7 7 1.7-4H25" fill="none" stroke="#fff7ef" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="23.5" cy="9" r="1.6" fill="#ffb089"/>
+</svg><span>ConvSpark</span></a>
+      <form class="search" role="search" action="../../es/" method="get">
+        <label class="sr-only" for="q">Buscar unidades y conversiones</label>
+        <input id="q" name="q" type="search" autocomplete="off" placeholder="Busca, por ejemplo cm a pulgadas" aria-autocomplete="list" aria-controls="search-results" aria-expanded="false" data-empty="Sin resultados.">
+        <ul id="search-results" class="search-results" role="listbox" hidden></ul>
+      </form>
+      <div class="theme">
+        <button type="button" class="theme-btn" id="theme-button" aria-haspopup="menu" aria-expanded="false" aria-controls="theme-menu" aria-label="undefined: undefined" data-label-group="undefined" data-label-auto="undefined" data-label-light="undefined" data-label-dark="undefined">
+          <svg class="theme-icon theme-icon-auto" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 0 0 16z" fill="currentColor" stroke="none"/></svg>
+          <svg class="theme-icon theme-icon-light" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4 12H2M22 12h-2M5 5l1.5 1.5M17.5 17.5L19 19M19 5l-1.5 1.5M6.5 17.5L5 19"/></svg>
+          <svg class="theme-icon theme-icon-dark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 14.5A8.5 8.5 0 0 1 9.5 3 7 7 0 1 0 21 14.5z"/></svg>
+        </button>
+        <ul id="theme-menu" class="menu" role="menu" hidden>
+          <li role="none"><button type="button" role="menuitemradio" data-theme-choice="auto" aria-checked="true">undefined</button></li>
+          <li role="none"><button type="button" role="menuitemradio" data-theme-choice="light" aria-checked="false">undefined</button></li>
+          <li role="none"><button type="button" role="menuitemradio" data-theme-choice="dark" aria-checked="false">undefined</button></li>
+        </ul>
+      </div>
+      <nav class="lang" aria-label="Idioma">
+        <button type="button" class="lang-btn" data-lang-button aria-expanded="false" aria-controls="lang-menu">
+          <img class="flag" src="../../assets/flags/es.svg?v=dbb5358bf6" alt="" width="20" height="14">
+          <span>Español</span>
+        </button>
+        <ul id="lang-menu" class="menu" hidden><li><a href="../../en/kelvin-to-celsius/" hreflang="en" lang="en" data-lang="en"><img class="flag" src="../../assets/flags/en.svg?v=dbb5358bf6" alt="" width="20" height="14">English</a></li><li><a href="../../en-GB/kelvin-to-celsius/" hreflang="en-GB" lang="en-GB" data-lang="en-GB"><img class="flag" src="../../assets/flags/en-GB.svg?v=dbb5358bf6" alt="" width="20" height="14">English (UK)</a></li><li><a href="../../de/kelvin-in-celsius/" hreflang="de" lang="de" data-lang="de"><img class="flag" src="../../assets/flags/de.svg?v=dbb5358bf6" alt="" width="20" height="14">Deutsch</a></li><li><a href="../../fr/kelvin-en-celsius/" hreflang="fr" lang="fr" data-lang="fr"><img class="flag" src="../../assets/flags/fr.svg?v=dbb5358bf6" alt="" width="20" height="14">Français</a></li><li><a href="../../es/kelvin-a-celsius/" hreflang="es" lang="es" data-lang="es" aria-current="page"><img class="flag" src="../../assets/flags/es.svg?v=dbb5358bf6" alt="" width="20" height="14">Español</a></li><li><a href="../../no/kelvin-til-celsius/" hreflang="nb" lang="nb" data-lang="no"><img class="flag" src="../../assets/flags/no.svg?v=dbb5358bf6" alt="" width="20" height="14">Norsk</a></li><li><a href="../../fi/kelvin-ksi-celsius/" hreflang="fi" lang="fi" data-lang="fi"><img class="flag" src="../../assets/flags/fi.svg?v=dbb5358bf6" alt="" width="20" height="14">Suomi</a></li><li><a href="../../pt/kelvin-para-celsius/" hreflang="pt" lang="pt" data-lang="pt"><img class="flag" src="../../assets/flags/pt.svg?v=dbb5358bf6" alt="" width="20" height="14">Português</a></li><li><a href="../../sv/kelvin-till-celsius/" hreflang="sv" lang="sv" data-lang="sv"><img class="flag" src="../../assets/flags/sv.svg?v=dbb5358bf6" alt="" width="20" height="14">Svenska</a></li></ul>
+      </nav>
+    </header>
+<aside class="ad-slot ad-top" data-ad-slot="top" hidden><p class="ad-label">Anuncio</p><div class="ad-frame" data-ad-frame="top"></div></aside>
+<main id="content">
+<nav class="crumbs" aria-label="Miga de pan"><ol><li><a href="../../es/">Inicio</a></li><li><a href="../../es/temperatura/">Temperatura</a></li><li aria-current="page">kelvin a grado Celsius</li></ol></nav>
+      <div class="layout"><div class="primary">
+        <h1>kelvin a grado Celsius</h1>
+        <p>Convierte kelvin a grado Celsius. El resultado se actualiza mientras escribes.</p>
+        <noscript><p>La conversión en vivo necesita JavaScript. La tabla de abajo sigue siendo correcta.</p></noscript>
+        <form id="converter" class="panel" action="#content" data-line="{amount} {from} = {value} {to}" data-invalid="Escribe un número." data-copied="Copiado" data-copyfail="No se pudo copiar">
+      <div class="field"><label for="amount">Valor</label><input id="amount" name="amount" type="text" inputmode="decimal" autocomplete="off" value="1"></div>
+      <div class="unit-row">
+        <div class="field"><label for="from">De</label><select id="from"><option value="C">grado Celsius (°C)</option><option value="F">grado Fahrenheit (°F)</option><option value="K" selected>kelvin (K)</option><option value="R">grado Rankine (°R)</option></select></div>
+        <button type="button" class="btn ghost swap" id="swap">Invertir</button>
+        <div class="field"><label for="to">A</label><select id="to"><option value="C" selected>grado Celsius (°C)</option><option value="F">grado Fahrenheit (°F)</option><option value="K">kelvin (K)</option><option value="R">grado Rankine (°R)</option></select></div>
+      </div>
+      <p id="result" class="result" aria-live="polite"></p>
+      <fieldset class="precision"><legend>Precisión</legend>
+        <label><input type="radio" name="precision" value="sig" checked> Cifras significativas</label>
+        <label><input type="radio" name="precision" value="dec"> Decimales</label>
+        <label for="digits">Cifras</label>
+        <input id="digits" type="number" min="1" max="12" value="10">
+      </fieldset>
+      <div class="actions"><button type="button" class="btn primary" id="copy">Copiar resultado</button></div>
+      <p id="copy-status" class="sr-only" aria-live="polite"></p>
+    </form>
+    <script type="application/json" id="conv-data">{"units":[{"id":"C","symbol":"°C","name":"grado Celsius","type":"affine","scale":1,"offset":273.15,"samples":[-40,-17.78,0,10,20,25,37,100]},{"id":"F","symbol":"°F","name":"grado Fahrenheit","type":"affine","scale":0.5555555555555556,"offset":255.3722222222222,"samples":[-40,0,32,50,68,98.6,212]},{"id":"K","symbol":"K","name":"kelvin","type":"affine","scale":1,"offset":0,"samples":[0,255.372,273.15,293.15,310.15,373.15]},{"id":"R","symbol":"°R","name":"grado Rankine","type":"affine","scale":0.5555555555555556,"offset":0,"samples":[0,491.67,527.67,671.67]}],"from":"K","to":"C"}</script>
+        <p id="formula" class="formula">°C = K × 1 − 273,15</p>
+        <aside class="ad-slot ad-mid" data-ad-slot="mid" hidden><p class="ad-label">Anuncio</p><div class="ad-frame" data-ad-frame="mid"></div></aside>
+        <div class="table-wrap"><table>
+      <caption>Valores habituales</caption>
+      <thead><tr><th id="table-from" scope="col">kelvin</th><th id="table-to" scope="col">grado Celsius</th></tr></thead>
+      <tbody id="value-body"><tr><td>0</td><td>-273,15</td></tr><tr><td>255,372</td><td>-17,778</td></tr><tr><td>273,15</td><td>0</td></tr><tr><td>293,15</td><td>20</td></tr><tr><td>310,15</td><td>37</td></tr><tr><td>373,15</td><td>100</td></tr></tbody>
+    </table></div>
+        <section class="faq" aria-labelledby="faq-title"><h2 id="faq-title">Conversión</h2>
+          <article><h3>¿Cuántos grado Celsius hay en 1 kelvin?</h3><p>1 kelvin equivale a -272,15 grado Celsius.</p></article>
+          <article><h3>¿Cómo convierto kelvin a grado Celsius?</h3><p>Usa °C = K × 1 − 273,15. Escribe un valor y el resultado se actualiza al escribir.</p></article>
+        </section>
+        <aside class="ad-slot ad-bottom" data-ad-slot="bottom" hidden><p class="ad-label">Anuncio</p><div class="ad-frame" data-ad-frame="bottom"></div></aside>
+      </div><aside class="sidebar"><aside class="ad-slot ad-side" data-ad-slot="side" hidden><p class="ad-label">Anuncio</p><div class="ad-frame" data-ad-frame="side"></div></aside><section class="sidebar-block"><h2>Más conversiones</h2><div class="pills"><a href="../celsius-a-fahrenheit/">grado Celsius a grado Fahrenheit</a><a href="../fahrenheit-a-celsius/">grado Fahrenheit a grado Celsius</a><a href="../celsius-a-kelvin/">grado Celsius a kelvin</a><a href="../fahrenheit-a-kelvin/">grado Fahrenheit a kelvin</a></div></section></aside></div>
+</main>
+<footer class="footer">
+      <nav aria-label="ConvSpark">
+        <a href="../../es/acerca/">Acerca de</a>
+        <a href="../../es/privacidad/">Privacidad</a>
+        <a id="report-problem" href="mailto:error@convspark.com" data-subject="Aviso de error convspark: " data-prompt="Describe el problema. Qué ocurrió y qué esperabas?">Informar de un problema</a>
+        <button type="button" class="text-link" id="cookie-settings">Ajustes de cookies</button>
+      </nav>
+      <p>ConvSpark funciona por completo en tu navegador.</p>
+    </footer>
+</div>
+<script src="../../assets/config.js?v=dbb5358bf6"></script>
+<script src="../../assets/consent.js?v=dbb5358bf6"></script>
+<script src="../../assets/suggest.js?v=dbb5358bf6"></script>
+<script type="module" src="../../assets/app.js?v=dbb5358bf6"></script>
+</body>
+</html>

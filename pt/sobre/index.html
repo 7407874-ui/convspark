@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt" dir="ltr" data-lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta id="theme-color" name="theme-color" content="#f3efe6">
+<meta id="color-scheme" name="color-scheme" content="light dark">
+<script>
+(function () {
+  var mode = "auto";
+  try {
+    var stored = localStorage.getItem("convspark.theme");
+    if (stored === "light" || stored === "dark" || stored === "auto") mode = stored;
+  } catch (e) {}
+  var root = document.documentElement;
+  root.setAttribute("data-theme", mode);
+  var dark = mode === "dark" || (mode !== "light" && window.matchMedia("(prefers-color-scheme: dark)").matches);
+  root.style.colorScheme = dark ? "dark" : "light";
+  var theme = document.getElementById("theme-color");
+  if (theme) theme.setAttribute("content", dark ? "#141311" : "#f3efe6");
+  var scheme = document.getElementById("color-scheme");
+  if (scheme) scheme.setAttribute("content", mode === "auto" ? "light dark" : (dark ? "dark" : "light"));
+})();
+</script>
+<title>Sobre o ConvSpark – ConvSpark</title>
+<meta name="description" content="O ConvSpark converte unidades do dia a dia no navegador. Não há conta nem nada para instalar.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://convspark.com/pt/sobre/">
+<link rel="alternate" hreflang="en" href="https://convspark.com/en/about/">
+<link rel="alternate" hreflang="en-GB" href="https://convspark.com/en-GB/about/">
+<link rel="alternate" hreflang="de" href="https://convspark.com/de/ueber/">
+<link rel="alternate" hreflang="fr" href="https://convspark.com/fr/a-propos/">
+<link rel="alternate" hreflang="es" href="https://convspark.com/es/acerca/">
+<link rel="alternate" hreflang="nb" href="https://convspark.com/no/om/">
+<link rel="alternate" hreflang="fi" href="https://convspark.com/fi/tietoa/">
+<link rel="alternate" hreflang="pt" href="https://convspark.com/pt/sobre/">
+<link rel="alternate" hreflang="sv" href="https://convspark.com/sv/om/">
+<link rel="alternate" hreflang="x-default" href="https://convspark.com/en/about/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ConvSpark">
+<meta property="og:title" content="Sobre o ConvSpark – ConvSpark">
+<meta property="og:description" content="O ConvSpark converte unidades do dia a dia no navegador. Não há conta nem nada para instalar.">
+<meta property="og:url" content="https://convspark.com/pt/sobre/">
+<meta property="og:locale" content="pt_PT">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Sobre o ConvSpark – ConvSpark">
+<meta name="twitter:description" content="O ConvSpark converte unidades do dia a dia no navegador. Não há conta nem nada para instalar.">
+<link rel="icon" href="../../assets/favicon.svg?v=dbb5358bf6" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="stylesheet" href="../../assets/style.css?v=dbb5358bf6">
+<script>try{if(localStorage.getItem("convspark.consent"))document.documentElement.classList.add("consent-known");}catch(e){}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Início","item":"https://convspark.com/pt/"},{"@type":"ListItem","position":2,"name":"Sobre","item":"https://convspark.com/pt/sobre/"}]}]}</script>
+</head>
+<body data-lang="pt" data-root="../" data-search="../search.json">
+<a class="skip" href="#content">Saltar para o conteúdo</a>
+<div class="wrap">
+<aside id="suggest" class="banner" hidden>
+      <p id="suggest-text"></p>
+      <div class="banner-actions">
+        <button type="button" class="btn primary" id="suggest-yes"></button>
+        <button type="button" class="btn ghost" id="suggest-no"></button>
+      </div>
+    </aside>
+    <section id="consent" class="banner" aria-labelledby="consent-title">
+      <h2 id="consent-title">Cookies e armazenamento</h2>
+      <p>O ConvSpark não define cookies e não carrega anúncios, análise nem outro conteúdo de terceiros. A escolha de idioma e esta escolha ficam no localStorage deste dispositivo. Anúncios ou análise futuros só carregam depois de os permitir.</p>
+      <div class="banner-actions">
+        <button type="button" class="btn primary" id="consent-accept">Aceitar tudo</button>
+        <button type="button" class="btn ghost" id="consent-necessary">Apenas os necessários</button>
+        <button type="button" class="btn ghost" id="consent-settings" aria-expanded="false" aria-controls="consent-panel">Definições</button>
+      </div>
+      <div id="consent-panel" hidden>
+        <div class="checks">
+          <label><input type="checkbox" checked disabled> <span><strong>Necessários</strong><br><span class="hint">Guarda esta escolha e o seu idioma no localStorage deste dispositivo. Sempre ativos.</span></span></label>
+          <label><input type="checkbox" id="consent-ads"> <span><strong>Anúncios</strong><br><span class="hint">Reservado a uma rede de anúncios futura. Hoje não se carrega nada.</span></span></label>
+          <label><input type="checkbox" id="consent-analytics"> <span><strong>Análise</strong><br><span class="hint">Reservado a medição futura. Hoje não se carrega nada.</span></span></label>
+        </div>
+        <p><button type="button" class="btn primary" id="consent-save">Guardar</button></p>
+      </div>
+    </section>
+<header class="top">
+      <a class="brand" href="../../pt/"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+  <rect x="1" y="1" width="30" height="30" rx="8" fill="currentColor"/>
+  <path d="M7 18h5.2l1.6-4 2.7 7 1.7-4H25" fill="none" stroke="#fff7ef" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="23.5" cy="9" r="1.6" fill="#ffb089"/>
+</svg><span>ConvSpark</span></a>
+      <form class="search" role="search" action="../../pt/" method="get">
+        <label class="sr-only" for="q">Procurar unidades e conversões</label>
+        <input id="q" name="q" type="search" autocomplete="off" placeholder="Procure, por exemplo cm para polegadas" aria-autocomplete="list" aria-controls="search-results" aria-expanded="false" data-empty="Sem resultados.">
+        <ul id="search-results" class="search-results" role="listbox" hidden></ul>
+      </form>
+      <div class="theme">
+        <button type="button" class="theme-btn" id="theme-button" aria-haspopup="menu" aria-expanded="false" aria-controls="theme-menu" aria-label="undefined: undefined" data-label-group="undefined" data-label-auto="undefined" data-label-light="undefined" data-label-dark="undefined">
+          <svg class="theme-icon theme-icon-auto" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 0 0 16z" fill="currentColor" stroke="none"/></svg>
+          <svg class="theme-icon theme-icon-light" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4 12H2M22 12h-2M5 5l1.5 1.5M17.5 17.5L19 19M19 5l-1.5 1.5M6.5 17.5L5 19"/></svg>
+          <svg class="theme-icon theme-icon-dark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 14.5A8.5 8.5 0 0 1 9.5 3 7 7 0 1 0 21 14.5z"/></svg>
+        </button>
+        <ul id="theme-menu" class="menu" role="menu" hidden>
+          <li role="none"><button type="button" role="menuitemradio" data-theme-choice="auto" aria-checked="true">undefined</button></li>
+          <li role="none"><button type="button" role="menuitemradio" data-theme-choice="light" aria-checked="false">undefined</button></li>
+          <li role="none"><button type="button" role="menuitemradio" data-theme-choice="dark" aria-checked="false">undefined</button></li>
+        </ul>
+      </div>
+      <nav class="lang" aria-label="Idioma">
+        <button type="button" class="lang-btn" data-lang-button aria-expanded="false" aria-controls="lang-menu">
+          <img class="flag" src="../../assets/flags/pt.svg?v=dbb5358bf6" alt="" width="20" height="14">
+          <span>Português</span>
+        </button>
+        <ul id="lang-menu" class="menu" hidden><li><a href="../../en/about/" hreflang="en" lang="en" data-lang="en"><img class="flag" src="../../assets/flags/en.svg?v=dbb5358bf6" alt="" width="20" height="14">English</a></li><li><a href="../../en-GB/about/" hreflang="en-GB" lang="en-GB" data-lang="en-GB"><img class="flag" src="../../assets/flags/en-GB.svg?v=dbb5358bf6" alt="" width="20" height="14">English (UK)</a></li><li><a href="../../de/ueber/" hreflang="de" lang="de" data-lang="de"><img class="flag" src="../../assets/flags/de.svg?v=dbb5358bf6" alt="" width="20" height="14">Deutsch</a></li><li><a href="../../fr/a-propos/" hreflang="fr" lang="fr" data-lang="fr"><img class="flag" src="../../assets/flags/fr.svg?v=dbb5358bf6" alt="" width="20" height="14">Français</a></li><li><a href="../../es/acerca/" hreflang="es" lang="es" data-lang="es"><img class="flag" src="../../assets/flags/es.svg?v=dbb5358bf6" alt="" width="20" height="14">Español</a></li><li><a href="../../no/om/" hreflang="nb" lang="nb" data-lang="no"><img class="flag" src="../../assets/flags/no.svg?v=dbb5358bf6" alt="" width="20" height="14">Norsk</a></li><li><a href="../../fi/tietoa/" hreflang="fi" lang="fi" data-lang="fi"><img class="flag" src="../../assets/flags/fi.svg?v=dbb5358bf6" alt="" width="20" height="14">Suomi</a></li><li><a href="../../pt/sobre/" hreflang="pt" lang="pt" data-lang="pt" aria-current="page"><img class="flag" src="../../assets/flags/pt.svg?v=dbb5358bf6" alt="" width="20" height="14">Português</a></li><li><a href="../../sv/om/" hreflang="sv" lang="sv" data-lang="sv"><img class="flag" src="../../assets/flags/sv.svg?v=dbb5358bf6" alt="" width="20" height="14">Svenska</a></li></ul>
+      </nav>
+    </header>
+<aside class="ad-slot ad-top" data-ad-slot="top" hidden><p class="ad-label">Anúncio</p><div class="ad-frame" data-ad-frame="top"></div></aside>
+<main id="content">
+<nav class="crumbs" aria-label="Percurso"><ol><li><a href="../../pt/">Início</a></li><li aria-current="page">Sobre</li></ol></nav>
+      <h1>Sobre o ConvSpark</h1>
+      <p>O ConvSpark converte unidades do dia a dia no navegador. Não há conta nem nada para instalar.</p><p>As unidades lineares usam fatores internacionais exatos: 1 polegada = 2,54 cm, 1 libra = 0,45359237 kg, 1 galão americano = 3,785411784 litros e 1 milha = 1,609344 km. A temperatura usa as fórmulas habituais. O consumo aponta no sentido contrário: um mpg mais alto é um L/100 km mais baixo.</p><p>Os prefixos decimais (kB, MB, GB) são potências de 1 000. Os binários (KiB, MiB, GiB) são potências de 1 024. O cavalo-vapor métrico é 735,49875 watts. O cavalo mecânico é 745,6998715822702 watts. Um ano aqui tem 365,25 dias.</p>
+      <aside class="ad-slot ad-bottom" data-ad-slot="bottom" hidden><p class="ad-label">Anúncio</p><div class="ad-frame" data-ad-frame="bottom"></div></aside>
+</main>
+<footer class="footer">
+      <nav aria-label="ConvSpark">
+        <a href="../../pt/sobre/">Sobre</a>
+        <a href="../../pt/privacidade/">Privacidade</a>
+        <a id="report-problem" href="mailto:error@convspark.com" data-subject="Relato de erro convspark: " data-prompt="Descreva o problema. O que aconteceu e o que esperava?">Comunicar um problema</a>
+        <button type="button" class="text-link" id="cookie-settings">Definições de cookies</button>
+      </nav>
+      <p>O ConvSpark corre inteiramente no seu navegador.</p>
+    </footer>
+</div>
+<script src="../../assets/config.js?v=dbb5358bf6"></script>
+<script src="../../assets/consent.js?v=dbb5358bf6"></script>
+<script src="../../assets/suggest.js?v=dbb5358bf6"></script>
+<script type="module" src="../../assets/app.js?v=dbb5358bf6"></script>
+</body>
+</html>

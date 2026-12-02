@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="fi" dir="ltr" data-lang="fi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta id="theme-color" name="theme-color" content="#f3efe6">
+<meta id="color-scheme" name="color-scheme" content="light dark">
+<script>
+(function () {
+  var mode = "auto";
+  try {
+    var stored = localStorage.getItem("convspark.theme");
+    if (stored === "light" || stored === "dark" || stored === "auto") mode = stored;
+  } catch (e) {}
+  var root = document.documentElement;
+  root.setAttribute("data-theme", mode);
+  var dark = mode === "dark" || (mode !== "light" && window.matchMedia("(prefers-color-scheme: dark)").matches);
+  root.style.colorScheme = dark ? "dark" : "light";
+  var theme = document.getElementById("theme-color");
+  if (theme) theme.setAttribute("content", dark ? "#141311" : "#f3efe6");
+  var scheme = document.getElementById("color-scheme");
+  if (scheme) scheme.setAttribute("content", mode === "auto" ? "light dark" : (dark ? "dark" : "light"));
+})();
+</script>
+<title>Tietoa ConvSparkista – ConvSpark</title>
+<meta name="description" content="ConvSpark muuntaa arjen yksiköitä selaimessa. Tiliä ei ole eikä mitään tarvitse asentaa.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://convspark.com/fi/tietoa/">
+<link rel="alternate" hreflang="en" href="https://convspark.com/en/about/">
+<link rel="alternate" hreflang="en-GB" href="https://convspark.com/en-GB/about/">
+<link rel="alternate" hreflang="de" href="https://convspark.com/de/ueber/">
+<link rel="alternate" hreflang="fr" href="https://convspark.com/fr/a-propos/">
+<link rel="alternate" hreflang="es" href="https://convspark.com/es/acerca/">
+<link rel="alternate" hreflang="nb" href="https://convspark.com/no/om/">
+<link rel="alternate" hreflang="fi" href="https://convspark.com/fi/tietoa/">
+<link rel="alternate" hreflang="pt" href="https://convspark.com/pt/sobre/">
+<link rel="alternate" hreflang="sv" href="https://convspark.com/sv/om/">
+<link rel="alternate" hreflang="x-default" href="https://convspark.com/en/about/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ConvSpark">
+<meta property="og:title" content="Tietoa ConvSparkista – ConvSpark">
+<meta property="og:description" content="ConvSpark muuntaa arjen yksiköitä selaimessa. Tiliä ei ole eikä mitään tarvitse asentaa.">
+<meta property="og:url" content="https://convspark.com/fi/tietoa/">
+<meta property="og:locale" content="fi_FI">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Tietoa ConvSparkista – ConvSpark">
+<meta name="twitter:description" content="ConvSpark muuntaa arjen yksiköitä selaimessa. Tiliä ei ole eikä mitään tarvitse asentaa.">
+<link rel="icon" href="../../assets/favicon.svg?v=dbb5358bf6" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="stylesheet" href="../../assets/style.css?v=dbb5358bf6">
+<script>try{if(localStorage.getItem("convspark.consent"))document.documentElement.classList.add("consent-known");}catch(e){}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Alku","item":"https://convspark.com/fi/"},{"@type":"ListItem","position":2,"name":"Tietoa","item":"https://convspark.com/fi/tietoa/"}]}]}</script>
+</head>
+<body data-lang="fi" data-root="../" data-search="../search.json">
+<a class="skip" href="#content">Siirry sisältöön</a>
+<div class="wrap">
+<aside id="suggest" class="banner" hidden>
+      <p id="suggest-text"></p>
+      <div class="banner-actions">
+        <button type="button" class="btn primary" id="suggest-yes"></button>
+        <button type="button" class="btn ghost" id="suggest-no"></button>
+      </div>
+    </aside>
+    <section id="consent" class="banner" aria-labelledby="consent-title">
+      <h2 id="consent-title">Evästeet ja tallennus</h2>
+      <p>ConvSpark ei aseta evästeitä eikä lataa mainoksia, analytiikkaa tai muuta kolmannen osapuolen sisältöä. Kielivalinta ja tämä valinta tallennetaan localStorageen tällä laitteella. Mahdolliset mainokset tai analytiikka ladataan myöhemmin vain, jos sallit ne.</p>
+      <div class="banner-actions">
+        <button type="button" class="btn primary" id="consent-accept">Hyväksy kaikki</button>
+        <button type="button" class="btn ghost" id="consent-necessary">Vain välttämättömät</button>
+        <button type="button" class="btn ghost" id="consent-settings" aria-expanded="false" aria-controls="consent-panel">Asetukset</button>
+      </div>
+      <div id="consent-panel" hidden>
+        <div class="checks">
+          <label><input type="checkbox" checked disabled> <span><strong>Välttämättömät</strong><br><span class="hint">Tallentaa tämän valinnan ja kielen localStorageen tällä laitteella. Aina käytössä.</span></span></label>
+          <label><input type="checkbox" id="consent-ads"> <span><strong>Mainokset</strong><br><span class="hint">Varattu tulevalle mainosverkolle. Mitään ei ladata nyt.</span></span></label>
+          <label><input type="checkbox" id="consent-analytics"> <span><strong>Analytiikka</strong><br><span class="hint">Varattu tulevalle mittaukselle. Mitään ei ladata nyt.</span></span></label>
+        </div>
+        <p><button type="button" class="btn primary" id="consent-save">Tallenna</button></p>
+      </div>
+    </section>
+<header class="top">
+      <a class="brand" href="../../fi/"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+  <rect x="1" y="1" width="30" height="30" rx="8" fill="currentColor"/>
+  <path d="M7 18h5.2l1.6-4 2.7 7 1.7-4H25" fill="none" stroke="#fff7ef" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="23.5" cy="9" r="1.6" fill="#ffb089"/>
+</svg><span>ConvSpark</span></a>
+      <form class="search" role="search" action="../../fi/" method="get">
+        <label class="sr-only" for="q">Hae yksiköitä ja muunnoksia</label>
+        <input id="q" name="q" type="search" autocomplete="off" placeholder="Hae, esimerkiksi cm tuumiksi" aria-autocomplete="list" aria-controls="search-results" aria-expanded="false" data-empty="Ei osumia.">
+        <ul id="search-results" class="search-results" role="listbox" hidden></ul>
+      </form>
+      <div class="theme">
+        <button type="button" class="theme-btn" id="theme-button" aria-haspopup="menu" aria-expanded="false" aria-controls="theme-menu" aria-label="undefined: undefined" data-label-group="undefined" data-label-auto="undefined" data-label-light="undefined" data-label-dark="undefined">
+          <svg class="theme-icon theme-icon-auto" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 0 0 16z" fill="currentColor" stroke="none"/></svg>
+          <svg class="theme-icon theme-icon-light" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4 12H2M22 12h-2M5 5l1.5 1.5M17.5 17.5L19 19M19 5l-1.5 1.5M6.5 17.5L5 19"/></svg>
+          <svg class="theme-icon theme-icon-dark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 14.5A8.5 8.5 0 0 1 9.5 3 7 7 0 1 0 21 14.5z"/></svg>
+        </button>
+        <ul id="theme-menu" class="menu" role="menu" hidden>
+          <li role="none"><button type="button" role="menuitemradio" data-theme-choice="auto" aria-checked="true">undefined</button></li>
+          <li role="none"><button type="button" role="menuitemradio" data-theme-choice="light" aria-checked="false">undefined</button></li>
+          <li role="none"><button type="button" role="menuitemradio" data-theme-choice="dark" aria-checked="false">undefined</button></li>
+        </ul>
+      </div>
+      <nav class="lang" aria-label="Kieli">
+        <button type="button" class="lang-btn" data-lang-button aria-expanded="false" aria-controls="lang-menu">
+          <img class="flag" src="../../assets/flags/fi.svg?v=dbb5358bf6" alt="" width="20" height="14">
+          <span>Suomi</span>
+        </button>
+        <ul id="lang-menu" class="menu" hidden><li><a href="../../en/about/" hreflang="en" lang="en" data-lang="en"><img class="flag" src="../../assets/flags/en.svg?v=dbb5358bf6" alt="" width="20" height="14">English</a></li><li><a href="../../en-GB/about/" hreflang="en-GB" lang="en-GB" data-lang="en-GB"><img class="flag" src="../../assets/flags/en-GB.svg?v=dbb5358bf6" alt="" width="20" height="14">English (UK)</a></li><li><a href="../../de/ueber/" hreflang="de" lang="de" data-lang="de"><img class="flag" src="../../assets/flags/de.svg?v=dbb5358bf6" alt="" width="20" height="14">Deutsch</a></li><li><a href="../../fr/a-propos/" hreflang="fr" lang="fr" data-lang="fr"><img class="flag" src="../../assets/flags/fr.svg?v=dbb5358bf6" alt="" width="20" height="14">Français</a></li><li><a href="../../es/acerca/" hreflang="es" lang="es" data-lang="es"><img class="flag" src="../../assets/flags/es.svg?v=dbb5358bf6" alt="" width="20" height="14">Español</a></li><li><a href="../../no/om/" hreflang="nb" lang="nb" data-lang="no"><img class="flag" src="../../assets/flags/no.svg?v=dbb5358bf6" alt="" width="20" height="14">Norsk</a></li><li><a href="../../fi/tietoa/" hreflang="fi" lang="fi" data-lang="fi" aria-current="page"><img class="flag" src="../../assets/flags/fi.svg?v=dbb5358bf6" alt="" width="20" height="14">Suomi</a></li><li><a href="../../pt/sobre/" hreflang="pt" lang="pt" data-lang="pt"><img class="flag" src="../../assets/flags/pt.svg?v=dbb5358bf6" alt="" width="20" height="14">Português</a></li><li><a href="../../sv/om/" hreflang="sv" lang="sv" data-lang="sv"><img class="flag" src="../../assets/flags/sv.svg?v=dbb5358bf6" alt="" width="20" height="14">Svenska</a></li></ul>
+      </nav>
+    </header>
+<aside class="ad-slot ad-top" data-ad-slot="top" hidden><p class="ad-label">Mainos</p><div class="ad-frame" data-ad-frame="top"></div></aside>
+<main id="content">
+<nav class="crumbs" aria-label="Murupolku"><ol><li><a href="../../fi/">Alku</a></li><li aria-current="page">Tietoa</li></ol></nav>
+      <h1>Tietoa ConvSparkista</h1>
+      <p>ConvSpark muuntaa arjen yksiköitä selaimessa. Tiliä ei ole eikä mitään tarvitse asentaa.</p><p>Lineaariset yksiköt käyttävät tarkkoja kansainvälisiä kertoimia: 1 tuuma = 2,54 cm, 1 pauna = 0,45359237 kg, 1 Yhdysvaltain gallona = 3,785411784 litraa ja 1 maili = 1,609344 km. Lämpötila käyttää tavallisia kaavoja. Kulutus kulkee toiseen suuntaan: suurempi mpg on pienempi l/100 km.</p><p>Desimaaliset datan etuliitteet (kB, MB, GB) ovat 1 000:n potensseja. Binääriset (KiB, MiB, GiB) ovat 1 024:n potensseja. Metrinen hevosvoima on 735,49875 wattia. Mekaaninen hevosvoima on 745,6998715822702 wattia. Vuosi on tässä 365,25 vuorokautta.</p>
+      <aside class="ad-slot ad-bottom" data-ad-slot="bottom" hidden><p class="ad-label">Mainos</p><div class="ad-frame" data-ad-frame="bottom"></div></aside>
+</main>
+<footer class="footer">
+      <nav aria-label="ConvSpark">
+        <a href="../../fi/tietoa/">Tietoa</a>
+        <a href="../../fi/tietosuoja/">Tietosuoja</a>
+        <a id="report-problem" href="mailto:error@convspark.com" data-subject="Vikailmoitus convspark: " data-prompt="Kuvaile vika. Mitä tapahtui, ja mitä odotit?">Ilmoita virheestä</a>
+        <button type="button" class="text-link" id="cookie-settings">Evästeasetukset</button>
+      </nav>
+      <p>ConvSpark toimii kokonaan selaimessasi.</p>
+    </footer>
+</div>
+<script src="../../assets/config.js?v=dbb5358bf6"></script>
+<script src="../../assets/consent.js?v=dbb5358bf6"></script>
+<script src="../../assets/suggest.js?v=dbb5358bf6"></script>
+<script type="module" src="../../assets/app.js?v=dbb5358bf6"></script>
+</body>
+</html>

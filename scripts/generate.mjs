@@ -5,7 +5,7 @@ import { fileURLToPath } from "node:url";
 import { convert, describeConversion, formatNumber } from "../assets/convert.js";
 import { ICONS, LOGO } from "../src/icons.mjs";
 import { UI } from "../src/i18n.mjs";
-import { ACTIVE_LANGS, LANGS as ALL_LANGS, SITE } from "../src/meta.mjs";
+import { ACTIVE_LANGS, LANGS as ALL_LANGS, RTL_LANGS, SITE } from "../src/meta.mjs";
 
 const LANGS = ACTIVE_LANGS;
 for (const lang of LANGS) {
@@ -221,8 +221,9 @@ function documentHtml({ path, lang, title, description, links, jsonld, main, sea
   const robots = path === "" ? "index,follow" : "index,follow";
   const dataRoot = depth >= 2 ? "../" : "";
   const dataSearch = search ? (depth >= 2 ? "../search.json" : "search.json") : "";
+  const dir = RTL_LANGS.has(lang) ? "rtl" : "ltr";
   return `<!DOCTYPE html>
-<html lang="${esc(ui.html)}" data-lang="${esc(lang)}">
+<html lang="${esc(ui.html)}" dir="${dir}" data-lang="${esc(lang)}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -389,7 +390,7 @@ renderPage({
   search: false,
   jsonld: graph([websiteLd("", "en")]),
   main: `<h1>ConvSpark</h1>
-    <p class="lead">Choose Swedish or English. If JavaScript is available, this page opens English, or asks when your browser is set to Swedish.</p>
+    <p class="lead">Choose a language. If JavaScript is available, this page opens your language, or asks when your browser is set to Swedish.</p>
     <ul class="lang-list">${LANGS.map((lang) => `<li><a href="${lang}/" hreflang="${esc(UI[lang].html)}" lang="${esc(UI[lang].html)}" data-lang="${lang}"><img class="flag" alt="" width="20" height="14" src="assets/flags/${lang}.svg?v=${version}">${esc(UI[lang].name)}</a></li>`).join("")}</ul>
     <script>
     (function () {
@@ -397,6 +398,7 @@ renderPage({
       function map(tag) {
         if (!tag) return null;
         var value = String(tag).toLowerCase();
+        if (value === "en-gb" || value.indexOf("en-gb") === 0) return langs.indexOf("en-GB") >= 0 ? "en-GB" : (langs.indexOf("en") >= 0 ? "en" : null);
         var code = value.split("-")[0];
         if (value.indexOf("zh") === 0) code = "zh";
         if (value === "nb" || value === "nn" || value.indexOf("no") === 0) code = "no";
@@ -408,7 +410,8 @@ renderPage({
       var list = navigator.languages || [navigator.language || ""];
       var detected = null;
       for (var i = 0; i < list.length; i++) { var mapped = map(list[i]); if (mapped) { detected = mapped; break; } }
-      if (!detected || detected === "en") location.replace("en/");
+      if (detected && detected !== "sv") location.replace(detected + "/");
+      else if (!detected) location.replace("en/");
     })();
     </script>`
 });

@@ -31,7 +31,7 @@
   var index = path.indexOf(marker);
   var root = index !== -1 ? path.slice(0, index + marker.length) : "/";
   document.write('<link rel="icon" href="' + root + 'assets/favicon.svg">');
-  document.write('<link rel="stylesheet" href="' + root + 'assets/style.css?v=261a60ea66">');
+  document.write('<link rel="stylesheet" href="' + root + 'assets/style.css?v=dbb5358bf6">');
   window.__ROOT = root;
 })();
 </script>
@@ -60,7 +60,7 @@
 <script>
 (function () {
   var root = window.__ROOT || "/";
-  var langs = [{"id":"sv","name":"Svenska"},{"id":"en","name":"English"}];
+  var langs = [{"id":"en","name":"English"},{"id":"en-GB","name":"English (UK)"},{"id":"de","name":"Deutsch"},{"id":"fr","name":"Français"},{"id":"es","name":"Español"},{"id":"no","name":"Norsk"},{"id":"fi","name":"Suomi"},{"id":"pt","name":"Português"},{"id":"sv","name":"Svenska"}];
   var list = document.getElementById("missing-langs");
   langs.forEach(function (lang) {
     var item = document.createElement("li");

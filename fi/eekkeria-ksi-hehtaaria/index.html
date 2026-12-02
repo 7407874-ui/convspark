@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="fi" dir="ltr" data-lang="fi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta id="theme-color" name="theme-color" content="#f3efe6">
+<meta id="color-scheme" name="color-scheme" content="light dark">
+<script>
+(function () {
+  var mode = "auto";
+  try {
+    var stored = localStorage.getItem("convspark.theme");
+    if (stored === "light" || stored === "dark" || stored === "auto") mode = stored;
+  } catch (e) {}
+  var root = document.documentElement;
+  root.setAttribute("data-theme", mode);
+  var dark = mode === "dark" || (mode !== "light" && window.matchMedia("(prefers-color-scheme: dark)").matches);
+  root.style.colorScheme = dark ? "dark" : "light";
+  var theme = document.getElementById("theme-color");
+  if (theme) theme.setAttribute("content", dark ? "#141311" : "#f3efe6");
+  var scheme = document.getElementById("color-scheme");
+  if (scheme) scheme.setAttribute("content", mode === "auto" ? "light dark" : (dark ? "dark" : "light"));
+})();
+</script>
+<title>eekkeri → hehtaari – ConvSpark</title>
+<meta name="description" content="Muunna eekkeri yksiköksi hehtaari. 1 eekkeri = 0,4046856422 hehtaari.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://convspark.com/fi/eekkeria-ksi-hehtaaria/">
+<link rel="alternate" hreflang="en" href="https://convspark.com/en/acres-to-hectares/">
+<link rel="alternate" hreflang="en-GB" href="https://convspark.com/en-GB/acres-to-hectares/">
+<link rel="alternate" hreflang="de" href="https://convspark.com/de/acre-in-hektar/">
+<link rel="alternate" hreflang="fr" href="https://convspark.com/fr/acres-en-hectares/">
+<link rel="alternate" hreflang="es" href="https://convspark.com/es/acres-a-hectareas/">
+<link rel="alternate" hreflang="nb" href="https://convspark.com/no/acre-til-hektar/">
+<link rel="alternate" hreflang="fi" href="https://convspark.com/fi/eekkeria-ksi-hehtaaria/">
+<link rel="alternate" hreflang="pt" href="https://convspark.com/pt/acres-para-hectares/">
+<link rel="alternate" hreflang="sv" href="https://convspark.com/sv/acre-till-hektar/">
+<link rel="alternate" hreflang="x-default" href="https://convspark.com/en/acres-to-hectares/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ConvSpark">
+<meta property="og:title" content="eekkeri → hehtaari – ConvSpark">
+<meta property="og:description" content="Muunna eekkeri yksiköksi hehtaari. 1 eekkeri = 0,4046856422 hehtaari.">
+<meta property="og:url" content="https://convspark.com/fi/eekkeria-ksi-hehtaaria/">
+<meta property="og:locale" content="fi_FI">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="eekkeri → hehtaari – ConvSpark">
+<meta name="twitter:description" content="Muunna eekkeri yksiköksi hehtaari. 1 eekkeri = 0,4046856422 hehtaari.">
+<link rel="icon" href="../../assets/favicon.svg?v=dbb5358bf6" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="stylesheet" href="../../assets/style.css?v=dbb5358bf6">
+<script>try{if(localStorage.getItem("convspark.consent"))document.documentElement.classList.add("consent-known");}catch(e){}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Alku","item":"https://convspark.com/fi/"},{"@type":"ListItem","position":2,"name":"Pinta-ala","item":"https://convspark.com/fi/pinta-ala/"},{"@type":"ListItem","position":3,"name":"eekkeri → hehtaari","item":"https://convspark.com/fi/eekkeria-ksi-hehtaaria/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Montako hehtaari on yhdessä eekkeri?","acceptedAnswer":{"@type":"Answer","text":"1 eekkeri on 0,4046856422 hehtaari."}},{"@type":"Question","name":"Miten muunnan yksikön eekkeri yksiköksi hehtaari?","acceptedAnswer":{"@type":"Answer","text":"Käytä kaavaa ha = acre × 0,4046856422. Kirjoita arvo, niin tulos päivittyy kirjoittaessasi."}}]}]}</script>
+</head>
+<body data-lang="fi" data-root="../" data-search="../search.json">
+<a class="skip" href="#content">Siirry sisältöön</a>
+<div class="wrap">
+<aside id="suggest" class="banner" hidden>
+      <p id="suggest-text"></p>
+      <div class="banner-actions">
+        <button type="button" class="btn primary" id="suggest-yes"></button>
+        <button type="button" class="btn ghost" id="suggest-no"></button>
+      </div>
+    </aside>
+    <section id="consent" class="banner" aria-labelledby="consent-title">
+      <h2 id="consent-title">Evästeet ja tallennus</h2>
+      <p>ConvSpark ei aseta evästeitä eikä lataa mainoksia, analytiikkaa tai muuta kolmannen osapuolen sisältöä. Kielivalinta ja tämä valinta tallennetaan localStorageen tällä laitteella. Mahdolliset mainokset tai analytiikka ladataan myöhemmin vain, jos sallit ne.</p>
+      <div class="banner-actions">
+        <button type="button" class="btn primary" id="consent-accept">Hyväksy kaikki</button>
+        <button type="button" class="btn ghost" id="consent-necessary">Vain välttämättömät</button>
+        <button type="button" class="btn ghost" id="consent-settings" aria-expanded="false" aria-controls="consent-panel">Asetukset</button>
+      </div>
+      <div id="consent-panel" hidden>
+        <div class="checks">
+          <label><input type="checkbox" checked disabled> <span><strong>Välttämättömät</strong><br><span class="hint">Tallentaa tämän valinnan ja kielen localStorageen tällä laitteella. Aina käytössä.</span></span></label>
+          <label><input type="checkbox" id="consent-ads"> <span><strong>Mainokset</strong><br><span class="hint">Varattu tulevalle mainosverkolle. Mitään ei ladata nyt.</span></span></label>
+          <label><input type="checkbox" id="consent-analytics"> <span><strong>Analytiikka</strong><br><span class="hint">Varattu tulevalle mittaukselle. Mitään ei ladata nyt.</span></span></label>
+        </div>
+        <p><button type="button" class="btn primary" id="consent-save">Tallenna</button></p>
+      </div>
+    </section>
+<header class="top">
+      <a class="brand" href="../../fi/"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+  <rect x="1" y="1" width="30" height="30" rx="8" fill="currentColor"/>
+  <path d="M7 18h5.2l1.6-4 2.7 7 1.7-4H25" fill="none" stroke="#fff7ef" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="23.5" cy="9" r="1.6" fill="#ffb089"/>
+</svg><span>ConvSpark</span></a>
+      <form class="search" role="search" action="../../fi/" method="get">
+        <label class="sr-only" for="q">Hae yksiköitä ja muunnoksia</label>
+        <input id="q" name="q" type="search" autocomplete="off" placeholder="Hae, esimerkiksi cm tuumiksi" aria-autocomplete="list" aria-controls="search-results" aria-expanded="false" data-empty="Ei osumia.">
+        <ul id="search-results" class="search-results" role="listbox" hidden></ul>
+      </form>
+      <div class="theme">
+        <button type="button" class="theme-btn" id="theme-button" aria-haspopup="menu" aria-expanded="false" aria-controls="theme-menu" aria-label="undefined: undefined" data-label-group="undefined" data-label-auto="undefined" data-label-light="undefined" data-label-dark="undefined">
+          <svg class="theme-icon theme-icon-auto" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 0 0 16z" fill="currentColor" stroke="none"/></svg>
+          <svg class="theme-icon theme-icon-light" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4 12H2M22 12h-2M5 5l1.5 1.5M17.5 17.5L19 19M19 5l-1.5 1.5M6.5 17.5L5 19"/></svg>
+          <svg class="theme-icon theme-icon-dark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 14.5A8.5 8.5 0 0 1 9.5 3 7 7 0 1 0 21 14.5z"/></svg>
+        </button>
+        <ul id="theme-menu" class="menu" role="menu" hidden>
+          <li role="none"><button type="button" role="menuitemradio" data-theme-choice="auto" aria-checked="true">undefined</button></li>
+          <li role="none"><button type="button" role="menuitemradio" data-theme-choice="light" aria-checked="false">undefined</button></li>
+          <li role="none"><button type="button" role="menuitemradio" data-theme-choice="dark" aria-checked="false">undefined</button></li>
+        </ul>
+      </div>
+      <nav class="lang" aria-label="Kieli">
+        <button type="button" class="lang-btn" data-lang-button aria-expanded="false" aria-controls="lang-menu">
+          <img class="flag" src="../../assets/flags/fi.svg?v=dbb5358bf6" alt="" width="20" height="14">
+          <span>Suomi</span>
+        </button>
+        <ul id="lang-menu" class="menu" hidden><li><a href="../../en/acres-to-hectares/" hreflang="en" lang="en" data-lang="en"><img class="flag" src="../../assets/flags/en.svg?v=dbb5358bf6" alt="" width="20" height="14">English</a></li><li><a href="../../en-GB/acres-to-hectares/" hreflang="en-GB" lang="en-GB" data-lang="en-GB"><img class="flag" src="../../assets/flags/en-GB.svg?v=dbb5358bf6" alt="" width="20" height="14">English (UK)</a></li><li><a href="../../de/acre-in-hektar/" hreflang="de" lang="de" data-lang="de"><img class="flag" src="../../assets/flags/de.svg?v=dbb5358bf6" alt="" width="20" height="14">Deutsch</a></li><li><a href="../../fr/acres-en-hectares/" hreflang="fr" lang="fr" data-lang="fr"><img class="flag" src="../../assets/flags/fr.svg?v=dbb5358bf6" alt="" width="20" height="14">Français</a></li><li><a href="../../es/acres-a-hectareas/" hreflang="es" lang="es" data-lang="es"><img class="flag" src="../../assets/flags/es.svg?v=dbb5358bf6" alt="" width="20" height="14">Español</a></li><li><a href="../../no/acre-til-hektar/" hreflang="nb" lang="nb" data-lang="no"><img class="flag" src="../../assets/flags/no.svg?v=dbb5358bf6" alt="" width="20" height="14">Norsk</a></li><li><a href="../../fi/eekkeria-ksi-hehtaaria/" hreflang="fi" lang="fi" data-lang="fi" aria-current="page"><img class="flag" src="../../assets/flags/fi.svg?v=dbb5358bf6" alt="" width="20" height="14">Suomi</a></li><li><a href="../../pt/acres-para-hectares/" hreflang="pt" lang="pt" data-lang="pt"><img class="flag" src="../../assets/flags/pt.svg?v=dbb5358bf6" alt="" width="20" height="14">Português</a></li><li><a href="../../sv/acre-till-hektar/" hreflang="sv" lang="sv" data-lang="sv"><img class="flag" src="../../assets/flags/sv.svg?v=dbb5358bf6" alt="" width="20" height="14">Svenska</a></li></ul>
+      </nav>
+    </header>
+<aside class="ad-slot ad-top" data-ad-slot="top" hidden><p class="ad-label">Mainos</p><div class="ad-frame" data-ad-frame="top"></div></aside>
+<main id="content">
+<nav class="crumbs" aria-label="Murupolku"><ol><li><a href="../../fi/">Alku</a></li><li><a href="../../fi/pinta-ala/">Pinta-ala</a></li><li aria-current="page">eekkeri → hehtaari</li></ol></nav>
+      <div class="layout"><div class="primary">
+        <h1>eekkeri → hehtaari</h1>
+        <p>Muunna eekkeri yksiköksi hehtaari. Tulos päivittyy kirjoittaessasi.</p>
+        <noscript><p>Välitön muunnos tarvitsee JavaScriptin. Alla oleva taulukko on silti oikein.</p></noscript>
+        <form id="converter" class="panel" action="#content" data-line="{amount} {from} = {value} {to}" data-invalid="Kirjoita luku." data-copied="Kopioitu" data-copyfail="Kopiointi ei onnistunut">
+      <div class="field"><label for="amount">Arvo</label><input id="amount" name="amount" type="text" inputmode="decimal" autocomplete="off" value="1"></div>
+      <div class="unit-row">
+        <div class="field"><label for="from">Mistä</label><select id="from"><option value="cm2">neliösenttimetri (cm²)</option><option value="m2">neliömetri (m²)</option><option value="km2">neliökilometri (km²)</option><option value="ha">hehtaari (ha)</option><option value="acre" selected>eekkeri (acre)</option><option value="in2">neliötuuma (in²)</option><option value="ft2">neliöjalka (ft²)</option><option value="yd2">neliöjaardi (yd²)</option><option value="mi2">neliömaili (mi²)</option></select></div>
+        <button type="button" class="btn ghost swap" id="swap">Vaihda suunta</button>
+        <div class="field"><label for="to">Mihin</label><select id="to"><option value="cm2">neliösenttimetri (cm²)</option><option value="m2">neliömetri (m²)</option><option value="km2">neliökilometri (km²)</option><option value="ha" selected>hehtaari (ha)</option><option value="acre">eekkeri (acre)</option><option value="in2">neliötuuma (in²)</option><option value="ft2">neliöjalka (ft²)</option><option value="yd2">neliöjaardi (yd²)</option><option value="mi2">neliömaili (mi²)</option></select></div>
+      </div>
+      <p id="result" class="result" aria-live="polite"></p>
+      <fieldset class="precision"><legend>Tarkkuus</legend>
+        <label><input type="radio" name="precision" value="sig" checked> Merkitsevät numerot</label>
+        <label><input type="radio" name="precision" value="dec"> Desimaalit</label>
+        <label for="digits">Määrä</label>
+        <input id="digits" type="number" min="1" max="12" value="10">
+      </fieldset>
+      <div class="actions"><button type="button" class="btn primary" id="copy">Kopioi tulos</button></div>
+      <p id="copy-status" class="sr-only" aria-live="polite"></p>
+    </form>
+    <script type="application/json" id="conv-data">{"units":[{"id":"cm2","symbol":"cm²","name":"neliösenttimetri","type":"factor","factor":0.0001,"samples":[1,10,50,100,500,1000]},{"id":"m2","symbol":"m²","name":"neliömetri","type":"factor","factor":1,"samples":[1,2,5,10,20,50,100]},{"id":"km2","symbol":"km²","name":"neliökilometri","type":"factor","factor":1000000,"samples":[1,2,5,10,100]},{"id":"ha","symbol":"ha","name":"hehtaari","type":"factor","factor":10000,"samples":[1,2,5,10,50,100]},{"id":"acre","symbol":"acre","name":"eekkeri","type":"factor","factor":4046.8564224,"samples":[1,2,5,10,40,100]},{"id":"in2","symbol":"in²","name":"neliötuuma","type":"factor","factor":0.00064516,"samples":[1,10,12,50,100,144]},{"id":"ft2","symbol":"ft²","name":"neliöjalka","type":"factor","factor":0.09290304,"samples":[1,10,50,100,200,1000]},{"id":"yd2","symbol":"yd²","name":"neliöjaardi","type":"factor","factor":0.83612736,"samples":[1,2,5,10,50,100]},{"id":"mi2","symbol":"mi²","name":"neliömaili","type":"factor","factor":2589988.110336,"samples":[1,2,5,10]}],"from":"acre","to":"ha"}</script>
+        <p id="formula" class="formula">ha = acre × 0,4046856422</p>
+        <aside class="ad-slot ad-mid" data-ad-slot="mid" hidden><p class="ad-label">Mainos</p><div class="ad-frame" data-ad-frame="mid"></div></aside>
+        <div class="table-wrap"><table>
+      <caption>Tavallisia arvoja</caption>
+      <thead><tr><th id="table-from" scope="col">eekkeri</th><th id="table-to" scope="col">hehtaari</th></tr></thead>
+      <tbody id="value-body"><tr><td>1</td><td>0,4046856422</td></tr><tr><td>2</td><td>0,8093712845</td></tr><tr><td>5</td><td>2,023428211</td></tr><tr><td>10</td><td>4,046856422</td></tr><tr><td>40</td><td>16,18742569</td></tr><tr><td>100</td><td>40,46856422</td></tr></tbody>
+    </table></div>
+        <section class="faq" aria-labelledby="faq-title"><h2 id="faq-title">Muunnos</h2>
+          <article><h3>Montako hehtaari on yhdessä eekkeri?</h3><p>1 eekkeri on 0,4046856422 hehtaari.</p></article>
+          <article><h3>Miten muunnan yksikön eekkeri yksiköksi hehtaari?</h3><p>Käytä kaavaa ha = acre × 0,4046856422. Kirjoita arvo, niin tulos päivittyy kirjoittaessasi.</p></article>
+        </section>
+        <aside class="ad-slot ad-bottom" data-ad-slot="bottom" hidden><p class="ad-label">Mainos</p><div class="ad-frame" data-ad-frame="bottom"></div></aside>
+      </div><aside class="sidebar"><aside class="ad-slot ad-side" data-ad-slot="side" hidden><p class="ad-label">Mainos</p><div class="ad-frame" data-ad-frame="side"></div></aside><section class="sidebar-block"><h2>Lisää muunnoksia</h2><div class="pills"><a href="../m2-ksi-ft2/">neliömetri → neliöjalka</a><a href="../ft2-ksi-m2/">neliöjalka → neliömetri</a><a href="../hehtaaria-ksi-eekkeria/">hehtaari → eekkeri</a><a href="../km2-ksi-mi2/">neliökilometri → neliömaili</a><a href="../m2-ksi-hehtaaria/">neliömetri → hehtaari</a></div></section></aside></div>
+</main>
+<footer class="footer">
+      <nav aria-label="ConvSpark">
+        <a href="../../fi/tietoa/">Tietoa</a>
+        <a href="../../fi/tietosuoja/">Tietosuoja</a>
+        <a id="report-problem" href="mailto:error@convspark.com" data-subject="Vikailmoitus convspark: " data-prompt="Kuvaile vika. Mitä tapahtui, ja mitä odotit?">Ilmoita virheestä</a>
+        <button type="button" class="text-link" id="cookie-settings">Evästeasetukset</button>
+      </nav>
+      <p>ConvSpark toimii kokonaan selaimessasi.</p>
+    </footer>
+</div>
+<script src="../../assets/config.js?v=dbb5358bf6"></script>
+<script src="../../assets/consent.js?v=dbb5358bf6"></script>
+<script src="../../assets/suggest.js?v=dbb5358bf6"></script>
+<script type="module" src="../../assets/app.js?v=dbb5358bf6"></script>
+</body>
+</html>

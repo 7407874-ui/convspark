@@ -6,6 +6,37 @@ import { CATEGORIES } from "./units.mjs";
 
 export const UI = { ...PACK_A, ...PACK_B, ...PACK_C };
 
+function british(text) {
+  return text
+    .replaceAll("meter", "metre")
+    .replaceAll("liter", "litre")
+    .replaceAll("Meter", "Metre")
+    .replaceAll("Liter", "Litre");
+}
+
+function deepBritish(value) {
+  if (typeof value === "string") return british(value);
+  if (Array.isArray(value)) return value.map(deepBritish);
+  if (value && typeof value === "object") {
+    const out = {};
+    for (const key of Object.keys(value)) out[key] = deepBritish(value[key]);
+    return out;
+  }
+  return value;
+}
+
+if (!UI["en-GB"]) {
+  UI["en-GB"] = deepBritish(structuredClone(UI.en));
+  UI["en-GB"].name = "English (UK)";
+  UI["en-GB"].html = "en-GB";
+  UI["en-GB"].og = "en_GB";
+  UI["en-GB"].suggest = {
+    text: "It looks like you're in the United Kingdom. Use British English or keep American English?",
+    yes: "English (UK)",
+    no: "English (US)"
+  };
+}
+
 const REQUIRED = [
   "name", "html", "og", "toWord", "connector", "tagline", "homeH1", "homeTitle", "homeDescription",
   "searchLabel", "searchPlaceholder", "noResults", "categoriesHeading", "popularHeading",

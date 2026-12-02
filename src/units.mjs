@@ -1,9 +1,32 @@
 import { LANGS } from "./meta.mjs";
+import { EXTRA_UNITS } from "./unit-extra.mjs";
 import { UNITS_A } from "./units-a.mjs";
 import { UNITS_B } from "./units-b.mjs";
 import { UNITS_C } from "./units-c.mjs";
 
 export const UNITS = [...UNITS_A, ...UNITS_B, ...UNITS_C];
+
+function british(text) {
+  return String(text)
+    .replaceAll("meter", "metre")
+    .replaceAll("liter", "litre")
+    .replaceAll("Meter", "Metre")
+    .replaceAll("Liter", "Litre");
+}
+
+for (const unit of UNITS) {
+  const extra = EXTRA_UNITS[unit.id] || {};
+  if (extra.name) Object.assign(unit.name, extra.name);
+  if (extra.slug) Object.assign(unit.slug, extra.slug);
+  for (const lang of LANGS) {
+    if (!unit.name[lang]) unit.name[lang] = unit.name.en;
+    if (!unit.slug[lang]) unit.slug[lang] = unit.slug.en;
+  }
+  if (!extra.name || !extra.name["en-GB"]) unit.name["en-GB"] = british(unit.name.en);
+  if (!extra.slug || !extra.slug["en-GB"]) {
+    unit.slug["en-GB"] = unit.slug.en === "liters" ? "litres" : unit.slug.en;
+  }
+}
 
 export const UNIT_BY_ID = Object.fromEntries(UNITS.map((unit) => [unit.id, unit]));
 

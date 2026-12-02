@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="de" dir="ltr" data-lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta id="theme-color" name="theme-color" content="#f3efe6">
+<meta id="color-scheme" name="color-scheme" content="light dark">
+<script>
+(function () {
+  var mode = "auto";
+  try {
+    var stored = localStorage.getItem("convspark.theme");
+    if (stored === "light" || stored === "dark" || stored === "auto") mode = stored;
+  } catch (e) {}
+  var root = document.documentElement;
+  root.setAttribute("data-theme", mode);
+  var dark = mode === "dark" || (mode !== "light" && window.matchMedia("(prefers-color-scheme: dark)").matches);
+  root.style.colorScheme = dark ? "dark" : "light";
+  var theme = document.getElementById("theme-color");
+  if (theme) theme.setAttribute("content", dark ? "#141311" : "#f3efe6");
+  var scheme = document.getElementById("color-scheme");
+  if (scheme) scheme.setAttribute("content", mode === "auto" ? "light dark" : (dark ? "dark" : "light"));
+})();
+</script>
+<title>Quadratkilometer in Quadratmeile – ConvSpark</title>
+<meta name="description" content="Quadratkilometer in Quadratmeile umrechnen. 1 Quadratkilometer = 0,3861021585 Quadratmeile.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://convspark.com/de/km2-in-mi2/">
+<link rel="alternate" hreflang="en" href="https://convspark.com/en/km2-to-mi2/">
+<link rel="alternate" hreflang="en-GB" href="https://convspark.com/en-GB/km2-to-mi2/">
+<link rel="alternate" hreflang="de" href="https://convspark.com/de/km2-in-mi2/">
+<link rel="alternate" hreflang="fr" href="https://convspark.com/fr/km2-en-mi2/">
+<link rel="alternate" hreflang="es" href="https://convspark.com/es/km2-a-mi2/">
+<link rel="alternate" hreflang="nb" href="https://convspark.com/no/km2-til-mi2/">
+<link rel="alternate" hreflang="fi" href="https://convspark.com/fi/km2-ksi-mi2/">
+<link rel="alternate" hreflang="pt" href="https://convspark.com/pt/km2-para-mi2/">
+<link rel="alternate" hreflang="sv" href="https://convspark.com/sv/km2-till-mi2/">
+<link rel="alternate" hreflang="x-default" href="https://convspark.com/en/km2-to-mi2/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ConvSpark">
+<meta property="og:title" content="Quadratkilometer in Quadratmeile – ConvSpark">
+<meta property="og:description" content="Quadratkilometer in Quadratmeile umrechnen. 1 Quadratkilometer = 0,3861021585 Quadratmeile.">
+<meta property="og:url" content="https://convspark.com/de/km2-in-mi2/">
+<meta property="og:locale" content="de_DE">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Quadratkilometer in Quadratmeile – ConvSpark">
+<meta name="twitter:description" content="Quadratkilometer in Quadratmeile umrechnen. 1 Quadratkilometer = 0,3861021585 Quadratmeile.">
+<link rel="icon" href="../../assets/favicon.svg?v=dbb5358bf6" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="stylesheet" href="../../assets/style.css?v=dbb5358bf6">
+<script>try{if(localStorage.getItem("convspark.consent"))document.documentElement.classList.add("consent-known");}catch(e){}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Start","item":"https://convspark.com/de/"},{"@type":"ListItem","position":2,"name":"Fläche","item":"https://convspark.com/de/flaeche/"},{"@type":"ListItem","position":3,"name":"Quadratkilometer in Quadratmeile","item":"https://convspark.com/de/km2-in-mi2/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Wie viele Quadratmeile sind 1 Quadratkilometer?","acceptedAnswer":{"@type":"Answer","text":"1 Quadratkilometer entspricht 0,3861021585 Quadratmeile."}},{"@type":"Question","name":"Wie rechne ich Quadratkilometer in Quadratmeile um?","acceptedAnswer":{"@type":"Answer","text":"Verwende mi² = km² × 0,3861021585. Gib einen Wert ein, das Ergebnis folgt beim Tippen."}}]}]}</script>
+</head>
+<body data-lang="de" data-root="../" data-search="../search.json">
+<a class="skip" href="#content">Zum Inhalt springen</a>
+<div class="wrap">
+<aside id="suggest" class="banner" hidden>
+      <p id="suggest-text"></p>
+      <div class="banner-actions">
+        <button type="button" class="btn primary" id="suggest-yes"></button>
+        <button type="button" class="btn ghost" id="suggest-no"></button>
+      </div>
+    </aside>
+    <section id="consent" class="banner" aria-labelledby="consent-title">
+      <h2 id="consent-title">Cookies und Speicher</h2>
+      <p>ConvSpark setzt keine Cookies und lädt keine Werbung, keine Analyse und keine anderen Inhalte von Dritten. Die Sprachwahl und diese Entscheidung liegen im localStorage auf diesem Gerät. Werbung oder Analyse wird später nur geladen, wenn du zustimmst.</p>
+      <div class="banner-actions">
+        <button type="button" class="btn primary" id="consent-accept">Alle akzeptieren</button>
+        <button type="button" class="btn ghost" id="consent-necessary">Nur notwendige</button>
+        <button type="button" class="btn ghost" id="consent-settings" aria-expanded="false" aria-controls="consent-panel">Einstellungen</button>
+      </div>
+      <div id="consent-panel" hidden>
+        <div class="checks">
+          <label><input type="checkbox" checked disabled> <span><strong>Notwendig</strong><br><span class="hint">Speichert diese Entscheidung und deine Sprache im localStorage auf diesem Gerät. Immer an.</span></span></label>
+          <label><input type="checkbox" id="consent-ads"> <span><strong>Werbung</strong><br><span class="hint">Vorgesehen für ein späteres Werbenetz. Heute wird nichts geladen.</span></span></label>
+          <label><input type="checkbox" id="consent-analytics"> <span><strong>Analyse</strong><br><span class="hint">Vorgesehen für spätere Messung. Heute wird nichts geladen.</span></span></label>
+        </div>
+        <p><button type="button" class="btn primary" id="consent-save">Auswahl speichern</button></p>
+      </div>
+    </section>
+<header class="top">
+      <a class="brand" href="../../de/"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+  <rect x="1" y="1" width="30" height="30" rx="8" fill="currentColor"/>
+  <path d="M7 18h5.2l1.6-4 2.7 7 1.7-4H25" fill="none" stroke="#fff7ef" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="23.5" cy="9" r="1.6" fill="#ffb089"/>
+</svg><span>ConvSpark</span></a>
+      <form class="search" role="search" action="../../de/" method="get">
+        <label class="sr-only" for="q">Einheiten und Umrechnungen suchen</label>
+        <input id="q" name="q" type="search" autocomplete="off" placeholder="Suchen, zum Beispiel cm in Zoll" aria-autocomplete="list" aria-controls="search-results" aria-expanded="false" data-empty="Keine Treffer.">
+        <ul id="search-results" class="search-results" role="listbox" hidden></ul>
+      </form>
+      <div class="theme">
+        <button type="button" class="theme-btn" id="theme-button" aria-haspopup="menu" aria-expanded="false" aria-controls="theme-menu" aria-label="undefined: undefined" data-label-group="undefined" data-label-auto="undefined" data-label-light="undefined" data-label-dark="undefined">
+          <svg class="theme-icon theme-icon-auto" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 0 0 16z" fill="currentColor" stroke="none"/></svg>
+          <svg class="theme-icon theme-icon-light" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4 12H2M22 12h-2M5 5l1.5 1.5M17.5 17.5L19 19M19 5l-1.5 1.5M6.5 17.5L5 19"/></svg>
+          <svg class="theme-icon theme-icon-dark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 14.5A8.5 8.5 0 0 1 9.5 3 7 7 0 1 0 21 14.5z"/></svg>
+        </button>
+        <ul id="theme-menu" class="menu" role="menu" hidden>
+          <li role="none"><button type="button" role="menuitemradio" data-theme-choice="auto" aria-checked="true">undefined</button></li>
+          <li role="none"><button type="button" role="menuitemradio" data-theme-choice="light" aria-checked="false">undefined</button></li>
+          <li role="none"><button type="button" role="menuitemradio" data-theme-choice="dark" aria-checked="false">undefined</button></li>
+        </ul>
+      </div>
+      <nav class="lang" aria-label="Sprache">
+        <button type="button" class="lang-btn" data-lang-button aria-expanded="false" aria-controls="lang-menu">
+          <img class="flag" src="../../assets/flags/de.svg?v=dbb5358bf6" alt="" width="20" height="14">
+          <span>Deutsch</span>
+        </button>
+        <ul id="lang-menu" class="menu" hidden><li><a href="../../en/km2-to-mi2/" hreflang="en" lang="en" data-lang="en"><img class="flag" src="../../assets/flags/en.svg?v=dbb5358bf6" alt="" width="20" height="14">English</a></li><li><a href="../../en-GB/km2-to-mi2/" hreflang="en-GB" lang="en-GB" data-lang="en-GB"><img class="flag" src="../../assets/flags/en-GB.svg?v=dbb5358bf6" alt="" width="20" height="14">English (UK)</a></li><li><a href="../../de/km2-in-mi2/" hreflang="de" lang="de" data-lang="de" aria-current="page"><img class="flag" src="../../assets/flags/de.svg?v=dbb5358bf6" alt="" width="20" height="14">Deutsch</a></li><li><a href="../../fr/km2-en-mi2/" hreflang="fr" lang="fr" data-lang="fr"><img class="flag" src="../../assets/flags/fr.svg?v=dbb5358bf6" alt="" width="20" height="14">Français</a></li><li><a href="../../es/km2-a-mi2/" hreflang="es" lang="es" data-lang="es"><img class="flag" src="../../assets/flags/es.svg?v=dbb5358bf6" alt="" width="20" height="14">Español</a></li><li><a href="../../no/km2-til-mi2/" hreflang="nb" lang="nb" data-lang="no"><img class="flag" src="../../assets/flags/no.svg?v=dbb5358bf6" alt="" width="20" height="14">Norsk</a></li><li><a href="../../fi/km2-ksi-mi2/" hreflang="fi" lang="fi" data-lang="fi"><img class="flag" src="../../assets/flags/fi.svg?v=dbb5358bf6" alt="" width="20" height="14">Suomi</a></li><li><a href="../../pt/km2-para-mi2/" hreflang="pt" lang="pt" data-lang="pt"><img class="flag" src="../../assets/flags/pt.svg?v=dbb5358bf6" alt="" width="20" height="14">Português</a></li><li><a href="../../sv/km2-till-mi2/" hreflang="sv" lang="sv" data-lang="sv"><img class="flag" src="../../assets/flags/sv.svg?v=dbb5358bf6" alt="" width="20" height="14">Svenska</a></li></ul>
+      </nav>
+    </header>
+<aside class="ad-slot ad-top" data-ad-slot="top" hidden><p class="ad-label">Anzeige</p><div class="ad-frame" data-ad-frame="top"></div></aside>
+<main id="content">
+<nav class="crumbs" aria-label="Brotkrumen"><ol><li><a href="../../de/">Start</a></li><li><a href="../../de/flaeche/">Fläche</a></li><li aria-current="page">Quadratkilometer in Quadratmeile</li></ol></nav>
+      <div class="layout"><div class="primary">
+        <h1>Quadratkilometer in Quadratmeile</h1>
+        <p>Rechne Quadratkilometer in Quadratmeile um. Das Ergebnis folgt, während du tippst.</p>
+        <noscript><p>Die Live-Umrechnung braucht JavaScript. Die Tabelle weiter unten stimmt trotzdem.</p></noscript>
+        <form id="converter" class="panel" action="#content" data-line="{amount} {from} = {value} {to}" data-invalid="Gib eine Zahl ein." data-copied="Kopiert" data-copyfail="Kopieren fehlgeschlagen">
+      <div class="field"><label for="amount">Wert</label><input id="amount" name="amount" type="text" inputmode="decimal" autocomplete="off" value="1"></div>
+      <div class="unit-row">
+        <div class="field"><label for="from">Von</label><select id="from"><option value="cm2">Quadratzentimeter (cm²)</option><option value="m2">Quadratmeter (m²)</option><option value="km2" selected>Quadratkilometer (km²)</option><option value="ha">Hektar (ha)</option><option value="acre">Acre (acre)</option><option value="in2">Quadratzoll (in²)</option><option value="ft2">Quadratfuß (ft²)</option><option value="yd2">Quadratyard (yd²)</option><option value="mi2">Quadratmeile (mi²)</option></select></div>
+        <button type="button" class="btn ghost swap" id="swap">Richtung tauschen</button>
+        <div class="field"><label for="to">Nach</label><select id="to"><option value="cm2">Quadratzentimeter (cm²)</option><option value="m2">Quadratmeter (m²)</option><option value="km2">Quadratkilometer (km²)</option><option value="ha">Hektar (ha)</option><option value="acre">Acre (acre)</option><option value="in2">Quadratzoll (in²)</option><option value="ft2">Quadratfuß (ft²)</option><option value="yd2">Quadratyard (yd²)</option><option value="mi2" selected>Quadratmeile (mi²)</option></select></div>
+      </div>
+      <p id="result" class="result" aria-live="polite"></p>
+      <fieldset class="precision"><legend>Genauigkeit</legend>
+        <label><input type="radio" name="precision" value="sig" checked> Signifikante Stellen</label>
+        <label><input type="radio" name="precision" value="dec"> Nachkommastellen</label>
+        <label for="digits">Stellen</label>
+        <input id="digits" type="number" min="1" max="12" value="10">
+      </fieldset>
+      <div class="actions"><button type="button" class="btn primary" id="copy">Ergebnis kopieren</button></div>
+      <p id="copy-status" class="sr-only" aria-live="polite"></p>
+    </form>
+    <script type="application/json" id="conv-data">{"units":[{"id":"cm2","symbol":"cm²","name":"Quadratzentimeter","type":"factor","factor":0.0001,"samples":[1,10,50,100,500,1000]},{"id":"m2","symbol":"m²","name":"Quadratmeter","type":"factor","factor":1,"samples":[1,2,5,10,20,50,100]},{"id":"km2","symbol":"km²","name":"Quadratkilometer","type":"factor","factor":1000000,"samples":[1,2,5,10,100]},{"id":"ha","symbol":"ha","name":"Hektar","type":"factor","factor":10000,"samples":[1,2,5,10,50,100]},{"id":"acre","symbol":"acre","name":"Acre","type":"factor","factor":4046.8564224,"samples":[1,2,5,10,40,100]},{"id":"in2","symbol":"in²","name":"Quadratzoll","type":"factor","factor":0.00064516,"samples":[1,10,12,50,100,144]},{"id":"ft2","symbol":"ft²","name":"Quadratfuß","type":"factor","factor":0.09290304,"samples":[1,10,50,100,200,1000]},{"id":"yd2","symbol":"yd²","name":"Quadratyard","type":"factor","factor":0.83612736,"samples":[1,2,5,10,50,100]},{"id":"mi2","symbol":"mi²","name":"Quadratmeile","type":"factor","factor":2589988.110336,"samples":[1,2,5,10]}],"from":"km2","to":"mi2"}</script>
+        <p id="formula" class="formula">mi² = km² × 0,3861021585</p>
+        <aside class="ad-slot ad-mid" data-ad-slot="mid" hidden><p class="ad-label">Anzeige</p><div class="ad-frame" data-ad-frame="mid"></div></aside>
+        <div class="table-wrap"><table>
+      <caption>Häufige Werte</caption>
+      <thead><tr><th id="table-from" scope="col">Quadratkilometer</th><th id="table-to" scope="col">Quadratmeile</th></tr></thead>
+      <tbody id="value-body"><tr><td>1</td><td>0,3861021585</td></tr><tr><td>2</td><td>0,7722043171</td></tr><tr><td>5</td><td>1,930510793</td></tr><tr><td>10</td><td>3,861021585</td></tr><tr><td>100</td><td>38,61021585</td></tr></tbody>
+    </table></div>
+        <section class="faq" aria-labelledby="faq-title"><h2 id="faq-title">Umrechnung</h2>
+          <article><h3>Wie viele Quadratmeile sind 1 Quadratkilometer?</h3><p>1 Quadratkilometer entspricht 0,3861021585 Quadratmeile.</p></article>
+          <article><h3>Wie rechne ich Quadratkilometer in Quadratmeile um?</h3><p>Verwende mi² = km² × 0,3861021585. Gib einen Wert ein, das Ergebnis folgt beim Tippen.</p></article>
+        </section>
+        <aside class="ad-slot ad-bottom" data-ad-slot="bottom" hidden><p class="ad-label">Anzeige</p><div class="ad-frame" data-ad-frame="bottom"></div></aside>
+      </div><aside class="sidebar"><aside class="ad-slot ad-side" data-ad-slot="side" hidden><p class="ad-label">Anzeige</p><div class="ad-frame" data-ad-frame="side"></div></aside><section class="sidebar-block"><h2>Weitere Umrechnungen</h2><div class="pills"><a href="../m2-in-ft2/">Quadratmeter in Quadratfuß</a><a href="../ft2-in-m2/">Quadratfuß in Quadratmeter</a><a href="../hektar-in-acre/">Hektar in Acre</a><a href="../acre-in-hektar/">Acre in Hektar</a><a href="../m2-in-hektar/">Quadratmeter in Hektar</a></div></section></aside></div>
+</main>
+<footer class="footer">
+      <nav aria-label="ConvSpark">
+        <a href="../../de/ueber/">Über diese Seite</a>
+        <a href="../../de/datenschutz/">Datenschutz</a>
+        <a id="report-problem" href="mailto:error@convspark.com" data-subject="Fehlermeldung convspark: " data-prompt="Beschreibe den Fehler. Was ist passiert, und was hast du erwartet?">Problem melden</a>
+        <button type="button" class="text-link" id="cookie-settings">Cookie-Einstellungen</button>
+      </nav>
+      <p>ConvSpark läuft vollständig in deinem Browser.</p>
+    </footer>
+</div>
+<script src="../../assets/config.js?v=dbb5358bf6"></script>
+<script src="../../assets/consent.js?v=dbb5358bf6"></script>
+<script src="../../assets/suggest.js?v=dbb5358bf6"></script>
+<script type="module" src="../../assets/app.js?v=dbb5358bf6"></script>
+</body>
+</html>

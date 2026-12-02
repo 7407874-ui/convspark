@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="de" dir="ltr" data-lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta id="theme-color" name="theme-color" content="#f3efe6">
+<meta id="color-scheme" name="color-scheme" content="light dark">
+<script>
+(function () {
+  var mode = "auto";
+  try {
+    var stored = localStorage.getItem("convspark.theme");
+    if (stored === "light" || stored === "dark" || stored === "auto") mode = stored;
+  } catch (e) {}
+  var root = document.documentElement;
+  root.setAttribute("data-theme", mode);
+  var dark = mode === "dark" || (mode !== "light" && window.matchMedia("(prefers-color-scheme: dark)").matches);
+  root.style.colorScheme = dark ? "dark" : "light";
+  var theme = document.getElementById("theme-color");
+  if (theme) theme.setAttribute("content", dark ? "#141311" : "#f3efe6");
+  var scheme = document.getElementById("color-scheme");
+  if (scheme) scheme.setAttribute("content", mode === "auto" ? "light dark" : (dark ? "dark" : "light"));
+})();
+</script>
+<title>Zoll in Zentimeter – ConvSpark</title>
+<meta name="description" content="Zoll in Zentimeter umrechnen. 1 Zoll = 2,54 Zentimeter.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://convspark.com/de/zoll-in-cm/">
+<link rel="alternate" hreflang="en" href="https://convspark.com/en/inches-to-cm/">
+<link rel="alternate" hreflang="en-GB" href="https://convspark.com/en-GB/inches-to-cm/">
+<link rel="alternate" hreflang="de" href="https://convspark.com/de/zoll-in-cm/">
+<link rel="alternate" hreflang="fr" href="https://convspark.com/fr/pouces-en-cm/">
+<link rel="alternate" hreflang="es" href="https://convspark.com/es/pulgadas-a-cm/">
+<link rel="alternate" hreflang="nb" href="https://convspark.com/no/tommer-til-cm/">
+<link rel="alternate" hreflang="fi" href="https://convspark.com/fi/tuumaa-ksi-cm/">
+<link rel="alternate" hreflang="pt" href="https://convspark.com/pt/polegadas-para-cm/">
+<link rel="alternate" hreflang="sv" href="https://convspark.com/sv/tum-till-cm/">
+<link rel="alternate" hreflang="x-default" href="https://convspark.com/en/inches-to-cm/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ConvSpark">
+<meta property="og:title" content="Zoll in Zentimeter – ConvSpark">
+<meta property="og:description" content="Zoll in Zentimeter umrechnen. 1 Zoll = 2,54 Zentimeter.">
+<meta property="og:url" content="https://convspark.com/de/zoll-in-cm/">
+<meta property="og:locale" content="de_DE">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Zoll in Zentimeter – ConvSpark">
+<meta name="twitter:description" content="Zoll in Zentimeter umrechnen. 1 Zoll = 2,54 Zentimeter.">
+<link rel="icon" href="../../assets/favicon.svg?v=dbb5358bf6" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="stylesheet" href="../../assets/style.css?v=dbb5358bf6">
+<script>try{if(localStorage.getItem("convspark.consent"))document.documentElement.classList.add("consent-known");}catch(e){}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Start","item":"https://convspark.com/de/"},{"@type":"ListItem","position":2,"name":"Länge","item":"https://convspark.com/de/laenge/"},{"@type":"ListItem","position":3,"name":"Zoll in Zentimeter","item":"https://convspark.com/de/zoll-in-cm/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Wie viele Zentimeter sind 1 Zoll?","acceptedAnswer":{"@type":"Answer","text":"1 Zoll entspricht 2,54 Zentimeter."}},{"@type":"Question","name":"Wie rechne ich Zoll in Zentimeter um?","acceptedAnswer":{"@type":"Answer","text":"Verwende cm = in × 2,54. Gib einen Wert ein, das Ergebnis folgt beim Tippen."}}]}]}</script>
+</head>
+<body data-lang="de" data-root="../" data-search="../search.json">
+<a class="skip" href="#content">Zum Inhalt springen</a>
+<div class="wrap">
+<aside id="suggest" class="banner" hidden>
+      <p id="suggest-text"></p>
+      <div class="banner-actions">
+        <button type="button" class="btn primary" id="suggest-yes"></button>
+        <button type="button" class="btn ghost" id="suggest-no"></button>
+      </div>
+    </aside>
+    <section id="consent" class="banner" aria-labelledby="consent-title">
+      <h2 id="consent-title">Cookies und Speicher</h2>
+      <p>ConvSpark setzt keine Cookies und lädt keine Werbung, keine Analyse und keine anderen Inhalte von Dritten. Die Sprachwahl und diese Entscheidung liegen im localStorage auf diesem Gerät. Werbung oder Analyse wird später nur geladen, wenn du zustimmst.</p>
+      <div class="banner-actions">
+        <button type="button" class="btn primary" id="consent-accept">Alle akzeptieren</button>
+        <button type="button" class="btn ghost" id="consent-necessary">Nur notwendige</button>
+        <button type="button" class="btn ghost" id="consent-settings" aria-expanded="false" aria-controls="consent-panel">Einstellungen</button>
+      </div>
+      <div id="consent-panel" hidden>
+        <div class="checks">
+          <label><input type="checkbox" checked disabled> <span><strong>Notwendig</strong><br><span class="hint">Speichert diese Entscheidung und deine Sprache im localStorage auf diesem Gerät. Immer an.</span></span></label>
+          <label><input type="checkbox" id="consent-ads"> <span><strong>Werbung</strong><br><span class="hint">Vorgesehen für ein späteres Werbenetz. Heute wird nichts geladen.</span></span></label>
+          <label><input type="checkbox" id="consent-analytics"> <span><strong>Analyse</strong><br><span class="hint">Vorgesehen für spätere Messung. Heute wird nichts geladen.</span></span></label>
+        </div>
+        <p><button type="button" class="btn primary" id="consent-save">Auswahl speichern</button></p>
+      </div>
+    </section>
+<header class="top">
+      <a class="brand" href="../../de/"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+  <rect x="1" y="1" width="30" height="30" rx="8" fill="currentColor"/>
+  <path d="M7 18h5.2l1.6-4 2.7 7 1.7-4H25" fill="none" stroke="#fff7ef" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="23.5" cy="9" r="1.6" fill="#ffb089"/>
+</svg><span>ConvSpark</span></a>
+      <form class="search" role="search" action="../../de/" method="get">
+        <label class="sr-only" for="q">Einheiten und Umrechnungen suchen</label>
+        <input id="q" name="q" type="search" autocomplete="off" placeholder="Suchen, zum Beispiel cm in Zoll" aria-autocomplete="list" aria-controls="search-results" aria-expanded="false" data-empty="Keine Treffer.">
+        <ul id="search-results" class="search-results" role="listbox" hidden></ul>
+      </form>
+      <div class="theme">
+        <button type="button" class="theme-btn" id="theme-button" aria-haspopup="menu" aria-expanded="false" aria-controls="theme-menu" aria-label="undefined: undefined" data-label-group="undefined" data-label-auto="undefined" data-label-light="undefined" data-label-dark="undefined">
+          <svg class="theme-icon theme-icon-auto" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 0 0 16z" fill="currentColor" stroke="none"/></svg>
+          <svg class="theme-icon theme-icon-light" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4 12H2M22 12h-2M5 5l1.5 1.5M17.5 17.5L19 19M19 5l-1.5 1.5M6.5 17.5L5 19"/></svg>
+          <svg class="theme-icon theme-icon-dark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 14.5A8.5 8.5 0 0 1 9.5 3 7 7 0 1 0 21 14.5z"/></svg>
+        </button>
+        <ul id="theme-menu" class="menu" role="menu" hidden>
+          <li role="none"><button type="button" role="menuitemradio" data-theme-choice="auto" aria-checked="true">undefined</button></li>
+          <li role="none"><button type="button" role="menuitemradio" data-theme-choice="light" aria-checked="false">undefined</button></li>
+          <li role="none"><button type="button" role="menuitemradio" data-theme-choice="dark" aria-checked="false">undefined</button></li>
+        </ul>
+      </div>
+      <nav class="lang" aria-label="Sprache">
+        <button type="button" class="lang-btn" data-lang-button aria-expanded="false" aria-controls="lang-menu">
+          <img class="flag" src="../../assets/flags/de.svg?v=dbb5358bf6" alt="" width="20" height="14">
+          <span>Deutsch</span>
+        </button>
+        <ul id="lang-menu" class="menu" hidden><li><a href="../../en/inches-to-cm/" hreflang="en" lang="en" data-lang="en"><img class="flag" src="../../assets/flags/en.svg?v=dbb5358bf6" alt="" width="20" height="14">English</a></li><li><a href="../../en-GB/inches-to-cm/" hreflang="en-GB" lang="en-GB" data-lang="en-GB"><img class="flag" src="../../assets/flags/en-GB.svg?v=dbb5358bf6" alt="" width="20" height="14">English (UK)</a></li><li><a href="../../de/zoll-in-cm/" hreflang="de" lang="de" data-lang="de" aria-current="page"><img class="flag" src="../../assets/flags/de.svg?v=dbb5358bf6" alt="" width="20" height="14">Deutsch</a></li><li><a href="../../fr/pouces-en-cm/" hreflang="fr" lang="fr" data-lang="fr"><img class="flag" src="../../assets/flags/fr.svg?v=dbb5358bf6" alt="" width="20" height="14">Français</a></li><li><a href="../../es/pulgadas-a-cm/" hreflang="es" lang="es" data-lang="es"><img class="flag" src="../../assets/flags/es.svg?v=dbb5358bf6" alt="" width="20" height="14">Español</a></li><li><a href="../../no/tommer-til-cm/" hreflang="nb" lang="nb" data-lang="no"><img class="flag" src="../../assets/flags/no.svg?v=dbb5358bf6" alt="" width="20" height="14">Norsk</a></li><li><a href="../../fi/tuumaa-ksi-cm/" hreflang="fi" lang="fi" data-lang="fi"><img class="flag" src="../../assets/flags/fi.svg?v=dbb5358bf6" alt="" width="20" height="14">Suomi</a></li><li><a href="../../pt/polegadas-para-cm/" hreflang="pt" lang="pt" data-lang="pt"><img class="flag" src="../../assets/flags/pt.svg?v=dbb5358bf6" alt="" width="20" height="14">Português</a></li><li><a href="../../sv/tum-till-cm/" hreflang="sv" lang="sv" data-lang="sv"><img class="flag" src="../../assets/flags/sv.svg?v=dbb5358bf6" alt="" width="20" height="14">Svenska</a></li></ul>
+      </nav>
+    </header>
+<aside class="ad-slot ad-top" data-ad-slot="top" hidden><p class="ad-label">Anzeige</p><div class="ad-frame" data-ad-frame="top"></div></aside>
+<main id="content">
+<nav class="crumbs" aria-label="Brotkrumen"><ol><li><a href="../../de/">Start</a></li><li><a href="../../de/laenge/">Länge</a></li><li aria-current="page">Zoll in Zentimeter</li></ol></nav>
+      <div class="layout"><div class="primary">
+        <h1>Zoll in Zentimeter</h1>
+        <p>Rechne Zoll in Zentimeter um. Das Ergebnis folgt, während du tippst.</p>
+        <noscript><p>Die Live-Umrechnung braucht JavaScript. Die Tabelle weiter unten stimmt trotzdem.</p></noscript>
+        <form id="converter" class="panel" action="#content" data-line="{amount} {from} = {value} {to}" data-invalid="Gib eine Zahl ein." data-copied="Kopiert" data-copyfail="Kopieren fehlgeschlagen">
+      <div class="field"><label for="amount">Wert</label><input id="amount" name="amount" type="text" inputmode="decimal" autocomplete="off" value="1"></div>
+      <div class="unit-row">
+        <div class="field"><label for="from">Von</label><select id="from"><option value="mm">Millimeter (mm)</option><option value="cm">Zentimeter (cm)</option><option value="m">Meter (m)</option><option value="km">Kilometer (km)</option><option value="um">Mikrometer (µm)</option><option value="nm">Nanometer (nm)</option><option value="in" selected>Zoll (in)</option><option value="ft">Fuß (ft)</option><option value="yd">Yard (yd)</option><option value="mi">Meile (mi)</option><option value="nmi">Seemeile (nmi)</option></select></div>
+        <button type="button" class="btn ghost swap" id="swap">Richtung tauschen</button>
+        <div class="field"><label for="to">Nach</label><select id="to"><option value="mm">Millimeter (mm)</option><option value="cm" selected>Zentimeter (cm)</option><option value="m">Meter (m)</option><option value="km">Kilometer (km)</option><option value="um">Mikrometer (µm)</option><option value="nm">Nanometer (nm)</option><option value="in">Zoll (in)</option><option value="ft">Fuß (ft)</option><option value="yd">Yard (yd)</option><option value="mi">Meile (mi)</option><option value="nmi">Seemeile (nmi)</option></select></div>
+      </div>
+      <p id="result" class="result" aria-live="polite"></p>
+      <fieldset class="precision"><legend>Genauigkeit</legend>
+        <label><input type="radio" name="precision" value="sig" checked> Signifikante Stellen</label>
+        <label><input type="radio" name="precision" value="dec"> Nachkommastellen</label>
+        <label for="digits">Stellen</label>
+        <input id="digits" type="number" min="1" max="12" value="10">
+      </fieldset>
+      <div class="actions"><button type="button" class="btn primary" id="copy">Ergebnis kopieren</button></div>
+      <p id="copy-status" class="sr-only" aria-live="polite"></p>
+    </form>
+    <script type="application/json" id="conv-data">{"units":[{"id":"mm","symbol":"mm","name":"Millimeter","type":"factor","factor":0.001,"samples":[1,5,10,25,50,100,300]},{"id":"cm","symbol":"cm","name":"Zentimeter","type":"factor","factor":0.01,"samples":[1,2.54,10,30,50,100,150,180]},{"id":"m","symbol":"m","name":"Meter","type":"factor","factor":1,"samples":[1,2,5,10,25,50,100]},{"id":"km","symbol":"km","name":"Kilometer","type":"factor","factor":1000,"samples":[1,5,10,42.195,50,100]},{"id":"um","symbol":"µm","name":"Mikrometer","type":"factor","factor":0.000001,"samples":[1,10,50,100,500,1000]},{"id":"nm","symbol":"nm","name":"Nanometer","type":"factor","factor":1e-9,"samples":[1,10,100,400,550,700]},{"id":"in","symbol":"in","name":"Zoll","type":"factor","factor":0.0254,"samples":[1,6,12,24,36,48]},{"id":"ft","symbol":"ft","name":"Fuß","type":"factor","factor":0.3048,"samples":[1,3,6,10,50,100]},{"id":"yd","symbol":"yd","name":"Yard","type":"factor","factor":0.9144,"samples":[1,2,5,10,50,100]},{"id":"mi","symbol":"mi","name":"Meile","type":"factor","factor":1609.344,"samples":[1,3,5,10,26.2,50]},{"id":"nmi","symbol":"nmi","name":"Seemeile","type":"factor","factor":1852,"samples":[1,2,5,10,20,60]}],"from":"in","to":"cm"}</script>
+        <p id="formula" class="formula">cm = in × 2,54</p>
+        <aside class="ad-slot ad-mid" data-ad-slot="mid" hidden><p class="ad-label">Anzeige</p><div class="ad-frame" data-ad-frame="mid"></div></aside>
+        <div class="table-wrap"><table>
+      <caption>Häufige Werte</caption>
+      <thead><tr><th id="table-from" scope="col">Zoll</th><th id="table-to" scope="col">Zentimeter</th></tr></thead>
+      <tbody id="value-body"><tr><td>1</td><td>2,54</td></tr><tr><td>6</td><td>15,24</td></tr><tr><td>12</td><td>30,48</td></tr><tr><td>24</td><td>60,96</td></tr><tr><td>36</td><td>91,44</td></tr><tr><td>48</td><td>121,92</td></tr></tbody>
+    </table></div>
+        <section class="faq" aria-labelledby="faq-title"><h2 id="faq-title">Umrechnung</h2>
+          <article><h3>Wie viele Zentimeter sind 1 Zoll?</h3><p>1 Zoll entspricht 2,54 Zentimeter.</p></article>
+          <article><h3>Wie rechne ich Zoll in Zentimeter um?</h3><p>Verwende cm = in × 2,54. Gib einen Wert ein, das Ergebnis folgt beim Tippen.</p></article>
+        </section>
+        <aside class="ad-slot ad-bottom" data-ad-slot="bottom" hidden><p class="ad-label">Anzeige</p><div class="ad-frame" data-ad-frame="bottom"></div></aside>
+      </div><aside class="sidebar"><aside class="ad-slot ad-side" data-ad-slot="side" hidden><p class="ad-label">Anzeige</p><div class="ad-frame" data-ad-frame="side"></div></aside><section class="sidebar-block"><h2>Weitere Umrechnungen</h2><div class="pills"><a href="../cm-in-zoll/">Zentimeter in Zoll</a><a href="../km-in-meilen/">Kilometer in Meile</a><a href="../meilen-in-km/">Meile in Kilometer</a><a href="../m-in-fuss/">Meter in Fuß</a><a href="../fuss-in-m/">Fuß in Meter</a><a href="../m-in-yard/">Meter in Yard</a><a href="../yard-in-m/">Yard in Meter</a><a href="../mm-in-zoll/">Millimeter in Zoll</a></div></section></aside></div>
+</main>
+<footer class="footer">
+      <nav aria-label="ConvSpark">
+        <a href="../../de/ueber/">Über diese Seite</a>
+        <a href="../../de/datenschutz/">Datenschutz</a>
+        <a id="report-problem" href="mailto:error@convspark.com" data-subject="Fehlermeldung convspark: " data-prompt="Beschreibe den Fehler. Was ist passiert, und was hast du erwartet?">Problem melden</a>
+        <button type="button" class="text-link" id="cookie-settings">Cookie-Einstellungen</button>
+      </nav>
+      <p>ConvSpark läuft vollständig in deinem Browser.</p>
+    </footer>
+</div>
+<script src="../../assets/config.js?v=dbb5358bf6"></script>
+<script src="../../assets/consent.js?v=dbb5358bf6"></script>
+<script src="../../assets/suggest.js?v=dbb5358bf6"></script>
+<script type="module" src="../../assets/app.js?v=dbb5358bf6"></script>
+</body>
+</html>

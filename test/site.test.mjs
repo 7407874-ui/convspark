@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import { existsSync, readFileSync, readdirSync, statSync } from "node:fs";
 import { dirname, join, normalize } from "node:path";
 import test from "node:test";
+import { UI } from "../src/i18n.mjs";
 import { ACTIVE_LANGS, LANGS } from "../src/meta.mjs";
 
 const root = join(import.meta.dirname, "..");
@@ -21,7 +22,7 @@ function rel(file) {
   return file.slice(root.length + 1).replaceAll("\\", "/");
 }
 
-test("only Swedish and English are published", () => {
+test("only active languages are published", () => {
   for (const lang of LANGS) {
     const present = existsSync(join(root, lang, "index.html"));
     assert.equal(present, ACTIVE_LANGS.includes(lang), lang);
@@ -76,23 +77,19 @@ test("hreflang, canonical and sitemap stay consistent", () => {
     }
     const html = readFileSync(file, "utf8");
     const alternates = [...html.matchAll(/hreflang="([^"]+)" href="([^"]+)"/g)].map((match) => match[1]);
-    assert.ok(alternates.includes("sv"), rel(file));
-    assert.ok(alternates.includes("en"), rel(file));
-    assert.ok(alternates.includes("x-default"), rel(file));
-    assert.equal(alternates.length, 3, rel(file));
+    const expected = new Set([...ACTIVE_LANGS.map((lang) => UI[lang].html), "x-default"]);
+    assert.equal(alternates.length, expected.size, rel(file));
+    for (const code of expected) assert.ok(alternates.includes(code), `${rel(file)} ${code}`);
     assert.match(html, /rel="canonical" href="https:\/\/convspark\.com\//);
     assert.equal(html.includes("github.io/convspark"), false, rel(file));
     assert.equal(html.includes("https://convspark.com/convspark/"), false, rel(file));
-    for (const code of ["de", "fr", "uk", "zh"]) {
-      assert.equal(html.includes(`hreflang="${code}"`), false, rel(file));
-    }
   }
   assert.match(readFileSync(join(root, "en", "inches-to-cm", "index.html"), "utf8"), /2\.54/);
   assert.match(readFileSync(join(root, "sv", "tum-till-cm", "index.html"), "utf8"), /2,54/);
   assert.equal(existsSync(join(root, "en", "search.json")), true);
   assert.equal(existsSync(join(root, "sv", "search.json")), true);
   const enMenu = readFileSync(join(root, "en", "index.html"), "utf8");
-  assert.match(enMenu, /data-lang="sv"/);
-  assert.match(enMenu, /data-lang="en"/);
-  assert.equal(enMenu.includes('data-lang="de"'), false);
+  for (const lang of ACTIVE_LANGS) assert.match(enMenu, new RegExp(`data-lang="${lang}"`));
+  assert.match(readFileSync(join(root, "en-GB", "index.html"), "utf8"), /English \(UK\)/);
+  assert.match(readFileSync(join(root, "en-GB", "litres-to-gallons", "index.html"), "utf8"), /litre/);
 });
