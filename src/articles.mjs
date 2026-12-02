@@ -10,6 +10,7 @@ import { ENERGY } from "./articles-energy.mjs";
 import { PRESSURE } from "./articles-pressure.mjs";
 import { POWER } from "./articles-power.mjs";
 import { ANGLE } from "./articles-angle.mjs";
+import { FREQUENCY } from "./articles-frequency.mjs";
 
 /** Keyed by lang:from:to. Missing keys keep the short template. */
-export const ARTICLES = { ...LENGTH, ...MASS, ...TEMPERATURE, ...VOLUME, ...AREA, ...SPEED, ...TIME, ...DATA, ...ENERGY, ...PRESSURE, ...POWER, ...ANGLE };
+export const ARTICLES = { ...LENGTH, ...MASS, ...TEMPERATURE, ...VOLUME, ...AREA, ...SPEED, ...TIME, ...DATA, ...ENERGY, ...PRESSURE, ...POWER, ...ANGLE, ...FREQUENCY };
