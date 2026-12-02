@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr" data-lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta id="theme-color" name="theme-color" content="#f3efe6">
+<meta id="color-scheme" name="color-scheme" content="light dark">
+<script>
+(function () {
+  var mode = "auto";
+  try {
+    var stored = localStorage.getItem("convspark.theme");
+    if (stored === "light" || stored === "dark" || stored === "auto") mode = stored;
+  } catch (e) {}
+  var root = document.documentElement;
+  root.setAttribute("data-theme", mode);
+  var dark = mode === "dark" || (mode !== "light" && window.matchMedia("(prefers-color-scheme: dark)").matches);
+  root.style.colorScheme = dark ? "dark" : "light";
+  var theme = document.getElementById("theme-color");
+  if (theme) theme.setAttribute("content", dark ? "#141311" : "#f3efe6");
+  var scheme = document.getElementById("color-scheme");
+  if (scheme) scheme.setAttribute("content", mode === "auto" ? "light dark" : (dark ? "dark" : "light"));
+})();
+</script>
+<title>ватт-час в килоджоуль – ConvSpark</title>
+<meta name="description" content="Перевод ватт-час в килоджоуль. 1 ватт-час = 3,6 килоджоуль.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://convspark.com/ru/wh-v-kj/">
+<link rel="alternate" hreflang="en" href="https://convspark.com/en/wh-to-kj/">
+<link rel="alternate" hreflang="en-GB" href="https://convspark.com/en-GB/wh-to-kj/">
+<link rel="alternate" hreflang="de" href="https://convspark.com/de/wh-in-kj/">
+<link rel="alternate" hreflang="fr" href="https://convspark.com/fr/wh-en-kj/">
+<link rel="alternate" hreflang="es" href="https://convspark.com/es/wh-a-kj/">
+<link rel="alternate" hreflang="nb" href="https://convspark.com/no/wh-til-kj/">
+<link rel="alternate" hreflang="fi" href="https://convspark.com/fi/wh-ksi-kj/">
+<link rel="alternate" hreflang="pt" href="https://convspark.com/pt/wh-para-kj/">
+<link rel="alternate" hreflang="zh-Hans" href="https://convspark.com/zh/wh-dao-kj/">
+<link rel="alternate" hreflang="hi" href="https://convspark.com/hi/wh-se-kj/">
+<link rel="alternate" hreflang="ru" href="https://convspark.com/ru/wh-v-kj/">
+<link rel="alternate" hreflang="sv" href="https://convspark.com/sv/wh-till-kj/">
+<link rel="alternate" hreflang="uk" href="https://convspark.com/uk/wh-v-kj/">
+<link rel="alternate" hreflang="hu" href="https://convspark.com/hu/wh-bol-kj/">
+<link rel="alternate" hreflang="cs" href="https://convspark.com/cs/wh-na-kj/">
+<link rel="alternate" hreflang="it" href="https://convspark.com/it/wh-in-kj/">
+<link rel="alternate" hreflang="sw" href="https://convspark.com/sw/wh-hadi-kj/">
+<link rel="alternate" hreflang="x-default" href="https://convspark.com/en/wh-to-kj/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ConvSpark">
+<meta property="og:title" content="ватт-час в килоджоуль – ConvSpark">
+<meta property="og:description" content="Перевод ватт-час в килоджоуль. 1 ватт-час = 3,6 килоджоуль.">
+<meta property="og:url" content="https://convspark.com/ru/wh-v-kj/">
+<meta property="og:locale" content="ru_RU">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="ватт-час в килоджоуль – ConvSpark">
+<meta name="twitter:description" content="Перевод ватт-час в килоджоуль. 1 ватт-час = 3,6 килоджоуль.">
+<link rel="icon" href="../../assets/favicon.svg?v=2d2bdc6a5f" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="stylesheet" href="../../assets/style.css?v=2d2bdc6a5f">
+<script>try{if(localStorage.getItem("convspark.consent"))document.documentElement.classList.add("consent-known");}catch(e){}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Начало","item":"https://convspark.com/ru/"},{"@type":"ListItem","position":2,"name":"Энергия","item":"https://convspark.com/ru/energiya/"},{"@type":"ListItem","position":3,"name":"ватт-час в килоджоуль","item":"https://convspark.com/ru/wh-v-kj/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Сколько килоджоуль в 1 ватт-час?","acceptedAnswer":{"@type":"Answer","text":"1 ватт-час равен 3,6 килоджоуль."}},{"@type":"Question","name":"Как перевести ватт-час в килоджоуль?","acceptedAnswer":{"@type":"Answer","text":"Используйте kJ = Wh × 3,6. Введите значение — результат меняется по мере ввода."}}]}]}</script>
+</head>
+<body data-lang="ru" data-root="../" data-search="../search.json">
+<a class="skip" href="#content">К содержимому</a>
+<div class="wrap">
+<aside id="suggest" class="banner" hidden>
+      <p id="suggest-text"></p>
+      <div class="banner-actions">
+        <button type="button" class="btn primary" id="suggest-yes"></button>
+        <button type="button" class="btn ghost" id="suggest-no"></button>
+      </div>
+    </aside>
+    <section id="consent" class="banner" aria-labelledby="consent-title">
+      <h2 id="consent-title">Cookie и хранение</h2>
+      <p>ConvSpark не ставит cookie и не загружает рекламу, аналитику и другой сторонний контент. Выбор языка и этот выбор хранятся в localStorage на этом устройстве. Будущая реклама или аналитика загрузится только после вашего согласия.</p>
+      <div class="banner-actions">
+        <button type="button" class="btn primary" id="consent-accept">Принять все</button>
+        <button type="button" class="btn ghost" id="consent-necessary">Только необходимые</button>
+        <button type="button" class="btn ghost" id="consent-settings" aria-expanded="false" aria-controls="consent-panel">Настройки</button>
+      </div>
+      <div id="consent-panel" hidden>
+        <div class="checks">
+          <label><input type="checkbox" checked disabled> <span><strong>Необходимые</strong><br><span class="hint">Хранит этот выбор и язык в localStorage на устройстве. Всегда включено.</span></span></label>
+          <label><input type="checkbox" id="consent-ads"> <span><strong>Реклама</strong><br><span class="hint">Зарезервировано для будущей рекламной сети. Сейчас ничего не загружается.</span></span></label>
+          <label><input type="checkbox" id="consent-analytics"> <span><strong>Аналитика</strong><br><span class="hint">Зарезервировано для будущего измерения. Сейчас ничего не загружается.</span></span></label>
+        </div>
+        <p><button type="button" class="btn primary" id="consent-save">Сохранить</button></p>
+      </div>
+    </section>
+<header class="top">
+      <a class="brand" href="../../ru/"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+  <rect x="1" y="1" width="30" height="30" rx="8" fill="currentColor"/>
+  <path d="M7 18h5.2l1.6-4 2.7 7 1.7-4H25" fill="none" stroke="#fff7ef" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="23.5" cy="9" r="1.6" fill="#ffb089"/>
+</svg><span>ConvSpark</span></a>
+      <form class="search" role="search" action="../../ru/" method="get">
+        <label class="sr-only" for="q">Поиск единиц и переводов</label>
+        <input id="q" name="q" type="search" autocomplete="off" placeholder="Найдите, например см в дюймы" aria-autocomplete="list" aria-controls="search-results" aria-expanded="false" data-empty="Ничего не найдено.">
+        <ul id="search-results" class="search-results" role="listbox" hidden></ul>
+      </form>
+      <div class="theme">
+        <button type="button" class="theme-btn" id="theme-button" aria-haspopup="menu" aria-expanded="false" aria-controls="theme-menu" aria-label="undefined: undefined" data-label-group="undefined" data-label-auto="undefined" data-label-light="undefined" data-label-dark="undefined">
+          <svg class="theme-icon theme-icon-auto" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 0 0 16z" fill="currentColor" stroke="none"/></svg>
+          <svg class="theme-icon theme-icon-light" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4 12H2M22 12h-2M5 5l1.5 1.5M17.5 17.5L19 19M19 5l-1.5 1.5M6.5 17.5L5 19"/></svg>
+          <svg class="theme-icon theme-icon-dark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 14.5A8.5 8.5 0 0 1 9.5 3 7 7 0 1 0 21 14.5z"/></svg>
+        </button>
+        <ul id="theme-menu" class="menu" role="menu" hidden>
+          <li role="none"><button type="button" role="menuitemradio" data-theme-choice="auto" aria-checked="true">undefined</button></li>
+          <li role="none"><button type="button" role="menuitemradio" data-theme-choice="light" aria-checked="false">undefined</button></li>
+          <li role="none"><button type="button" role="menuitemradio" data-theme-choice="dark" aria-checked="false">undefined</button></li>
+        </ul>
+      </div>
+      <nav class="lang" aria-label="Язык">
+        <button type="button" class="lang-btn" data-lang-button aria-expanded="false" aria-controls="lang-menu">
+          <img class="flag" src="../../assets/flags/ru.svg?v=2d2bdc6a5f" alt="" width="20" height="14">
+          <span>Русский</span>
+        </button>
+        <ul id="lang-menu" class="menu" hidden><li><a href="../../en/wh-to-kj/" hreflang="en" lang="en" data-lang="en"><img class="flag" src="../../assets/flags/en.svg?v=2d2bdc6a5f" alt="" width="20" height="14">English</a></li><li><a href="../../en-GB/wh-to-kj/" hreflang="en-GB" lang="en-GB" data-lang="en-GB"><img class="flag" src="../../assets/flags/en-GB.svg?v=2d2bdc6a5f" alt="" width="20" height="14">English (UK)</a></li><li><a href="../../de/wh-in-kj/" hreflang="de" lang="de" data-lang="de"><img class="flag" src="../../assets/flags/de.svg?v=2d2bdc6a5f" alt="" width="20" height="14">Deutsch</a></li><li><a href="../../fr/wh-en-kj/" hreflang="fr" lang="fr" data-lang="fr"><img class="flag" src="../../assets/flags/fr.svg?v=2d2bdc6a5f" alt="" width="20" height="14">Français</a></li><li><a href="../../es/wh-a-kj/" hreflang="es" lang="es" data-lang="es"><img class="flag" src="../../assets/flags/es.svg?v=2d2bdc6a5f" alt="" width="20" height="14">Español</a></li><li><a href="../../no/wh-til-kj/" hreflang="nb" lang="nb" data-lang="no"><img class="flag" src="../../assets/flags/no.svg?v=2d2bdc6a5f" alt="" width="20" height="14">Norsk</a></li><li><a href="../../fi/wh-ksi-kj/" hreflang="fi" lang="fi" data-lang="fi"><img class="flag" src="../../assets/flags/fi.svg?v=2d2bdc6a5f" alt="" width="20" height="14">Suomi</a></li><li><a href="../../pt/wh-para-kj/" hreflang="pt" lang="pt" data-lang="pt"><img class="flag" src="../../assets/flags/pt.svg?v=2d2bdc6a5f" alt="" width="20" height="14">Português</a></li><li><a href="../../zh/wh-dao-kj/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh"><img class="flag" src="../../assets/flags/zh.svg?v=2d2bdc6a5f" alt="" width="20" height="14">中文</a></li><li><a href="../../hi/wh-se-kj/" hreflang="hi" lang="hi" data-lang="hi"><img class="flag" src="../../assets/flags/hi.svg?v=2d2bdc6a5f" alt="" width="20" height="14">हिन्दी</a></li><li><a href="../../ru/wh-v-kj/" hreflang="ru" lang="ru" data-lang="ru" aria-current="page"><img class="flag" src="../../assets/flags/ru.svg?v=2d2bdc6a5f" alt="" width="20" height="14">Русский</a></li><li><a href="../../sv/wh-till-kj/" hreflang="sv" lang="sv" data-lang="sv"><img class="flag" src="../../assets/flags/sv.svg?v=2d2bdc6a5f" alt="" width="20" height="14">Svenska</a></li><li><a href="../../uk/wh-v-kj/" hreflang="uk" lang="uk" data-lang="uk"><img class="flag" src="../../assets/flags/uk.svg?v=2d2bdc6a5f" alt="" width="20" height="14">Українська</a></li><li><a href="../../hu/wh-bol-kj/" hreflang="hu" lang="hu" data-lang="hu"><img class="flag" src="../../assets/flags/hu.svg?v=2d2bdc6a5f" alt="" width="20" height="14">Magyar</a></li><li><a href="../../cs/wh-na-kj/" hreflang="cs" lang="cs" data-lang="cs"><img class="flag" src="../../assets/flags/cs.svg?v=2d2bdc6a5f" alt="" width="20" height="14">Čeština</a></li><li><a href="../../it/wh-in-kj/" hreflang="it" lang="it" data-lang="it"><img class="flag" src="../../assets/flags/it.svg?v=2d2bdc6a5f" alt="" width="20" height="14">Italiano</a></li><li><a href="../../sw/wh-hadi-kj/" hreflang="sw" lang="sw" data-lang="sw"><img class="flag" src="../../assets/flags/sw.svg?v=2d2bdc6a5f" alt="" width="20" height="14">Kiswahili</a></li></ul>
+      </nav>
+    </header>
+<aside class="ad-slot ad-top" data-ad-slot="top" hidden><p class="ad-label">Реклама</p><div class="ad-frame" data-ad-frame="top"></div></aside>
+<main id="content">
+<nav class="crumbs" aria-label="Путь"><ol><li><a href="../../ru/">Начало</a></li><li><a href="../../ru/energiya/">Энергия</a></li><li aria-current="page">ватт-час в килоджоуль</li></ol></nav>
+      <div class="layout"><div class="primary">
+        <h1>ватт-час в килоджоуль</h1>
+        <p>Переведите ватт-час в килоджоуль. Результат меняется, пока вы печатаете.</p>
+        <noscript><p>Живой перевод требует JavaScript. Таблица ниже всё равно верна.</p></noscript>
+        <form id="converter" class="panel" action="#content" data-line="{amount} {from} = {value} {to}" data-invalid="Введите число." data-copied="Скопировано" data-copyfail="Не удалось скопировать">
+      <div class="field"><label for="amount">Значение</label><input id="amount" name="amount" type="text" inputmode="decimal" autocomplete="off" value="1"></div>
+      <div class="unit-row">
+        <div class="field"><label for="from">Из</label><select id="from"><option value="J">джоуль (J)</option><option value="kJ">килоджоуль (kJ)</option><option value="MJ">мегаджоуль (MJ)</option><option value="cal">калория (cal)</option><option value="kcal">килокалория (kcal)</option><option value="Wh" selected>ватт-час (Wh)</option><option value="kWh">киловатт-час (kWh)</option><option value="BTU">британская тепловая единица (BTU)</option></select></div>
+        <button type="button" class="btn ghost swap" id="swap">Поменять направление</button>
+        <div class="field"><label for="to">В</label><select id="to"><option value="J">джоуль (J)</option><option value="kJ" selected>килоджоуль (kJ)</option><option value="MJ">мегаджоуль (MJ)</option><option value="cal">калория (cal)</option><option value="kcal">килокалория (kcal)</option><option value="Wh">ватт-час (Wh)</option><option value="kWh">киловатт-час (kWh)</option><option value="BTU">британская тепловая единица (BTU)</option></select></div>
+      </div>
+      <p id="result" class="result" aria-live="polite"></p>
+      <fieldset class="precision"><legend>Точность</legend>
+        <label><input type="radio" name="precision" value="sig" checked> Значащие цифры</label>
+        <label><input type="radio" name="precision" value="dec"> Знаки после запятой</label>
+        <label for="digits">Число</label>
+        <input id="digits" type="number" min="1" max="12" value="10">
+      </fieldset>
+      <div class="actions"><button type="button" class="btn primary" id="copy">Копировать результат</button></div>
+      <p id="copy-status" class="sr-only" aria-live="polite"></p>
+    </form>
+    <script type="application/json" id="conv-data">{"units":[{"id":"J","symbol":"J","name":"джоуль","type":"factor","factor":1,"samples":[1,10,100,500,1000,4184]},{"id":"kJ","symbol":"kJ","name":"килоджоуль","type":"factor","factor":1000,"samples":[1,2,4.184,10,50,100,500]},{"id":"MJ","symbol":"MJ","name":"мегаджоуль","type":"factor","factor":1000000,"samples":[1,2,3.6,5,10,50,100]},{"id":"cal","symbol":"cal","name":"калория","type":"factor","factor":4.184,"samples":[1,10,50,100,250,500,1000]},{"id":"kcal","symbol":"kcal","name":"килокалория","type":"factor","factor":4184,"samples":[1,2,5,10,50,100,250,500,2000]},{"id":"Wh","symbol":"Wh","name":"ватт-час","type":"factor","factor":3600,"samples":[1,2,5,10,50,100,1000]},{"id":"kWh","symbol":"kWh","name":"киловатт-час","type":"factor","factor":3600000,"samples":[1,2,5,10,50,100,1000]},{"id":"BTU","symbol":"BTU","name":"британская тепловая единица","type":"factor","factor":1055.05585262,"samples":[1,10,100,1000,3412.14]}],"from":"Wh","to":"kJ"}</script>
+        <p id="formula" class="formula">kJ = Wh × 3,6</p>
+        <aside class="ad-slot ad-mid" data-ad-slot="mid" hidden><p class="ad-label">Реклама</p><div class="ad-frame" data-ad-frame="mid"></div></aside>
+        <div class="table-wrap"><table>
+      <caption>Обычные значения</caption>
+      <thead><tr><th id="table-from" scope="col">ватт-час</th><th id="table-to" scope="col">килоджоуль</th></tr></thead>
+      <tbody id="value-body"><tr><td>1</td><td>3,6</td></tr><tr><td>2</td><td>7,2</td></tr><tr><td>5</td><td>18</td></tr><tr><td>10</td><td>36</td></tr><tr><td>50</td><td>180</td></tr><tr><td>100</td><td>360</td></tr><tr><td>1 000</td><td>3 600</td></tr></tbody>
+    </table></div>
+        <section class="faq" aria-labelledby="faq-title"><h2 id="faq-title">Перевод</h2>
+          <article><h3>Сколько килоджоуль в 1 ватт-час?</h3><p>1 ватт-час равен 3,6 килоджоуль.</p></article>
+          <article><h3>Как перевести ватт-час в килоджоуль?</h3><p>Используйте kJ = Wh × 3,6. Введите значение — результат меняется по мере ввода.</p></article>
+        </section>
+        <aside class="ad-slot ad-bottom" data-ad-slot="bottom" hidden><p class="ad-label">Реклама</p><div class="ad-frame" data-ad-frame="bottom"></div></aside>
+      </div><aside class="sidebar"><aside class="ad-slot ad-side" data-ad-slot="side" hidden><p class="ad-label">Реклама</p><div class="ad-frame" data-ad-frame="side"></div></aside><section class="sidebar-block"><h2>Другие переводы</h2><div class="pills"><a href="../kwh-v-mj/">киловатт-час в мегаджоуль</a><a href="../kwh-v-kcal/">киловатт-час в килокалория</a><a href="../cal-v-j/">калория в джоуль</a><a href="../j-v-kj/">джоуль в килоджоуль</a><a href="../btu-v-j/">британская тепловая единица в джоуль</a></div></section></aside></div>
+</main>
+<footer class="footer">
+      <nav aria-label="ConvSpark">
+        <a href="../../ru/o-sayte/">О сайте</a>
+        <a href="../../ru/privatnost/">Конфиденциальность</a>
+        <a id="report-problem" href="mailto:error@convspark.com" data-subject="Сообщение об ошибке convspark: " data-prompt="Опишите ошибку. Что произошло и чего вы ожидали?">Сообщить об ошибке</a>
+        <button type="button" class="text-link" id="cookie-settings">Настройки cookie</button>
+      </nav>
+      <p>ConvSpark полностью работает в браузере.</p>
+    </footer>
+</div>
+<script src="../../assets/config.js?v=2d2bdc6a5f"></script>
+<script src="../../assets/consent.js?v=2d2bdc6a5f"></script>
+<script src="../../assets/suggest.js?v=2d2bdc6a5f"></script>
+<script type="module" src="../../assets/app.js?v=2d2bdc6a5f"></script>
+</body>
+</html>

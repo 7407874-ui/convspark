@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="zh-Hans" dir="ltr" data-lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta id="theme-color" name="theme-color" content="#f3efe6">
+<meta id="color-scheme" name="color-scheme" content="light dark">
+<script>
+(function () {
+  var mode = "auto";
+  try {
+    var stored = localStorage.getItem("convspark.theme");
+    if (stored === "light" || stored === "dark" || stored === "auto") mode = stored;
+  } catch (e) {}
+  var root = document.documentElement;
+  root.setAttribute("data-theme", mode);
+  var dark = mode === "dark" || (mode !== "light" && window.matchMedia("(prefers-color-scheme: dark)").matches);
+  root.style.colorScheme = dark ? "dark" : "light";
+  var theme = document.getElementById("theme-color");
+  if (theme) theme.setAttribute("content", dark ? "#141311" : "#f3efe6");
+  var scheme = document.getElementById("color-scheme");
+  if (scheme) scheme.setAttribute("content", mode === "auto" ? "light dark" : (dark ? "dark" : "light"));
+})();
+</script>
+<title>千米 到 英里 – ConvSpark</title>
+<meta name="description" content="把 千米 换算成 英里。1 千米 = 0.6213711922 英里。">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://convspark.com/zh/km-dao-yingli/">
+<link rel="alternate" hreflang="en" href="https://convspark.com/en/km-to-miles/">
+<link rel="alternate" hreflang="en-GB" href="https://convspark.com/en-GB/km-to-miles/">
+<link rel="alternate" hreflang="de" href="https://convspark.com/de/km-in-meilen/">
+<link rel="alternate" hreflang="fr" href="https://convspark.com/fr/km-en-milles/">
+<link rel="alternate" hreflang="es" href="https://convspark.com/es/km-a-millas/">
+<link rel="alternate" hreflang="nb" href="https://convspark.com/no/km-til-engelske-mil/">
+<link rel="alternate" hreflang="fi" href="https://convspark.com/fi/km-ksi-maileja/">
+<link rel="alternate" hreflang="pt" href="https://convspark.com/pt/km-para-milhas/">
+<link rel="alternate" hreflang="zh-Hans" href="https://convspark.com/zh/km-dao-yingli/">
+<link rel="alternate" hreflang="hi" href="https://convspark.com/hi/km-se-meel/">
+<link rel="alternate" hreflang="ru" href="https://convspark.com/ru/km-v-mili/">
+<link rel="alternate" hreflang="sv" href="https://convspark.com/sv/km-till-engelska-mil/">
+<link rel="alternate" hreflang="uk" href="https://convspark.com/uk/km-v-myli/">
+<link rel="alternate" hreflang="hu" href="https://convspark.com/hu/km-bol-merfold/">
+<link rel="alternate" hreflang="cs" href="https://convspark.com/cs/km-na-mile/">
+<link rel="alternate" hreflang="it" href="https://convspark.com/it/km-in-miglia/">
+<link rel="alternate" hreflang="sw" href="https://convspark.com/sw/km-hadi-maili/">
+<link rel="alternate" hreflang="x-default" href="https://convspark.com/en/km-to-miles/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ConvSpark">
+<meta property="og:title" content="千米 到 英里 – ConvSpark">
+<meta property="og:description" content="把 千米 换算成 英里。1 千米 = 0.6213711922 英里。">
+<meta property="og:url" content="https://convspark.com/zh/km-dao-yingli/">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="千米 到 英里 – ConvSpark">
+<meta name="twitter:description" content="把 千米 换算成 英里。1 千米 = 0.6213711922 英里。">
+<link rel="icon" href="../../assets/favicon.svg?v=2d2bdc6a5f" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="stylesheet" href="../../assets/style.css?v=2d2bdc6a5f">
+<script>try{if(localStorage.getItem("convspark.consent"))document.documentElement.classList.add("consent-known");}catch(e){}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://convspark.com/zh/"},{"@type":"ListItem","position":2,"name":"长度","item":"https://convspark.com/zh/changdu/"},{"@type":"ListItem","position":3,"name":"千米 到 英里","item":"https://convspark.com/zh/km-dao-yingli/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"1 千米 等于多少 英里？","acceptedAnswer":{"@type":"Answer","text":"1 千米 等于 0.6213711922 英里。"}},{"@type":"Question","name":"怎样把 千米 换算成 英里？","acceptedAnswer":{"@type":"Answer","text":"使用 mi = km × 0.6213711922。输入数值，结果会在你打字时更新。"}}]}]}</script>
+</head>
+<body data-lang="zh" data-root="../" data-search="../search.json">
+<a class="skip" href="#content">跳到内容</a>
+<div class="wrap">
+<aside id="suggest" class="banner" hidden>
+      <p id="suggest-text"></p>
+      <div class="banner-actions">
+        <button type="button" class="btn primary" id="suggest-yes"></button>
+        <button type="button" class="btn ghost" id="suggest-no"></button>
+      </div>
+    </aside>
+    <section id="consent" class="banner" aria-labelledby="consent-title">
+      <h2 id="consent-title">Cookie 与本地存储</h2>
+      <p>ConvSpark 不设置 cookie，也不加载广告、统计或其他第三方内容。语言选择和这项选择保存在本机的 localStorage 中。以后的广告或统计只会在你同意之后加载。</p>
+      <div class="banner-actions">
+        <button type="button" class="btn primary" id="consent-accept">全部接受</button>
+        <button type="button" class="btn ghost" id="consent-necessary">仅必要项</button>
+        <button type="button" class="btn ghost" id="consent-settings" aria-expanded="false" aria-controls="consent-panel">设置</button>
+      </div>
+      <div id="consent-panel" hidden>
+        <div class="checks">
+          <label><input type="checkbox" checked disabled> <span><strong>必要</strong><br><span class="hint">把这项选择和语言保存在本机 localStorage 中。始终开启。</span></span></label>
+          <label><input type="checkbox" id="consent-ads"> <span><strong>广告</strong><br><span class="hint">留给以后的广告网络。现在不会加载任何内容。</span></span></label>
+          <label><input type="checkbox" id="consent-analytics"> <span><strong>统计</strong><br><span class="hint">留给以后的统计。现在不会加载任何内容。</span></span></label>
+        </div>
+        <p><button type="button" class="btn primary" id="consent-save">保存</button></p>
+      </div>
+    </section>
+<header class="top">
+      <a class="brand" href="../../zh/"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+  <rect x="1" y="1" width="30" height="30" rx="8" fill="currentColor"/>
+  <path d="M7 18h5.2l1.6-4 2.7 7 1.7-4H25" fill="none" stroke="#fff7ef" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="23.5" cy="9" r="1.6" fill="#ffb089"/>
+</svg><span>ConvSpark</span></a>
+      <form class="search" role="search" action="../../zh/" method="get">
+        <label class="sr-only" for="q">搜索单位和换算</label>
+        <input id="q" name="q" type="search" autocomplete="off" placeholder="搜索，例如厘米到英寸" aria-autocomplete="list" aria-controls="search-results" aria-expanded="false" data-empty="没有结果。">
+        <ul id="search-results" class="search-results" role="listbox" hidden></ul>
+      </form>
+      <div class="theme">
+        <button type="button" class="theme-btn" id="theme-button" aria-haspopup="menu" aria-expanded="false" aria-controls="theme-menu" aria-label="undefined: undefined" data-label-group="undefined" data-label-auto="undefined" data-label-light="undefined" data-label-dark="undefined">
+          <svg class="theme-icon theme-icon-auto" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 0 0 16z" fill="currentColor" stroke="none"/></svg>
+          <svg class="theme-icon theme-icon-light" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4 12H2M22 12h-2M5 5l1.5 1.5M17.5 17.5L19 19M19 5l-1.5 1.5M6.5 17.5L5 19"/></svg>
+          <svg class="theme-icon theme-icon-dark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 14.5A8.5 8.5 0 0 1 9.5 3 7 7 0 1 0 21 14.5z"/></svg>
+        </button>
+        <ul id="theme-menu" class="menu" role="menu" hidden>
+          <li role="none"><button type="button" role="menuitemradio" data-theme-choice="auto" aria-checked="true">undefined</button></li>
+          <li role="none"><button type="button" role="menuitemradio" data-theme-choice="light" aria-checked="false">undefined</button></li>
+          <li role="none"><button type="button" role="menuitemradio" data-theme-choice="dark" aria-checked="false">undefined</button></li>
+        </ul>
+      </div>
+      <nav class="lang" aria-label="语言">
+        <button type="button" class="lang-btn" data-lang-button aria-expanded="false" aria-controls="lang-menu">
+          <img class="flag" src="../../assets/flags/zh.svg?v=2d2bdc6a5f" alt="" width="20" height="14">
+          <span>中文</span>
+        </button>
+        <ul id="lang-menu" class="menu" hidden><li><a href="../../en/km-to-miles/" hreflang="en" lang="en" data-lang="en"><img class="flag" src="../../assets/flags/en.svg?v=2d2bdc6a5f" alt="" width="20" height="14">English</a></li><li><a href="../../en-GB/km-to-miles/" hreflang="en-GB" lang="en-GB" data-lang="en-GB"><img class="flag" src="../../assets/flags/en-GB.svg?v=2d2bdc6a5f" alt="" width="20" height="14">English (UK)</a></li><li><a href="../../de/km-in-meilen/" hreflang="de" lang="de" data-lang="de"><img class="flag" src="../../assets/flags/de.svg?v=2d2bdc6a5f" alt="" width="20" height="14">Deutsch</a></li><li><a href="../../fr/km-en-milles/" hreflang="fr" lang="fr" data-lang="fr"><img class="flag" src="../../assets/flags/fr.svg?v=2d2bdc6a5f" alt="" width="20" height="14">Français</a></li><li><a href="../../es/km-a-millas/" hreflang="es" lang="es" data-lang="es"><img class="flag" src="../../assets/flags/es.svg?v=2d2bdc6a5f" alt="" width="20" height="14">Español</a></li><li><a href="../../no/km-til-engelske-mil/" hreflang="nb" lang="nb" data-lang="no"><img class="flag" src="../../assets/flags/no.svg?v=2d2bdc6a5f" alt="" width="20" height="14">Norsk</a></li><li><a href="../../fi/km-ksi-maileja/" hreflang="fi" lang="fi" data-lang="fi"><img class="flag" src="../../assets/flags/fi.svg?v=2d2bdc6a5f" alt="" width="20" height="14">Suomi</a></li><li><a href="../../pt/km-para-milhas/" hreflang="pt" lang="pt" data-lang="pt"><img class="flag" src="../../assets/flags/pt.svg?v=2d2bdc6a5f" alt="" width="20" height="14">Português</a></li><li><a href="../../zh/km-dao-yingli/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh" aria-current="page"><img class="flag" src="../../assets/flags/zh.svg?v=2d2bdc6a5f" alt="" width="20" height="14">中文</a></li><li><a href="../../hi/km-se-meel/" hreflang="hi" lang="hi" data-lang="hi"><img class="flag" src="../../assets/flags/hi.svg?v=2d2bdc6a5f" alt="" width="20" height="14">हिन्दी</a></li><li><a href="../../ru/km-v-mili/" hreflang="ru" lang="ru" data-lang="ru"><img class="flag" src="../../assets/flags/ru.svg?v=2d2bdc6a5f" alt="" width="20" height="14">Русский</a></li><li><a href="../../sv/km-till-engelska-mil/" hreflang="sv" lang="sv" data-lang="sv"><img class="flag" src="../../assets/flags/sv.svg?v=2d2bdc6a5f" alt="" width="20" height="14">Svenska</a></li><li><a href="../../uk/km-v-myli/" hreflang="uk" lang="uk" data-lang="uk"><img class="flag" src="../../assets/flags/uk.svg?v=2d2bdc6a5f" alt="" width="20" height="14">Українська</a></li><li><a href="../../hu/km-bol-merfold/" hreflang="hu" lang="hu" data-lang="hu"><img class="flag" src="../../assets/flags/hu.svg?v=2d2bdc6a5f" alt="" width="20" height="14">Magyar</a></li><li><a href="../../cs/km-na-mile/" hreflang="cs" lang="cs" data-lang="cs"><img class="flag" src="../../assets/flags/cs.svg?v=2d2bdc6a5f" alt="" width="20" height="14">Čeština</a></li><li><a href="../../it/km-in-miglia/" hreflang="it" lang="it" data-lang="it"><img class="flag" src="../../assets/flags/it.svg?v=2d2bdc6a5f" alt="" width="20" height="14">Italiano</a></li><li><a href="../../sw/km-hadi-maili/" hreflang="sw" lang="sw" data-lang="sw"><img class="flag" src="../../assets/flags/sw.svg?v=2d2bdc6a5f" alt="" width="20" height="14">Kiswahili</a></li></ul>
+      </nav>
+    </header>
+<aside class="ad-slot ad-top" data-ad-slot="top" hidden><p class="ad-label">广告</p><div class="ad-frame" data-ad-frame="top"></div></aside>
+<main id="content">
+<nav class="crumbs" aria-label="路径"><ol><li><a href="../../zh/">首页</a></li><li><a href="../../zh/changdu/">长度</a></li><li aria-current="page">千米 到 英里</li></ol></nav>
+      <div class="layout"><div class="primary">
+        <h1>千米 到 英里</h1>
+        <p>把 千米 换算成 英里。结果会在你输入时更新。</p>
+        <noscript><p>即时换算需要 JavaScript。下面的表格仍然准确。</p></noscript>
+        <form id="converter" class="panel" action="#content" data-line="{amount} {from} = {value} {to}" data-invalid="请输入数字。" data-copied="已复制" data-copyfail="无法复制">
+      <div class="field"><label for="amount">数值</label><input id="amount" name="amount" type="text" inputmode="decimal" autocomplete="off" value="1"></div>
+      <div class="unit-row">
+        <div class="field"><label for="from">从</label><select id="from"><option value="mm">毫米 (mm)</option><option value="cm">厘米 (cm)</option><option value="m">米 (m)</option><option value="km" selected>千米 (km)</option><option value="um">微米 (µm)</option><option value="nm">纳米 (nm)</option><option value="in">英寸 (in)</option><option value="ft">英尺 (ft)</option><option value="yd">码 (yd)</option><option value="mi">英里 (mi)</option><option value="nmi">海里 (nmi)</option></select></div>
+        <button type="button" class="btn ghost swap" id="swap">对调方向</button>
+        <div class="field"><label for="to">到</label><select id="to"><option value="mm">毫米 (mm)</option><option value="cm">厘米 (cm)</option><option value="m">米 (m)</option><option value="km">千米 (km)</option><option value="um">微米 (µm)</option><option value="nm">纳米 (nm)</option><option value="in">英寸 (in)</option><option value="ft">英尺 (ft)</option><option value="yd">码 (yd)</option><option value="mi" selected>英里 (mi)</option><option value="nmi">海里 (nmi)</option></select></div>
+      </div>
+      <p id="result" class="result" aria-live="polite"></p>
+      <fieldset class="precision"><legend>精度</legend>
+        <label><input type="radio" name="precision" value="sig" checked> 有效数字</label>
+        <label><input type="radio" name="precision" value="dec"> 小数位数</label>
+        <label for="digits">位数</label>
+        <input id="digits" type="number" min="1" max="12" value="10">
+      </fieldset>
+      <div class="actions"><button type="button" class="btn primary" id="copy">复制结果</button></div>
+      <p id="copy-status" class="sr-only" aria-live="polite"></p>
+    </form>
+    <script type="application/json" id="conv-data">{"units":[{"id":"mm","symbol":"mm","name":"毫米","type":"factor","factor":0.001,"samples":[1,5,10,25,50,100,300]},{"id":"cm","symbol":"cm","name":"厘米","type":"factor","factor":0.01,"samples":[1,2.54,10,30,50,100,150,180]},{"id":"m","symbol":"m","name":"米","type":"factor","factor":1,"samples":[1,2,5,10,25,50,100]},{"id":"km","symbol":"km","name":"千米","type":"factor","factor":1000,"samples":[1,5,10,42.195,50,100]},{"id":"um","symbol":"µm","name":"微米","type":"factor","factor":0.000001,"samples":[1,10,50,100,500,1000]},{"id":"nm","symbol":"nm","name":"纳米","type":"factor","factor":1e-9,"samples":[1,10,100,400,550,700]},{"id":"in","symbol":"in","name":"英寸","type":"factor","factor":0.0254,"samples":[1,6,12,24,36,48]},{"id":"ft","symbol":"ft","name":"英尺","type":"factor","factor":0.3048,"samples":[1,3,6,10,50,100]},{"id":"yd","symbol":"yd","name":"码","type":"factor","factor":0.9144,"samples":[1,2,5,10,50,100]},{"id":"mi","symbol":"mi","name":"英里","type":"factor","factor":1609.344,"samples":[1,3,5,10,26.2,50]},{"id":"nmi","symbol":"nmi","name":"海里","type":"factor","factor":1852,"samples":[1,2,5,10,20,60]}],"from":"km","to":"mi"}</script>
+        <p id="formula" class="formula">mi = km × 0.6213711922</p>
+        <aside class="ad-slot ad-mid" data-ad-slot="mid" hidden><p class="ad-label">广告</p><div class="ad-frame" data-ad-frame="mid"></div></aside>
+        <div class="table-wrap"><table>
+      <caption>常用数值</caption>
+      <thead><tr><th id="table-from" scope="col">千米</th><th id="table-to" scope="col">英里</th></tr></thead>
+      <tbody id="value-body"><tr><td>1</td><td>0.6213711922</td></tr><tr><td>5</td><td>3.106855961</td></tr><tr><td>10</td><td>6.213711922</td></tr><tr><td>42.195</td><td>26.21875746</td></tr><tr><td>50</td><td>31.06855961</td></tr><tr><td>100</td><td>62.13711922</td></tr></tbody>
+    </table></div>
+        <section class="faq" aria-labelledby="faq-title"><h2 id="faq-title">换算</h2>
+          <article><h3>1 千米 等于多少 英里？</h3><p>1 千米 等于 0.6213711922 英里。</p></article>
+          <article><h3>怎样把 千米 换算成 英里？</h3><p>使用 mi = km × 0.6213711922。输入数值，结果会在你打字时更新。</p></article>
+        </section>
+        <aside class="ad-slot ad-bottom" data-ad-slot="bottom" hidden><p class="ad-label">广告</p><div class="ad-frame" data-ad-frame="bottom"></div></aside>
+      </div><aside class="sidebar"><aside class="ad-slot ad-side" data-ad-slot="side" hidden><p class="ad-label">广告</p><div class="ad-frame" data-ad-frame="side"></div></aside><section class="sidebar-block"><h2>更多换算</h2><div class="pills"><a href="../cm-dao-yingcun/">厘米 到 英寸</a><a href="../yingcun-dao-cm/">英寸 到 厘米</a><a href="../yingli-dao-km/">英里 到 千米</a><a href="../m-dao-yingchi/">米 到 英尺</a><a href="../yingchi-dao-m/">英尺 到 米</a><a href="../m-dao-ma/">米 到 码</a><a href="../ma-dao-m/">码 到 米</a><a href="../mm-dao-yingcun/">毫米 到 英寸</a></div></section></aside></div>
+</main>
+<footer class="footer">
+      <nav aria-label="ConvSpark">
+        <a href="../../zh/guanyu/">关于</a>
+        <a href="../../zh/yinsi/">隐私</a>
+        <a id="report-problem" href="mailto:error@convspark.com" data-subject="问题报告 convspark：" data-prompt="请描述问题。发生了什么，你期望的是什么？">报告问题</a>
+        <button type="button" class="text-link" id="cookie-settings">Cookie 设置</button>
+      </nav>
+      <p>ConvSpark 完全在浏览器中运行。</p>
+    </footer>
+</div>
+<script src="../../assets/config.js?v=2d2bdc6a5f"></script>
+<script src="../../assets/consent.js?v=2d2bdc6a5f"></script>
+<script src="../../assets/suggest.js?v=2d2bdc6a5f"></script>
+<script type="module" src="../../assets/app.js?v=2d2bdc6a5f"></script>
+</body>
+</html>

@@ -26,7 +26,8 @@ export const RTL_LANGS = new Set(["ar", "ur", "fa", "pnb"]);
  * Grow this set in batches and regenerate before each push.
  */
 const READY = new Set([
-  "en", "en-GB", "de", "fr", "es", "no", "fi", "pt", "sv"
+  "en", "en-GB", "de", "fr", "es", "no", "fi", "pt", "zh", "hi",
+  "ru", "sv", "uk", "hu", "cs", "it", "sw"
 ]);
 
 export const ACTIVE_LANGS = LANG_ORDER.filter((code) => READY.has(code));

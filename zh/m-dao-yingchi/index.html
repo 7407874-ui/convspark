@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="zh-Hans" dir="ltr" data-lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta id="theme-color" name="theme-color" content="#f3efe6">
+<meta id="color-scheme" name="color-scheme" content="light dark">
+<script>
+(function () {
+  var mode = "auto";
+  try {
+    var stored = localStorage.getItem("convspark.theme");
+    if (stored === "light" || stored === "dark" || stored === "auto") mode = stored;
+  } catch (e) {}
+  var root = document.documentElement;
+  root.setAttribute("data-theme", mode);
+  var dark = mode === "dark" || (mode !== "light" && window.matchMedia("(prefers-color-scheme: dark)").matches);
+  root.style.colorScheme = dark ? "dark" : "light";
+  var theme = document.getElementById("theme-color");
+  if (theme) theme.setAttribute("content", dark ? "#141311" : "#f3efe6");
+  var scheme = document.getElementById("color-scheme");
+  if (scheme) scheme.setAttribute("content", mode === "auto" ? "light dark" : (dark ? "dark" : "light"));
+})();
+</script>
+<title>米 到 英尺 – ConvSpark</title>
+<meta name="description" content="把 米 换算成 英尺。1 米 = 3.280839895 英尺。">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://convspark.com/zh/m-dao-yingchi/">
+<link rel="alternate" hreflang="en" href="https://convspark.com/en/m-to-feet/">
+<link rel="alternate" hreflang="en-GB" href="https://convspark.com/en-GB/m-to-feet/">
+<link rel="alternate" hreflang="de" href="https://convspark.com/de/m-in-fuss/">
+<link rel="alternate" hreflang="fr" href="https://convspark.com/fr/m-en-pieds/">
+<link rel="alternate" hreflang="es" href="https://convspark.com/es/m-a-pies/">
+<link rel="alternate" hreflang="nb" href="https://convspark.com/no/m-til-fot/">
+<link rel="alternate" hreflang="fi" href="https://convspark.com/fi/m-ksi-jalkaa/">
+<link rel="alternate" hreflang="pt" href="https://convspark.com/pt/m-para-pes/">
+<link rel="alternate" hreflang="zh-Hans" href="https://convspark.com/zh/m-dao-yingchi/">
+<link rel="alternate" hreflang="hi" href="https://convspark.com/hi/m-se-feet/">
+<link rel="alternate" hreflang="ru" href="https://convspark.com/ru/m-v-futy/">
+<link rel="alternate" hreflang="sv" href="https://convspark.com/sv/m-till-fot/">
+<link rel="alternate" hreflang="uk" href="https://convspark.com/uk/m-v-futy/">
+<link rel="alternate" hreflang="hu" href="https://convspark.com/hu/m-bol-lab/">
+<link rel="alternate" hreflang="cs" href="https://convspark.com/cs/m-na-stopy/">
+<link rel="alternate" hreflang="it" href="https://convspark.com/it/m-in-piedi/">
+<link rel="alternate" hreflang="sw" href="https://convspark.com/sw/m-hadi-futi/">
+<link rel="alternate" hreflang="x-default" href="https://convspark.com/en/m-to-feet/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ConvSpark">
+<meta property="og:title" content="米 到 英尺 – ConvSpark">
+<meta property="og:description" content="把 米 换算成 英尺。1 米 = 3.280839895 英尺。">
+<meta property="og:url" content="https://convspark.com/zh/m-dao-yingchi/">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="米 到 英尺 – ConvSpark">
+<meta name="twitter:description" content="把 米 换算成 英尺。1 米 = 3.280839895 英尺。">
+<link rel="icon" href="../../assets/favicon.svg?v=2d2bdc6a5f" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="stylesheet" href="../../assets/style.css?v=2d2bdc6a5f">
+<script>try{if(localStorage.getItem("convspark.consent"))document.documentElement.classList.add("consent-known");}catch(e){}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://convspark.com/zh/"},{"@type":"ListItem","position":2,"name":"长度","item":"https://convspark.com/zh/changdu/"},{"@type":"ListItem","position":3,"name":"米 到 英尺","item":"https://convspark.com/zh/m-dao-yingchi/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"1 米 等于多少 英尺？","acceptedAnswer":{"@type":"Answer","text":"1 米 等于 3.280839895 英尺。"}},{"@type":"Question","name":"怎样把 米 换算成 英尺？","acceptedAnswer":{"@type":"Answer","text":"使用 ft = m × 3.280839895。输入数值，结果会在你打字时更新。"}}]}]}</script>
+</head>
+<body data-lang="zh" data-root="../" data-search="../search.json">
+<a class="skip" href="#content">跳到内容</a>
+<div class="wrap">
+<aside id="suggest" class="banner" hidden>
+      <p id="suggest-text"></p>
+      <div class="banner-actions">
+        <button type="button" class="btn primary" id="suggest-yes"></button>
+        <button type="button" class="btn ghost" id="suggest-no"></button>
+      </div>
+    </aside>
+    <section id="consent" class="banner" aria-labelledby="consent-title">
+      <h2 id="consent-title">Cookie 与本地存储</h2>
+      <p>ConvSpark 不设置 cookie，也不加载广告、统计或其他第三方内容。语言选择和这项选择保存在本机的 localStorage 中。以后的广告或统计只会在你同意之后加载。</p>
+      <div class="banner-actions">
+        <button type="button" class="btn primary" id="consent-accept">全部接受</button>
+        <button type="button" class="btn ghost" id="consent-necessary">仅必要项</button>
+        <button type="button" class="btn ghost" id="consent-settings" aria-expanded="false" aria-controls="consent-panel">设置</button>
+      </div>
+      <div id="consent-panel" hidden>
+        <div class="checks">
+          <label><input type="checkbox" checked disabled> <span><strong>必要</strong><br><span class="hint">把这项选择和语言保存在本机 localStorage 中。始终开启。</span></span></label>
+          <label><input type="checkbox" id="consent-ads"> <span><strong>广告</strong><br><span class="hint">留给以后的广告网络。现在不会加载任何内容。</span></span></label>
+          <label><input type="checkbox" id="consent-analytics"> <span><strong>统计</strong><br><span class="hint">留给以后的统计。现在不会加载任何内容。</span></span></label>
+        </div>
+        <p><button type="button" class="btn primary" id="consent-save">保存</button></p>
+      </div>
+    </section>
+<header class="top">
+      <a class="brand" href="../../zh/"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+  <rect x="1" y="1" width="30" height="30" rx="8" fill="currentColor"/>
+  <path d="M7 18h5.2l1.6-4 2.7 7 1.7-4H25" fill="none" stroke="#fff7ef" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="23.5" cy="9" r="1.6" fill="#ffb089"/>
+</svg><span>ConvSpark</span></a>
+      <form class="search" role="search" action="../../zh/" method="get">
+        <label class="sr-only" for="q">搜索单位和换算</label>
+        <input id="q" name="q" type="search" autocomplete="off" placeholder="搜索，例如厘米到英寸" aria-autocomplete="list" aria-controls="search-results" aria-expanded="false" data-empty="没有结果。">
+        <ul id="search-results" class="search-results" role="listbox" hidden></ul>
+      </form>
+      <div class="theme">
+        <button type="button" class="theme-btn" id="theme-button" aria-haspopup="menu" aria-expanded="false" aria-controls="theme-menu" aria-label="undefined: undefined" data-label-group="undefined" data-label-auto="undefined" data-label-light="undefined" data-label-dark="undefined">
+          <svg class="theme-icon theme-icon-auto" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 0 0 16z" fill="currentColor" stroke="none"/></svg>
+          <svg class="theme-icon theme-icon-light" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4 12H2M22 12h-2M5 5l1.5 1.5M17.5 17.5L19 19M19 5l-1.5 1.5M6.5 17.5L5 19"/></svg>
+          <svg class="theme-icon theme-icon-dark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 14.5A8.5 8.5 0 0 1 9.5 3 7 7 0 1 0 21 14.5z"/></svg>
+        </button>
+        <ul id="theme-menu" class="menu" role="menu" hidden>
+          <li role="none"><button type="button" role="menuitemradio" data-theme-choice="auto" aria-checked="true">undefined</button></li>
+          <li role="none"><button type="button" role="menuitemradio" data-theme-choice="light" aria-checked="false">undefined</button></li>
+          <li role="none"><button type="button" role="menuitemradio" data-theme-choice="dark" aria-checked="false">undefined</button></li>
+        </ul>
+      </div>
+      <nav class="lang" aria-label="语言">
+        <button type="button" class="lang-btn" data-lang-button aria-expanded="false" aria-controls="lang-menu">
+          <img class="flag" src="../../assets/flags/zh.svg?v=2d2bdc6a5f" alt="" width="20" height="14">
+          <span>中文</span>
+        </button>
+        <ul id="lang-menu" class="menu" hidden><li><a href="../../en/m-to-feet/" hreflang="en" lang="en" data-lang="en"><img class="flag" src="../../assets/flags/en.svg?v=2d2bdc6a5f" alt="" width="20" height="14">English</a></li><li><a href="../../en-GB/m-to-feet/" hreflang="en-GB" lang="en-GB" data-lang="en-GB"><img class="flag" src="../../assets/flags/en-GB.svg?v=2d2bdc6a5f" alt="" width="20" height="14">English (UK)</a></li><li><a href="../../de/m-in-fuss/" hreflang="de" lang="de" data-lang="de"><img class="flag" src="../../assets/flags/de.svg?v=2d2bdc6a5f" alt="" width="20" height="14">Deutsch</a></li><li><a href="../../fr/m-en-pieds/" hreflang="fr" lang="fr" data-lang="fr"><img class="flag" src="../../assets/flags/fr.svg?v=2d2bdc6a5f" alt="" width="20" height="14">Français</a></li><li><a href="../../es/m-a-pies/" hreflang="es" lang="es" data-lang="es"><img class="flag" src="../../assets/flags/es.svg?v=2d2bdc6a5f" alt="" width="20" height="14">Español</a></li><li><a href="../../no/m-til-fot/" hreflang="nb" lang="nb" data-lang="no"><img class="flag" src="../../assets/flags/no.svg?v=2d2bdc6a5f" alt="" width="20" height="14">Norsk</a></li><li><a href="../../fi/m-ksi-jalkaa/" hreflang="fi" lang="fi" data-lang="fi"><img class="flag" src="../../assets/flags/fi.svg?v=2d2bdc6a5f" alt="" width="20" height="14">Suomi</a></li><li><a href="../../pt/m-para-pes/" hreflang="pt" lang="pt" data-lang="pt"><img class="flag" src="../../assets/flags/pt.svg?v=2d2bdc6a5f" alt="" width="20" height="14">Português</a></li><li><a href="../../zh/m-dao-yingchi/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh" aria-current="page"><img class="flag" src="../../assets/flags/zh.svg?v=2d2bdc6a5f" alt="" width="20" height="14">中文</a></li><li><a href="../../hi/m-se-feet/" hreflang="hi" lang="hi" data-lang="hi"><img class="flag" src="../../assets/flags/hi.svg?v=2d2bdc6a5f" alt="" width="20" height="14">हिन्दी</a></li><li><a href="../../ru/m-v-futy/" hreflang="ru" lang="ru" data-lang="ru"><img class="flag" src="../../assets/flags/ru.svg?v=2d2bdc6a5f" alt="" width="20" height="14">Русский</a></li><li><a href="../../sv/m-till-fot/" hreflang="sv" lang="sv" data-lang="sv"><img class="flag" src="../../assets/flags/sv.svg?v=2d2bdc6a5f" alt="" width="20" height="14">Svenska</a></li><li><a href="../../uk/m-v-futy/" hreflang="uk" lang="uk" data-lang="uk"><img class="flag" src="../../assets/flags/uk.svg?v=2d2bdc6a5f" alt="" width="20" height="14">Українська</a></li><li><a href="../../hu/m-bol-lab/" hreflang="hu" lang="hu" data-lang="hu"><img class="flag" src="../../assets/flags/hu.svg?v=2d2bdc6a5f" alt="" width="20" height="14">Magyar</a></li><li><a href="../../cs/m-na-stopy/" hreflang="cs" lang="cs" data-lang="cs"><img class="flag" src="../../assets/flags/cs.svg?v=2d2bdc6a5f" alt="" width="20" height="14">Čeština</a></li><li><a href="../../it/m-in-piedi/" hreflang="it" lang="it" data-lang="it"><img class="flag" src="../../assets/flags/it.svg?v=2d2bdc6a5f" alt="" width="20" height="14">Italiano</a></li><li><a href="../../sw/m-hadi-futi/" hreflang="sw" lang="sw" data-lang="sw"><img class="flag" src="../../assets/flags/sw.svg?v=2d2bdc6a5f" alt="" width="20" height="14">Kiswahili</a></li></ul>
+      </nav>
+    </header>
+<aside class="ad-slot ad-top" data-ad-slot="top" hidden><p class="ad-label">广告</p><div class="ad-frame" data-ad-frame="top"></div></aside>
+<main id="content">
+<nav class="crumbs" aria-label="路径"><ol><li><a href="../../zh/">首页</a></li><li><a href="../../zh/changdu/">长度</a></li><li aria-current="page">米 到 英尺</li></ol></nav>
+      <div class="layout"><div class="primary">
+        <h1>米 到 英尺</h1>
+        <p>把 米 换算成 英尺。结果会在你输入时更新。</p>
+        <noscript><p>即时换算需要 JavaScript。下面的表格仍然准确。</p></noscript>
+        <form id="converter" class="panel" action="#content" data-line="{amount} {from} = {value} {to}" data-invalid="请输入数字。" data-copied="已复制" data-copyfail="无法复制">
+      <div class="field"><label for="amount">数值</label><input id="amount" name="amount" type="text" inputmode="decimal" autocomplete="off" value="1"></div>
+      <div class="unit-row">
+        <div class="field"><label for="from">从</label><select id="from"><option value="mm">毫米 (mm)</option><option value="cm">厘米 (cm)</option><option value="m" selected>米 (m)</option><option value="km">千米 (km)</option><option value="um">微米 (µm)</option><option value="nm">纳米 (nm)</option><option value="in">英寸 (in)</option><option value="ft">英尺 (ft)</option><option value="yd">码 (yd)</option><option value="mi">英里 (mi)</option><option value="nmi">海里 (nmi)</option></select></div>
+        <button type="button" class="btn ghost swap" id="swap">对调方向</button>
+        <div class="field"><label for="to">到</label><select id="to"><option value="mm">毫米 (mm)</option><option value="cm">厘米 (cm)</option><option value="m">米 (m)</option><option value="km">千米 (km)</option><option value="um">微米 (µm)</option><option value="nm">纳米 (nm)</option><option value="in">英寸 (in)</option><option value="ft" selected>英尺 (ft)</option><option value="yd">码 (yd)</option><option value="mi">英里 (mi)</option><option value="nmi">海里 (nmi)</option></select></div>
+      </div>
+      <p id="result" class="result" aria-live="polite"></p>
+      <fieldset class="precision"><legend>精度</legend>
+        <label><input type="radio" name="precision" value="sig" checked> 有效数字</label>
+        <label><input type="radio" name="precision" value="dec"> 小数位数</label>
+        <label for="digits">位数</label>
+        <input id="digits" type="number" min="1" max="12" value="10">
+      </fieldset>
+      <div class="actions"><button type="button" class="btn primary" id="copy">复制结果</button></div>
+      <p id="copy-status" class="sr-only" aria-live="polite"></p>
+    </form>
+    <script type="application/json" id="conv-data">{"units":[{"id":"mm","symbol":"mm","name":"毫米","type":"factor","factor":0.001,"samples":[1,5,10,25,50,100,300]},{"id":"cm","symbol":"cm","name":"厘米","type":"factor","factor":0.01,"samples":[1,2.54,10,30,50,100,150,180]},{"id":"m","symbol":"m","name":"米","type":"factor","factor":1,"samples":[1,2,5,10,25,50,100]},{"id":"km","symbol":"km","name":"千米","type":"factor","factor":1000,"samples":[1,5,10,42.195,50,100]},{"id":"um","symbol":"µm","name":"微米","type":"factor","factor":0.000001,"samples":[1,10,50,100,500,1000]},{"id":"nm","symbol":"nm","name":"纳米","type":"factor","factor":1e-9,"samples":[1,10,100,400,550,700]},{"id":"in","symbol":"in","name":"英寸","type":"factor","factor":0.0254,"samples":[1,6,12,24,36,48]},{"id":"ft","symbol":"ft","name":"英尺","type":"factor","factor":0.3048,"samples":[1,3,6,10,50,100]},{"id":"yd","symbol":"yd","name":"码","type":"factor","factor":0.9144,"samples":[1,2,5,10,50,100]},{"id":"mi","symbol":"mi","name":"英里","type":"factor","factor":1609.344,"samples":[1,3,5,10,26.2,50]},{"id":"nmi","symbol":"nmi","name":"海里","type":"factor","factor":1852,"samples":[1,2,5,10,20,60]}],"from":"m","to":"ft"}</script>
+        <p id="formula" class="formula">ft = m × 3.280839895</p>
+        <aside class="ad-slot ad-mid" data-ad-slot="mid" hidden><p class="ad-label">广告</p><div class="ad-frame" data-ad-frame="mid"></div></aside>
+        <div class="table-wrap"><table>
+      <caption>常用数值</caption>
+      <thead><tr><th id="table-from" scope="col">米</th><th id="table-to" scope="col">英尺</th></tr></thead>
+      <tbody id="value-body"><tr><td>1</td><td>3.280839895</td></tr><tr><td>2</td><td>6.56167979</td></tr><tr><td>5</td><td>16.40419948</td></tr><tr><td>10</td><td>32.80839895</td></tr><tr><td>25</td><td>82.02099738</td></tr><tr><td>50</td><td>164.0419948</td></tr><tr><td>100</td><td>328.0839895</td></tr></tbody>
+    </table></div>
+        <section class="faq" aria-labelledby="faq-title"><h2 id="faq-title">换算</h2>
+          <article><h3>1 米 等于多少 英尺？</h3><p>1 米 等于 3.280839895 英尺。</p></article>
+          <article><h3>怎样把 米 换算成 英尺？</h3><p>使用 ft = m × 3.280839895。输入数值，结果会在你打字时更新。</p></article>
+        </section>
+        <aside class="ad-slot ad-bottom" data-ad-slot="bottom" hidden><p class="ad-label">广告</p><div class="ad-frame" data-ad-frame="bottom"></div></aside>
+      </div><aside class="sidebar"><aside class="ad-slot ad-side" data-ad-slot="side" hidden><p class="ad-label">广告</p><div class="ad-frame" data-ad-frame="side"></div></aside><section class="sidebar-block"><h2>更多换算</h2><div class="pills"><a href="../cm-dao-yingcun/">厘米 到 英寸</a><a href="../yingcun-dao-cm/">英寸 到 厘米</a><a href="../km-dao-yingli/">千米 到 英里</a><a href="../yingli-dao-km/">英里 到 千米</a><a href="../yingchi-dao-m/">英尺 到 米</a><a href="../m-dao-ma/">米 到 码</a><a href="../ma-dao-m/">码 到 米</a><a href="../mm-dao-yingcun/">毫米 到 英寸</a></div></section></aside></div>
+</main>
+<footer class="footer">
+      <nav aria-label="ConvSpark">
+        <a href="../../zh/guanyu/">关于</a>
+        <a href="../../zh/yinsi/">隐私</a>
+        <a id="report-problem" href="mailto:error@convspark.com" data-subject="问题报告 convspark：" data-prompt="请描述问题。发生了什么，你期望的是什么？">报告问题</a>
+        <button type="button" class="text-link" id="cookie-settings">Cookie 设置</button>
+      </nav>
+      <p>ConvSpark 完全在浏览器中运行。</p>
+    </footer>
+</div>
+<script src="../../assets/config.js?v=2d2bdc6a5f"></script>
+<script src="../../assets/consent.js?v=2d2bdc6a5f"></script>
+<script src="../../assets/suggest.js?v=2d2bdc6a5f"></script>
+<script type="module" src="../../assets/app.js?v=2d2bdc6a5f"></script>
+</body>
+</html>

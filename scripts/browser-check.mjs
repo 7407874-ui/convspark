@@ -85,13 +85,21 @@ await send("Page.enable", {}, sessionId);
 await send("Runtime.enable", {}, sessionId);
 
 async function evaluate(expression) {
-  const result = await send("Runtime.evaluate", {
-    expression,
-    returnByValue: true,
-    awaitPromise: true
-  }, sessionId);
-  if (result.exceptionDetails) throw new Error(JSON.stringify(result.exceptionDetails));
-  return result.result.value;
+  for (let attempt = 0; attempt < 6; attempt++) {
+    try {
+      const result = await send("Runtime.evaluate", {
+        expression,
+        returnByValue: true,
+        awaitPromise: true
+      }, sessionId);
+      if (result.exceptionDetails) throw new Error(JSON.stringify(result.exceptionDetails));
+      return result.result.value;
+    } catch (error) {
+      const message = String(error.message || error);
+      if (!message.includes("Inspected target navigated") || attempt === 5) throw error;
+      await delay(150);
+    }
+  }
 }
 async function go(url) {
   await send("Page.navigate", { url }, sessionId);
@@ -532,10 +540,33 @@ await check("English flag is the US flag", async () => {
 });
 
 await check("root routes to English", async () => {
-  await go(`http://127.0.0.1:${port}/`);
-  await delay(300);
-  const href = await evaluate("location.pathname");
+  await send("Page.navigate", { url: `http://127.0.0.1:${port}/` }, sessionId);
+  let href = "";
+  for (let i = 0; i < 40; i++) {
+    await delay(100);
+    try { href = await evaluate("location.pathname"); } catch { continue; }
+    if (href === "/en/" || href === "/en/index.html") break;
+  }
   assert(href === "/en/" || href === "/en/index.html", href);
+});
+
+await check("Chinese page has no horizontal scroll", async () => {
+  for (const width of [320, 1280]) {
+    await setSize(width, 900);
+    await go(`http://127.0.0.1:${port}/zh/`);
+    const info = await evaluate(`(() => {
+      const lang = document.documentElement.lang;
+      const dir = document.documentElement.dir;
+      const hreflang = [...document.querySelectorAll('link[rel="alternate"]')].map((node) => node.getAttribute("hreflang"));
+      const scroll = document.documentElement.scrollWidth <= document.documentElement.clientWidth + 1;
+      return { lang, dir, hreflang, scroll, title: document.title };
+    })()`);
+    assert(info.lang === "zh-Hans", info.lang);
+    assert(info.dir === "ltr", info.dir);
+    assert(info.hreflang.includes("zh-Hans") && info.hreflang.includes("en-GB") && info.hreflang.includes("x-default"), info.hreflang.join(","));
+    assert(info.scroll, `scroll ${width}`);
+    assert(info.title.includes("单位") || info.title.includes("ConvSpark"), info.title);
+  }
 });
 
 await check("Swedish browser sees the language suggestion", async () => {

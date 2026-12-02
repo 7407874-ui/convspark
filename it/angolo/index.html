@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="it" dir="ltr" data-lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta id="theme-color" name="theme-color" content="#f3efe6">
+<meta id="color-scheme" name="color-scheme" content="light dark">
+<script>
+(function () {
+  var mode = "auto";
+  try {
+    var stored = localStorage.getItem("convspark.theme");
+    if (stored === "light" || stored === "dark" || stored === "auto") mode = stored;
+  } catch (e) {}
+  var root = document.documentElement;
+  root.setAttribute("data-theme", mode);
+  var dark = mode === "dark" || (mode !== "light" && window.matchMedia("(prefers-color-scheme: dark)").matches);
+  root.style.colorScheme = dark ? "dark" : "light";
+  var theme = document.getElementById("theme-color");
+  if (theme) theme.setAttribute("content", dark ? "#141311" : "#f3efe6");
+  var scheme = document.getElementById("color-scheme");
+  if (scheme) scheme.setAttribute("content", mode === "auto" ? "light dark" : (dark ? "dark" : "light"));
+})();
+</script>
+<title>Angolo – ConvSpark</title>
+<meta name="description" content="Converti Angolo tra le unità comuni, nel browser.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://convspark.com/it/angolo/">
+<link rel="alternate" hreflang="en" href="https://convspark.com/en/angle/">
+<link rel="alternate" hreflang="en-GB" href="https://convspark.com/en-GB/angle/">
+<link rel="alternate" hreflang="de" href="https://convspark.com/de/winkel/">
+<link rel="alternate" hreflang="fr" href="https://convspark.com/fr/angle/">
+<link rel="alternate" hreflang="es" href="https://convspark.com/es/angulo/">
+<link rel="alternate" hreflang="nb" href="https://convspark.com/no/vinkel/">
+<link rel="alternate" hreflang="fi" href="https://convspark.com/fi/kulma/">
+<link rel="alternate" hreflang="pt" href="https://convspark.com/pt/angulo/">
+<link rel="alternate" hreflang="zh-Hans" href="https://convspark.com/zh/jiao/">
+<link rel="alternate" hreflang="hi" href="https://convspark.com/hi/kon/">
+<link rel="alternate" hreflang="ru" href="https://convspark.com/ru/ugol/">
+<link rel="alternate" hreflang="sv" href="https://convspark.com/sv/vinkel/">
+<link rel="alternate" hreflang="uk" href="https://convspark.com/uk/kut/">
+<link rel="alternate" hreflang="hu" href="https://convspark.com/hu/szog/">
+<link rel="alternate" hreflang="cs" href="https://convspark.com/cs/uhel/">
+<link rel="alternate" hreflang="it" href="https://convspark.com/it/angolo/">
+<link rel="alternate" hreflang="sw" href="https://convspark.com/sw/pembe/">
+<link rel="alternate" hreflang="x-default" href="https://convspark.com/en/angle/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ConvSpark">
+<meta property="og:title" content="Angolo – ConvSpark">
+<meta property="og:description" content="Converti Angolo tra le unità comuni, nel browser.">
+<meta property="og:url" content="https://convspark.com/it/angolo/">
+<meta property="og:locale" content="it_IT">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Angolo – ConvSpark">
+<meta name="twitter:description" content="Converti Angolo tra le unità comuni, nel browser.">
+<link rel="icon" href="../../assets/favicon.svg?v=2d2bdc6a5f" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="stylesheet" href="../../assets/style.css?v=2d2bdc6a5f">
+<script>try{if(localStorage.getItem("convspark.consent"))document.documentElement.classList.add("consent-known");}catch(e){}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inizio","item":"https://convspark.com/it/"},{"@type":"ListItem","position":2,"name":"Angolo","item":"https://convspark.com/it/angolo/"}]},{"@type":"WebApplication","name":"ConvSpark","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","url":"https://convspark.com/it/angolo/","inLanguage":"it","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}]}</script>
+</head>
+<body data-lang="it" data-root="../" data-search="../search.json">
+<a class="skip" href="#content">Vai al contenuto</a>
+<div class="wrap">
+<aside id="suggest" class="banner" hidden>
+      <p id="suggest-text"></p>
+      <div class="banner-actions">
+        <button type="button" class="btn primary" id="suggest-yes"></button>
+        <button type="button" class="btn ghost" id="suggest-no"></button>
+      </div>
+    </aside>
+    <section id="consent" class="banner" aria-labelledby="consent-title">
+      <h2 id="consent-title">Cookie e archiviazione</h2>
+      <p>ConvSpark non imposta cookie e non carica annunci, analisi o altri contenuti di terzi. La lingua e questa scelta restano nel localStorage di questo dispositivo. Annunci o analisi futuri si caricano solo dopo il tuo consenso.</p>
+      <div class="banner-actions">
+        <button type="button" class="btn primary" id="consent-accept">Accetta tutto</button>
+        <button type="button" class="btn ghost" id="consent-necessary">Solo necessari</button>
+        <button type="button" class="btn ghost" id="consent-settings" aria-expanded="false" aria-controls="consent-panel">Impostazioni</button>
+      </div>
+      <div id="consent-panel" hidden>
+        <div class="checks">
+          <label><input type="checkbox" checked disabled> <span><strong>Necessari</strong><br><span class="hint">Memorizza questa scelta e la lingua nel localStorage di questo dispositivo. Sempre attivi.</span></span></label>
+          <label><input type="checkbox" id="consent-ads"> <span><strong>Annunci</strong><br><span class="hint">Riservato a una futura rete pubblicitaria. Oggi non viene caricato nulla.</span></span></label>
+          <label><input type="checkbox" id="consent-analytics"> <span><strong>Analisi</strong><br><span class="hint">Riservato a una misurazione futura. Oggi non viene caricato nulla.</span></span></label>
+        </div>
+        <p><button type="button" class="btn primary" id="consent-save">Salva</button></p>
+      </div>
+    </section>
+<header class="top">
+      <a class="brand" href="../../it/"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+  <rect x="1" y="1" width="30" height="30" rx="8" fill="currentColor"/>
+  <path d="M7 18h5.2l1.6-4 2.7 7 1.7-4H25" fill="none" stroke="#fff7ef" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="23.5" cy="9" r="1.6" fill="#ffb089"/>
+</svg><span>ConvSpark</span></a>
+      <form class="search" role="search" action="../../it/" method="get">
+        <label class="sr-only" for="q">Cerca unità e conversioni</label>
+        <input id="q" name="q" type="search" autocomplete="off" placeholder="Cerca, per esempio cm in pollici" aria-autocomplete="list" aria-controls="search-results" aria-expanded="false" data-empty="Nessun risultato.">
+        <ul id="search-results" class="search-results" role="listbox" hidden></ul>
+      </form>
+      <div class="theme">
+        <button type="button" class="theme-btn" id="theme-button" aria-haspopup="menu" aria-expanded="false" aria-controls="theme-menu" aria-label="undefined: undefined" data-label-group="undefined" data-label-auto="undefined" data-label-light="undefined" data-label-dark="undefined">
+          <svg class="theme-icon theme-icon-auto" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 0 0 16z" fill="currentColor" stroke="none"/></svg>
+          <svg class="theme-icon theme-icon-light" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4 12H2M22 12h-2M5 5l1.5 1.5M17.5 17.5L19 19M19 5l-1.5 1.5M6.5 17.5L5 19"/></svg>
+          <svg class="theme-icon theme-icon-dark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 14.5A8.5 8.5 0 0 1 9.5 3 7 7 0 1 0 21 14.5z"/></svg>
+        </button>
+        <ul id="theme-menu" class="menu" role="menu" hidden>
+          <li role="none"><button type="button" role="menuitemradio" data-theme-choice="auto" aria-checked="true">undefined</button></li>
+          <li role="none"><button type="button" role="menuitemradio" data-theme-choice="light" aria-checked="false">undefined</button></li>
+          <li role="none"><button type="button" role="menuitemradio" data-theme-choice="dark" aria-checked="false">undefined</button></li>
+        </ul>
+      </div>
+      <nav class="lang" aria-label="Lingua">
+        <button type="button" class="lang-btn" data-lang-button aria-expanded="false" aria-controls="lang-menu">
+          <img class="flag" src="../../assets/flags/it.svg?v=2d2bdc6a5f" alt="" width="20" height="14">
+          <span>Italiano</span>
+        </button>
+        <ul id="lang-menu" class="menu" hidden><li><a href="../../en/angle/" hreflang="en" lang="en" data-lang="en"><img class="flag" src="../../assets/flags/en.svg?v=2d2bdc6a5f" alt="" width="20" height="14">English</a></li><li><a href="../../en-GB/angle/" hreflang="en-GB" lang="en-GB" data-lang="en-GB"><img class="flag" src="../../assets/flags/en-GB.svg?v=2d2bdc6a5f" alt="" width="20" height="14">English (UK)</a></li><li><a href="../../de/winkel/" hreflang="de" lang="de" data-lang="de"><img class="flag" src="../../assets/flags/de.svg?v=2d2bdc6a5f" alt="" width="20" height="14">Deutsch</a></li><li><a href="../../fr/angle/" hreflang="fr" lang="fr" data-lang="fr"><img class="flag" src="../../assets/flags/fr.svg?v=2d2bdc6a5f" alt="" width="20" height="14">Français</a></li><li><a href="../../es/angulo/" hreflang="es" lang="es" data-lang="es"><img class="flag" src="../../assets/flags/es.svg?v=2d2bdc6a5f" alt="" width="20" height="14">Español</a></li><li><a href="../../no/vinkel/" hreflang="nb" lang="nb" data-lang="no"><img class="flag" src="../../assets/flags/no.svg?v=2d2bdc6a5f" alt="" width="20" height="14">Norsk</a></li><li><a href="../../fi/kulma/" hreflang="fi" lang="fi" data-lang="fi"><img class="flag" src="../../assets/flags/fi.svg?v=2d2bdc6a5f" alt="" width="20" height="14">Suomi</a></li><li><a href="../../pt/angulo/" hreflang="pt" lang="pt" data-lang="pt"><img class="flag" src="../../assets/flags/pt.svg?v=2d2bdc6a5f" alt="" width="20" height="14">Português</a></li><li><a href="../../zh/jiao/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh"><img class="flag" src="../../assets/flags/zh.svg?v=2d2bdc6a5f" alt="" width="20" height="14">中文</a></li><li><a href="../../hi/kon/" hreflang="hi" lang="hi" data-lang="hi"><img class="flag" src="../../assets/flags/hi.svg?v=2d2bdc6a5f" alt="" width="20" height="14">हिन्दी</a></li><li><a href="../../ru/ugol/" hreflang="ru" lang="ru" data-lang="ru"><img class="flag" src="../../assets/flags/ru.svg?v=2d2bdc6a5f" alt="" width="20" height="14">Русский</a></li><li><a href="../../sv/vinkel/" hreflang="sv" lang="sv" data-lang="sv"><img class="flag" src="../../assets/flags/sv.svg?v=2d2bdc6a5f" alt="" width="20" height="14">Svenska</a></li><li><a href="../../uk/kut/" hreflang="uk" lang="uk" data-lang="uk"><img class="flag" src="../../assets/flags/uk.svg?v=2d2bdc6a5f" alt="" width="20" height="14">Українська</a></li><li><a href="../../hu/szog/" hreflang="hu" lang="hu" data-lang="hu"><img class="flag" src="../../assets/flags/hu.svg?v=2d2bdc6a5f" alt="" width="20" height="14">Magyar</a></li><li><a href="../../cs/uhel/" hreflang="cs" lang="cs" data-lang="cs"><img class="flag" src="../../assets/flags/cs.svg?v=2d2bdc6a5f" alt="" width="20" height="14">Čeština</a></li><li><a href="../../it/angolo/" hreflang="it" lang="it" data-lang="it" aria-current="page"><img class="flag" src="../../assets/flags/it.svg?v=2d2bdc6a5f" alt="" width="20" height="14">Italiano</a></li><li><a href="../../sw/pembe/" hreflang="sw" lang="sw" data-lang="sw"><img class="flag" src="../../assets/flags/sw.svg?v=2d2bdc6a5f" alt="" width="20" height="14">Kiswahili</a></li></ul>
+      </nav>
+    </header>
+<aside class="ad-slot ad-top" data-ad-slot="top" hidden><p class="ad-label">Annuncio</p><div class="ad-frame" data-ad-frame="top"></div></aside>
+<main id="content">
+<nav class="crumbs" aria-label="Percorso"><ol><li><a href="../../it/">Inizio</a></li><li aria-current="page">Angolo</li></ol></nav>
+      <div class="layout"><div class="primary">
+        <h1>Angolo</h1>
+        <p class="lead">Gradi, radianti e gon.</p>
+        <noscript><p>La conversione immediata richiede JavaScript. La tabella sotto resta corretta.</p></noscript>
+        <form id="converter" class="panel" action="#content" data-line="{amount} {from} = {value} {to}" data-invalid="Inserisci un numero." data-copied="Copiato" data-copyfail="Copia non riuscita">
+      <div class="field"><label for="amount">Valore</label><input id="amount" name="amount" type="text" inputmode="decimal" autocomplete="off" value="1"></div>
+      <div class="unit-row">
+        <div class="field"><label for="from">Da</label><select id="from"><option value="deg" selected>grado (°)</option><option value="rad">radiante (rad)</option><option value="grad">grado centesimale (gon)</option><option value="turn">giro (tr)</option></select></div>
+        <button type="button" class="btn ghost swap" id="swap">Inverti</button>
+        <div class="field"><label for="to">A</label><select id="to"><option value="deg">grado (°)</option><option value="rad" selected>radiante (rad)</option><option value="grad">grado centesimale (gon)</option><option value="turn">giro (tr)</option></select></div>
+      </div>
+      <p id="result" class="result" aria-live="polite"></p>
+      <fieldset class="precision"><legend>Precisione</legend>
+        <label><input type="radio" name="precision" value="sig" checked> Cifre significative</label>
+        <label><input type="radio" name="precision" value="dec"> Decimali</label>
+        <label for="digits">Cifre</label>
+        <input id="digits" type="number" min="1" max="12" value="10">
+      </fieldset>
+      <div class="actions"><button type="button" class="btn primary" id="copy">Copia il risultato</button></div>
+      <p id="copy-status" class="sr-only" aria-live="polite"></p>
+    </form>
+    <script type="application/json" id="conv-data">{"units":[{"id":"deg","symbol":"°","name":"grado","type":"factor","factor":0.017453292519943295,"samples":[0,30,45,60,90,180,270,360]},{"id":"rad","symbol":"rad","name":"radiante","type":"factor","factor":1,"samples":[0,0.785398,1.5708,3.14159,6.28319]},{"id":"grad","symbol":"gon","name":"grado centesimale","type":"factor","factor":0.015707963267948967,"samples":[0,50,100,200,400]},{"id":"turn","symbol":"tr","name":"giro","type":"factor","factor":6.283185307179586,"samples":[0.25,0.5,1,2,4]}],"from":"deg","to":"rad"}</script>
+        <p id="formula" class="formula">rad = ° × 0,01745329252</p>
+        <aside class="ad-slot ad-mid" data-ad-slot="mid" hidden><p class="ad-label">Annuncio</p><div class="ad-frame" data-ad-frame="mid"></div></aside>
+        <div class="table-wrap"><table>
+      <caption>Valori comuni</caption>
+      <thead><tr><th id="table-from" scope="col">grado</th><th id="table-to" scope="col">radiante</th></tr></thead>
+      <tbody id="value-body"><tr><td>0</td><td>0</td></tr><tr><td>30</td><td>0,5235987756</td></tr><tr><td>45</td><td>0,7853981634</td></tr><tr><td>60</td><td>1,047197551</td></tr><tr><td>90</td><td>1,570796327</td></tr><tr><td>180</td><td>3,141592654</td></tr><tr><td>270</td><td>4,71238898</td></tr><tr><td>360</td><td>6,283185307</td></tr></tbody>
+    </table></div>
+        <aside class="ad-slot ad-bottom" data-ad-slot="bottom" hidden><p class="ad-label">Annuncio</p><div class="ad-frame" data-ad-frame="bottom"></div></aside>
+      </div><aside class="sidebar"><aside class="ad-slot ad-side" data-ad-slot="side" hidden><p class="ad-label">Annuncio</p><div class="ad-frame" data-ad-frame="side"></div></aside><section class="sidebar-block"><h2>Altre conversioni</h2><div class="pills"><a href="../gradi-in-radianti/">grado in radiante</a><a href="../radianti-in-gradi/">radiante in grado</a><a href="../gradi-centesimali-in-gradi/">grado centesimale in grado</a></div></section></aside></div>
+</main>
+<footer class="footer">
+      <nav aria-label="ConvSpark">
+        <a href="../../it/informazioni/">Informazioni</a>
+        <a href="../../it/privacy/">Privacy</a>
+        <a id="report-problem" href="mailto:error@convspark.com" data-subject="Segnalazione convspark: " data-prompt="Descrivi il problema. Che cosa è successo e che cosa ti aspettavi?">Segnala un problema</a>
+        <button type="button" class="text-link" id="cookie-settings">Impostazioni cookie</button>
+      </nav>
+      <p>ConvSpark funziona interamente nel browser.</p>
+    </footer>
+</div>
+<script src="../../assets/config.js?v=2d2bdc6a5f"></script>
+<script src="../../assets/consent.js?v=2d2bdc6a5f"></script>
+<script src="../../assets/suggest.js?v=2d2bdc6a5f"></script>
+<script type="module" src="../../assets/app.js?v=2d2bdc6a5f"></script>
+</body>
+</html>

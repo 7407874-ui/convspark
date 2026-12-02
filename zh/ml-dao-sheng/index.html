@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="zh-Hans" dir="ltr" data-lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta id="theme-color" name="theme-color" content="#f3efe6">
+<meta id="color-scheme" name="color-scheme" content="light dark">
+<script>
+(function () {
+  var mode = "auto";
+  try {
+    var stored = localStorage.getItem("convspark.theme");
+    if (stored === "light" || stored === "dark" || stored === "auto") mode = stored;
+  } catch (e) {}
+  var root = document.documentElement;
+  root.setAttribute("data-theme", mode);
+  var dark = mode === "dark" || (mode !== "light" && window.matchMedia("(prefers-color-scheme: dark)").matches);
+  root.style.colorScheme = dark ? "dark" : "light";
+  var theme = document.getElementById("theme-color");
+  if (theme) theme.setAttribute("content", dark ? "#141311" : "#f3efe6");
+  var scheme = document.getElementById("color-scheme");
+  if (scheme) scheme.setAttribute("content", mode === "auto" ? "light dark" : (dark ? "dark" : "light"));
+})();
+</script>
+<title>毫升 到 升 – ConvSpark</title>
+<meta name="description" content="把 毫升 换算成 升。1 毫升 = 0.001 升。">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://convspark.com/zh/ml-dao-sheng/">
+<link rel="alternate" hreflang="en" href="https://convspark.com/en/ml-to-liters/">
+<link rel="alternate" hreflang="en-GB" href="https://convspark.com/en-GB/ml-to-litres/">
+<link rel="alternate" hreflang="de" href="https://convspark.com/de/ml-in-liter/">
+<link rel="alternate" hreflang="fr" href="https://convspark.com/fr/ml-en-litres/">
+<link rel="alternate" hreflang="es" href="https://convspark.com/es/ml-a-litros/">
+<link rel="alternate" hreflang="nb" href="https://convspark.com/no/ml-til-liter/">
+<link rel="alternate" hreflang="fi" href="https://convspark.com/fi/ml-ksi-litraa/">
+<link rel="alternate" hreflang="pt" href="https://convspark.com/pt/ml-para-litros/">
+<link rel="alternate" hreflang="zh-Hans" href="https://convspark.com/zh/ml-dao-sheng/">
+<link rel="alternate" hreflang="hi" href="https://convspark.com/hi/ml-se-liter/">
+<link rel="alternate" hreflang="ru" href="https://convspark.com/ru/ml-v-litry/">
+<link rel="alternate" hreflang="sv" href="https://convspark.com/sv/ml-till-liter/">
+<link rel="alternate" hreflang="uk" href="https://convspark.com/uk/ml-v-litry/">
+<link rel="alternate" hreflang="hu" href="https://convspark.com/hu/ml-bol-liter/">
+<link rel="alternate" hreflang="cs" href="https://convspark.com/cs/ml-na-litry/">
+<link rel="alternate" hreflang="it" href="https://convspark.com/it/ml-in-litri/">
+<link rel="alternate" hreflang="sw" href="https://convspark.com/sw/ml-hadi-lita/">
+<link rel="alternate" hreflang="x-default" href="https://convspark.com/en/ml-to-liters/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ConvSpark">
+<meta property="og:title" content="毫升 到 升 – ConvSpark">
+<meta property="og:description" content="把 毫升 换算成 升。1 毫升 = 0.001 升。">
+<meta property="og:url" content="https://convspark.com/zh/ml-dao-sheng/">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="毫升 到 升 – ConvSpark">
+<meta name="twitter:description" content="把 毫升 换算成 升。1 毫升 = 0.001 升。">
+<link rel="icon" href="../../assets/favicon.svg?v=2d2bdc6a5f" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="stylesheet" href="../../assets/style.css?v=2d2bdc6a5f">
+<script>try{if(localStorage.getItem("convspark.consent"))document.documentElement.classList.add("consent-known");}catch(e){}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://convspark.com/zh/"},{"@type":"ListItem","position":2,"name":"体积","item":"https://convspark.com/zh/tiji/"},{"@type":"ListItem","position":3,"name":"毫升 到 升","item":"https://convspark.com/zh/ml-dao-sheng/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"1 毫升 等于多少 升？","acceptedAnswer":{"@type":"Answer","text":"1 毫升 等于 0.001 升。"}},{"@type":"Question","name":"怎样把 毫升 换算成 升？","acceptedAnswer":{"@type":"Answer","text":"使用 l = ml × 0.001。输入数值，结果会在你打字时更新。"}}]}]}</script>
+</head>
+<body data-lang="zh" data-root="../" data-search="../search.json">
+<a class="skip" href="#content">跳到内容</a>
+<div class="wrap">
+<aside id="suggest" class="banner" hidden>
+      <p id="suggest-text"></p>
+      <div class="banner-actions">
+        <button type="button" class="btn primary" id="suggest-yes"></button>
+        <button type="button" class="btn ghost" id="suggest-no"></button>
+      </div>
+    </aside>
+    <section id="consent" class="banner" aria-labelledby="consent-title">
+      <h2 id="consent-title">Cookie 与本地存储</h2>
+      <p>ConvSpark 不设置 cookie，也不加载广告、统计或其他第三方内容。语言选择和这项选择保存在本机的 localStorage 中。以后的广告或统计只会在你同意之后加载。</p>
+      <div class="banner-actions">
+        <button type="button" class="btn primary" id="consent-accept">全部接受</button>
+        <button type="button" class="btn ghost" id="consent-necessary">仅必要项</button>
+        <button type="button" class="btn ghost" id="consent-settings" aria-expanded="false" aria-controls="consent-panel">设置</button>
+      </div>
+      <div id="consent-panel" hidden>
+        <div class="checks">
+          <label><input type="checkbox" checked disabled> <span><strong>必要</strong><br><span class="hint">把这项选择和语言保存在本机 localStorage 中。始终开启。</span></span></label>
+          <label><input type="checkbox" id="consent-ads"> <span><strong>广告</strong><br><span class="hint">留给以后的广告网络。现在不会加载任何内容。</span></span></label>
+          <label><input type="checkbox" id="consent-analytics"> <span><strong>统计</strong><br><span class="hint">留给以后的统计。现在不会加载任何内容。</span></span></label>
+        </div>
+        <p><button type="button" class="btn primary" id="consent-save">保存</button></p>
+      </div>
+    </section>
+<header class="top">
+      <a class="brand" href="../../zh/"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+  <rect x="1" y="1" width="30" height="30" rx="8" fill="currentColor"/>
+  <path d="M7 18h5.2l1.6-4 2.7 7 1.7-4H25" fill="none" stroke="#fff7ef" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="23.5" cy="9" r="1.6" fill="#ffb089"/>
+</svg><span>ConvSpark</span></a>
+      <form class="search" role="search" action="../../zh/" method="get">
+        <label class="sr-only" for="q">搜索单位和换算</label>
+        <input id="q" name="q" type="search" autocomplete="off" placeholder="搜索，例如厘米到英寸" aria-autocomplete="list" aria-controls="search-results" aria-expanded="false" data-empty="没有结果。">
+        <ul id="search-results" class="search-results" role="listbox" hidden></ul>
+      </form>
+      <div class="theme">
+        <button type="button" class="theme-btn" id="theme-button" aria-haspopup="menu" aria-expanded="false" aria-controls="theme-menu" aria-label="undefined: undefined" data-label-group="undefined" data-label-auto="undefined" data-label-light="undefined" data-label-dark="undefined">
+          <svg class="theme-icon theme-icon-auto" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 0 0 16z" fill="currentColor" stroke="none"/></svg>
+          <svg class="theme-icon theme-icon-light" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4 12H2M22 12h-2M5 5l1.5 1.5M17.5 17.5L19 19M19 5l-1.5 1.5M6.5 17.5L5 19"/></svg>
+          <svg class="theme-icon theme-icon-dark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 14.5A8.5 8.5 0 0 1 9.5 3 7 7 0 1 0 21 14.5z"/></svg>
+        </button>
+        <ul id="theme-menu" class="menu" role="menu" hidden>
+          <li role="none"><button type="button" role="menuitemradio" data-theme-choice="auto" aria-checked="true">undefined</button></li>
+          <li role="none"><button type="button" role="menuitemradio" data-theme-choice="light" aria-checked="false">undefined</button></li>
+          <li role="none"><button type="button" role="menuitemradio" data-theme-choice="dark" aria-checked="false">undefined</button></li>
+        </ul>
+      </div>
+      <nav class="lang" aria-label="语言">
+        <button type="button" class="lang-btn" data-lang-button aria-expanded="false" aria-controls="lang-menu">
+          <img class="flag" src="../../assets/flags/zh.svg?v=2d2bdc6a5f" alt="" width="20" height="14">
+          <span>中文</span>
+        </button>
+        <ul id="lang-menu" class="menu" hidden><li><a href="../../en/ml-to-liters/" hreflang="en" lang="en" data-lang="en"><img class="flag" src="../../assets/flags/en.svg?v=2d2bdc6a5f" alt="" width="20" height="14">English</a></li><li><a href="../../en-GB/ml-to-litres/" hreflang="en-GB" lang="en-GB" data-lang="en-GB"><img class="flag" src="../../assets/flags/en-GB.svg?v=2d2bdc6a5f" alt="" width="20" height="14">English (UK)</a></li><li><a href="../../de/ml-in-liter/" hreflang="de" lang="de" data-lang="de"><img class="flag" src="../../assets/flags/de.svg?v=2d2bdc6a5f" alt="" width="20" height="14">Deutsch</a></li><li><a href="../../fr/ml-en-litres/" hreflang="fr" lang="fr" data-lang="fr"><img class="flag" src="../../assets/flags/fr.svg?v=2d2bdc6a5f" alt="" width="20" height="14">Français</a></li><li><a href="../../es/ml-a-litros/" hreflang="es" lang="es" data-lang="es"><img class="flag" src="../../assets/flags/es.svg?v=2d2bdc6a5f" alt="" width="20" height="14">Español</a></li><li><a href="../../no/ml-til-liter/" hreflang="nb" lang="nb" data-lang="no"><img class="flag" src="../../assets/flags/no.svg?v=2d2bdc6a5f" alt="" width="20" height="14">Norsk</a></li><li><a href="../../fi/ml-ksi-litraa/" hreflang="fi" lang="fi" data-lang="fi"><img class="flag" src="../../assets/flags/fi.svg?v=2d2bdc6a5f" alt="" width="20" height="14">Suomi</a></li><li><a href="../../pt/ml-para-litros/" hreflang="pt" lang="pt" data-lang="pt"><img class="flag" src="../../assets/flags/pt.svg?v=2d2bdc6a5f" alt="" width="20" height="14">Português</a></li><li><a href="../../zh/ml-dao-sheng/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh" aria-current="page"><img class="flag" src="../../assets/flags/zh.svg?v=2d2bdc6a5f" alt="" width="20" height="14">中文</a></li><li><a href="../../hi/ml-se-liter/" hreflang="hi" lang="hi" data-lang="hi"><img class="flag" src="../../assets/flags/hi.svg?v=2d2bdc6a5f" alt="" width="20" height="14">हिन्दी</a></li><li><a href="../../ru/ml-v-litry/" hreflang="ru" lang="ru" data-lang="ru"><img class="flag" src="../../assets/flags/ru.svg?v=2d2bdc6a5f" alt="" width="20" height="14">Русский</a></li><li><a href="../../sv/ml-till-liter/" hreflang="sv" lang="sv" data-lang="sv"><img class="flag" src="../../assets/flags/sv.svg?v=2d2bdc6a5f" alt="" width="20" height="14">Svenska</a></li><li><a href="../../uk/ml-v-litry/" hreflang="uk" lang="uk" data-lang="uk"><img class="flag" src="../../assets/flags/uk.svg?v=2d2bdc6a5f" alt="" width="20" height="14">Українська</a></li><li><a href="../../hu/ml-bol-liter/" hreflang="hu" lang="hu" data-lang="hu"><img class="flag" src="../../assets/flags/hu.svg?v=2d2bdc6a5f" alt="" width="20" height="14">Magyar</a></li><li><a href="../../cs/ml-na-litry/" hreflang="cs" lang="cs" data-lang="cs"><img class="flag" src="../../assets/flags/cs.svg?v=2d2bdc6a5f" alt="" width="20" height="14">Čeština</a></li><li><a href="../../it/ml-in-litri/" hreflang="it" lang="it" data-lang="it"><img class="flag" src="../../assets/flags/it.svg?v=2d2bdc6a5f" alt="" width="20" height="14">Italiano</a></li><li><a href="../../sw/ml-hadi-lita/" hreflang="sw" lang="sw" data-lang="sw"><img class="flag" src="../../assets/flags/sw.svg?v=2d2bdc6a5f" alt="" width="20" height="14">Kiswahili</a></li></ul>
+      </nav>
+    </header>
+<aside class="ad-slot ad-top" data-ad-slot="top" hidden><p class="ad-label">广告</p><div class="ad-frame" data-ad-frame="top"></div></aside>
+<main id="content">
+<nav class="crumbs" aria-label="路径"><ol><li><a href="../../zh/">首页</a></li><li><a href="../../zh/tiji/">体积</a></li><li aria-current="page">毫升 到 升</li></ol></nav>
+      <div class="layout"><div class="primary">
+        <h1>毫升 到 升</h1>
+        <p>把 毫升 换算成 升。结果会在你输入时更新。</p>
+        <noscript><p>即时换算需要 JavaScript。下面的表格仍然准确。</p></noscript>
+        <form id="converter" class="panel" action="#content" data-line="{amount} {from} = {value} {to}" data-invalid="请输入数字。" data-copied="已复制" data-copyfail="无法复制">
+      <div class="field"><label for="amount">数值</label><input id="amount" name="amount" type="text" inputmode="decimal" autocomplete="off" value="1"></div>
+      <div class="unit-row">
+        <div class="field"><label for="from">从</label><select id="from"><option value="ml" selected>毫升 (ml)</option><option value="cl">厘升 (cl)</option><option value="dl">分升 (dl)</option><option value="l">升 (l)</option><option value="m3">立方米 (m³)</option><option value="cm3">立方厘米 (cm³)</option><option value="tsp_m">公制茶匙 (tsp)</option><option value="tbsp_m">公制汤匙 (tbsp)</option><option value="cup_m">公制杯 (cup)</option><option value="tsp_us">美制茶匙 (tsp)</option><option value="tbsp_us">美制汤匙 (tbsp)</option><option value="cup_us">美制杯 (cup)</option><option value="floz_us">美制液量盎司 (fl oz)</option><option value="pt_us">美制品脱 (pt)</option><option value="pt_uk">英制品脱 (pt UK)</option><option value="qt_us">美制夸脱 (qt)</option><option value="gal_us">美制加仑 (gal)</option><option value="gal_uk">英制加仑 (gal UK)</option><option value="in3">立方英寸 (in³)</option><option value="ft3">立方英尺 (ft³)</option></select></div>
+        <button type="button" class="btn ghost swap" id="swap">对调方向</button>
+        <div class="field"><label for="to">到</label><select id="to"><option value="ml">毫升 (ml)</option><option value="cl">厘升 (cl)</option><option value="dl">分升 (dl)</option><option value="l" selected>升 (l)</option><option value="m3">立方米 (m³)</option><option value="cm3">立方厘米 (cm³)</option><option value="tsp_m">公制茶匙 (tsp)</option><option value="tbsp_m">公制汤匙 (tbsp)</option><option value="cup_m">公制杯 (cup)</option><option value="tsp_us">美制茶匙 (tsp)</option><option value="tbsp_us">美制汤匙 (tbsp)</option><option value="cup_us">美制杯 (cup)</option><option value="floz_us">美制液量盎司 (fl oz)</option><option value="pt_us">美制品脱 (pt)</option><option value="pt_uk">英制品脱 (pt UK)</option><option value="qt_us">美制夸脱 (qt)</option><option value="gal_us">美制加仑 (gal)</option><option value="gal_uk">英制加仑 (gal UK)</option><option value="in3">立方英寸 (in³)</option><option value="ft3">立方英尺 (ft³)</option></select></div>
+      </div>
+      <p id="result" class="result" aria-live="polite"></p>
+      <fieldset class="precision"><legend>精度</legend>
+        <label><input type="radio" name="precision" value="sig" checked> 有效数字</label>
+        <label><input type="radio" name="precision" value="dec"> 小数位数</label>
+        <label for="digits">位数</label>
+        <input id="digits" type="number" min="1" max="12" value="10">
+      </fieldset>
+      <div class="actions"><button type="button" class="btn primary" id="copy">复制结果</button></div>
+      <p id="copy-status" class="sr-only" aria-live="polite"></p>
+    </form>
+    <script type="application/json" id="conv-data">{"units":[{"id":"ml","symbol":"ml","name":"毫升","type":"factor","factor":0.000001,"samples":[1,5,15,50,100,250,500,750]},{"id":"cl","symbol":"cl","name":"厘升","type":"factor","factor":0.00001,"samples":[1,2,5,10,25,50,75]},{"id":"dl","symbol":"dl","name":"分升","type":"factor","factor":0.0001,"samples":[1,2,3,5,7.5,10]},{"id":"l","symbol":"l","name":"升","type":"factor","factor":0.001,"samples":[1,2,5,10,20,50]},{"id":"m3","symbol":"m³","name":"立方米","type":"factor","factor":1,"samples":[1,2,5,10]},{"id":"cm3","symbol":"cm³","name":"立方厘米","type":"factor","factor":0.000001,"samples":[1,10,50,100,250,500,1000]},{"id":"tsp_m","symbol":"tsp","name":"公制茶匙","type":"factor","factor":0.000005,"samples":[1,2,3,4,5]},{"id":"tbsp_m","symbol":"tbsp","name":"公制汤匙","type":"factor","factor":0.000015,"samples":[1,2,3,4,8]},{"id":"cup_m","symbol":"cup","name":"公制杯","type":"factor","factor":0.00025,"samples":[0.25,0.5,1,2,3]},{"id":"tsp_us","symbol":"tsp","name":"美制茶匙","type":"factor","factor":0.0000049289215937500005,"samples":[1,2,3,4,6,8]},{"id":"tbsp_us","symbol":"tbsp","name":"美制汤匙","type":"factor","factor":0.00001478676478125,"samples":[1,2,3,4,8,16]},{"id":"cup_us","symbol":"cup","name":"美制杯","type":"factor","factor":0.0002365882365,"samples":[0.25,0.33,0.5,1,2,3,4]},{"id":"floz_us","symbol":"fl oz","name":"美制液量盎司","type":"factor","factor":0.0000295735295625,"samples":[1,2,4,8,12,16]},{"id":"pt_us","symbol":"pt","name":"美制品脱","type":"factor","factor":0.000473176473,"samples":[1,2,4,8]},{"id":"pt_uk","symbol":"pt UK","name":"英制品脱","type":"factor","factor":0.00056826125,"samples":[1,2,4,8]},{"id":"qt_us","symbol":"qt","name":"美制夸脱","type":"factor","factor":0.000946352946,"samples":[1,2,4,8]},{"id":"gal_us","symbol":"gal","name":"美制加仑","type":"factor","factor":0.003785411784,"samples":[1,2,5,10,20]},{"id":"gal_uk","symbol":"gal UK","name":"英制加仑","type":"factor","factor":0.00454609,"samples":[1,2,5,10]},{"id":"in3","symbol":"in³","name":"立方英寸","type":"factor","factor":0.000016387064,"samples":[1,2,5,10,12,100]},{"id":"ft3","symbol":"ft³","name":"立方英尺","type":"factor","factor":0.028316846592000004,"samples":[1,2,5,10,27]}],"from":"ml","to":"l"}</script>
+        <p id="formula" class="formula">l = ml × 0.001</p>
+        <aside class="ad-slot ad-mid" data-ad-slot="mid" hidden><p class="ad-label">广告</p><div class="ad-frame" data-ad-frame="mid"></div></aside>
+        <div class="table-wrap"><table>
+      <caption>常用数值</caption>
+      <thead><tr><th id="table-from" scope="col">毫升</th><th id="table-to" scope="col">升</th></tr></thead>
+      <tbody id="value-body"><tr><td>1</td><td>0.001</td></tr><tr><td>5</td><td>0.005</td></tr><tr><td>15</td><td>0.015</td></tr><tr><td>50</td><td>0.05</td></tr><tr><td>100</td><td>0.1</td></tr><tr><td>250</td><td>0.25</td></tr><tr><td>500</td><td>0.5</td></tr><tr><td>750</td><td>0.75</td></tr></tbody>
+    </table></div>
+        <section class="faq" aria-labelledby="faq-title"><h2 id="faq-title">换算</h2>
+          <article><h3>1 毫升 等于多少 升？</h3><p>1 毫升 等于 0.001 升。</p></article>
+          <article><h3>怎样把 毫升 换算成 升？</h3><p>使用 l = ml × 0.001。输入数值，结果会在你打字时更新。</p></article>
+        </section>
+        <aside class="ad-slot ad-bottom" data-ad-slot="bottom" hidden><p class="ad-label">广告</p><div class="ad-frame" data-ad-frame="bottom"></div></aside>
+      </div><aside class="sidebar"><aside class="ad-slot ad-side" data-ad-slot="side" hidden><p class="ad-label">广告</p><div class="ad-frame" data-ad-frame="side"></div></aside><section class="sidebar-block"><h2>更多换算</h2><div class="pills"><a href="../sheng-dao-jialun/">升 到 美制加仑</a><a href="../jialun-dao-sheng/">美制加仑 到 升</a><a href="../sheng-dao-ml/">升 到 毫升</a><a href="../ying-jialun-dao-sheng/">英制加仑 到 升</a><a href="../m3-dao-sheng/">立方米 到 升</a><a href="../ye-angsi-dao-ml/">美制液量盎司 到 毫升</a><a href="../lifang-yingchi-dao-sheng/">立方英尺 到 升</a></div></section></aside></div>
+</main>
+<footer class="footer">
+      <nav aria-label="ConvSpark">
+        <a href="../../zh/guanyu/">关于</a>
+        <a href="../../zh/yinsi/">隐私</a>
+        <a id="report-problem" href="mailto:error@convspark.com" data-subject="问题报告 convspark：" data-prompt="请描述问题。发生了什么，你期望的是什么？">报告问题</a>
+        <button type="button" class="text-link" id="cookie-settings">Cookie 设置</button>
+      </nav>
+      <p>ConvSpark 完全在浏览器中运行。</p>
+    </footer>
+</div>
+<script src="../../assets/config.js?v=2d2bdc6a5f"></script>
+<script src="../../assets/consent.js?v=2d2bdc6a5f"></script>
+<script src="../../assets/suggest.js?v=2d2bdc6a5f"></script>
+<script type="module" src="../../assets/app.js?v=2d2bdc6a5f"></script>
+</body>
+</html>
