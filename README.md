@@ -38,6 +38,30 @@ När det riktiga id:t finns, i den här ordningen:
 
 Gör inte steg 1 eller 2 med ett påhittat id.
 
+## Cloudflare Pages
+
+Repot är redan den färdiga statiska sajten. GitHub Pages läser samma filer tills DNS flyttas. `CNAME` med raden `convspark.com` ska ligga kvar så länge GitHub Pages fortfarande betjänar domänen. `_headers` och `_redirects` ignoreras av GitHub Pages. Canonical-adresser pekar redan på `https://convspark.com` och ändras inte.
+
+### Projektet
+
+1. Cloudflare → Workers & Pages → Create → Pages → Connect to Git → `7407874-ui/convspark`.
+2. Production branch: `main`.
+3. Framework preset: None.
+4. Build command: lämna tomt.
+5. Build output directory: `/`.
+6. Spara och vänta tills första deployen är grön. Öppna `https://<projekt>.pages.dev` och kontrollera att en omvandling och `/sv/integritet/` svarar. Gör ingen DNS-ändring före det.
+
+### DNS, i den här ordningen
+
+Zonen ligger redan på `jake.ns.cloudflare.com` och `ullis.ns.cloudflare.com`. Ändra bara posterna nedan. Apex ska fortsätta peka på GitHub tills www har verifierats.
+
+1. I Pages-projektet: Custom domains → lägg till `www.convspark.com`. Cloudflare visar målet, normalt `<projekt>.pages.dev`.
+2. DNS → ändra bara www: byt CNAME `www` från `7407874-ui.github.io` till `<projekt>.pages.dev`. Sätt proxyn till orange moln (Proxied). Låt de fyra A-posterna på `@` (`185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`) vara orörda, grått moln.
+3. Vänta tills `https://www.convspark.com` visar Pages-deployen och certifikatet är aktivt. `https://convspark.com` ska under tiden fortfarande gå till GitHub Pages.
+4. Lägg till custom domain `convspark.com` i samma Pages-projekt.
+5. I ett svep: ta bort de fyra A-posterna på `@` och skapa den post Pages anger för apex, normalt CNAME `@` → `<projekt>.pages.dev` med orange moln (CNAME flattening). Apex ska inte stå utan post.
+6. Kontrollera `https://convspark.com` och att `https://www.convspark.com` svarar 301 till apex (`_redirects`). Först därefter kan GitHub Pages-domänen tas bort. Filen `CNAME` kan ligga kvar tills det är gjort.
+
 ## Domänen convspark.com
 
 Domänen ligger redan på Cloudflares namnservrar `jake.ns.cloudflare.com` och `ullis.ns.cloudflare.com`. DNS ändras i Cloudflare, inte hos Hostup. Repot innehåller redan `CNAME` med raden `convspark.com`. Rör inte namnservrarna.

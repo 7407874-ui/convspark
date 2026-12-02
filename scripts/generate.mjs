@@ -391,7 +391,7 @@ if (!sourceApp.includes("__V__") || !sourceApp.includes("__ACTIVE_LANGS__")) {
   throw new Error("app.js is missing __V__ or __ACTIVE_LANGS__");
 }
 const hash = createHash("sha256");
-for (const file of ["assets/style.css", "assets/convert.js", "assets/search.js", "assets/consent.js", "assets/config.js", "assets/suggest.js", "assets/flags/en.svg"]) {
+for (const file of ["assets/style.css", "assets/convert.js", "assets/search.js", "assets/consent.js", "assets/config.js", "assets/suggest.js", "assets/flags/en.svg", "_headers", "_redirects"]) {
   hash.update(readFileSync(join(root, file)));
 }
 hash.update(JSON.stringify(LANGS));
