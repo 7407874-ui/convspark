@@ -6,6 +6,7 @@ import { convert, describeConversion, formatNumber } from "../assets/convert.js"
 import { ICONS, LOGO } from "../src/icons.mjs";
 import { UI } from "../src/i18n.mjs";
 import { ACTIVE_LANGS, LANGS as ALL_LANGS, RTL_LANGS, SITE } from "../src/meta.mjs";
+import { PRIVACY, PRIVACY_LANGS } from "../src/privacy.mjs";
 import { SWITCH_LANGS } from "../src/switch-order.mjs";
 
 const LANGS = ACTIVE_LANGS;
@@ -182,17 +183,31 @@ function header(path, ui, links, current, withSearch) {
       </nav>
     </header>`;
 }
+function privacyTarget(lang) {
+  return lang === "sv" ? "sv/integritet/" : "en/privacy/";
+}
 function footer(path, lang) {
   const ui = UI[lang];
   return `<footer class="footer">
       <nav aria-label="ConvSpark">
         <a href="${esc(rel(path, `${lang}/${ui.aboutSlug}/`))}">${esc(ui.aboutName)}</a>
-        <a href="${esc(rel(path, `${lang}/${ui.privacySlug}/`))}">${esc(ui.privacyName)}</a>
+        <a href="${esc(rel(path, privacyTarget(lang)))}">${esc(ui.privacyName)}</a>
+        <a href="mailto:privacy@convspark.com">privacy@convspark.com</a>
         <a id="report-problem" href="mailto:error@convspark.com" data-subject="${esc(ui.reportSubject)}" data-prompt="${esc(ui.reportPrompt)}">${esc(ui.reportLink)}</a>
         <button type="button" class="text-link" id="cookie-settings">${esc(ui.cookieSettings)}</button>
       </nav>
       <p>${esc(ui.footerNote)}</p>
     </footer>`;
+}
+function policyHtml(doc) {
+  const linked = (text) => esc(text)
+    .replaceAll("privacy@convspark.com", `<a href="mailto:privacy@convspark.com">privacy@convspark.com</a>`)
+    .replaceAll("imy.se", `<a href="https://www.imy.se/">imy.se</a>`);
+  return doc.sections.map((section) => {
+    const paras = (section.paras || []).map((para) => `<p>${linked(para)}</p>`).join("");
+    const list = section.list ? `<ul>${section.list.map((item) => `<li>${linked(item)}</li>`).join("")}</ul>` : "";
+    return `<h2>${esc(section.h)}</h2>${paras}${list}`;
+  }).join("");
 }
 function notices(ui) {
   return `<aside id="suggest" class="banner" hidden>
@@ -382,6 +397,7 @@ for (const file of ["assets/style.css", "assets/convert.js", "assets/search.js",
 }
 hash.update(JSON.stringify(LANGS));
 hash.update(JSON.stringify(SWITCH_LANGS));
+hash.update(JSON.stringify(PRIVACY));
 hash.update(sourceApp);
 version = hash.digest("hex").slice(0, 10);
 write("assets/app.js", sourceApp.replaceAll("__V__", version).replaceAll("__ACTIVE_LANGS__", JSON.stringify(LANGS)));
@@ -469,25 +485,29 @@ for (const lang of LANGS) {
       ${ad(ui.adLabel, "bottom", "ad-bottom")}`
   });
 
-  const privacyPath = `${lang}/${ui.privacySlug}/`;
-  const privacyLinks = cluster(LANGS.map((code) => ({ hreflang: UI[code].html, path: `${code}/${UI[code].privacySlug}/` })), abs(`en/${UI.en.privacySlug}/`));
-  renderPage({
-    file: `${lang}/${ui.privacySlug}/index.html`,
-    path: privacyPath,
-    lang,
-    title: `${ui.privacyTitle} – ConvSpark`,
-    description: ui.privacyParas[0],
-    links: privacyLinks,
-    search: true,
-    jsonld: graph([breadcrumbLd([
-      { label: ui.homeName, path },
-      { label: ui.privacyName, path: privacyPath }
-    ])]),
-    main: `${crumbs(privacyPath, ui, [{ label: ui.homeName, path }, { label: ui.privacyName, path: privacyPath }])}
-      <h1>${esc(ui.privacyTitle)}</h1>
-      ${ui.privacyParas.map((para) => `<p>${esc(para)}</p>`).join("")}
-      ${ad(ui.adLabel, "bottom", "ad-bottom")}`
-  });
+  if (PRIVACY_LANGS.includes(lang)) {
+    const doc = PRIVACY[lang];
+    const privacyPath = privacyTarget(lang);
+    const privacyLinks = cluster(LANGS.map((code) => ({
+      hreflang: UI[code].html,
+      path: privacyTarget(code)
+    })), abs(privacyTarget("en")));
+    renderPage({
+      file: `${privacyPath}index.html`,
+      path: privacyPath,
+      lang,
+      title: `${doc.title} – ConvSpark`,
+      description: doc.description,
+      links: privacyLinks,
+      search: true,
+      jsonld: graph([breadcrumbLd([
+        { label: ui.homeName, path },
+        { label: doc.title, path: privacyPath }
+      ])]),
+      main: `${crumbs(privacyPath, ui, [{ label: ui.homeName, path }, { label: doc.title, path: privacyPath }])}
+      <article class="policy"><h1>${esc(doc.title)}</h1>${policyHtml(doc)}</article>`
+    });
+  }
 
   for (const category of CATEGORIES) {
     const row = ui.categories[category.id];

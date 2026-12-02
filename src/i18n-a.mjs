@@ -28,14 +28,14 @@ export const PACK_A = {
     adLabel: "Ad", homeName: "Home", langLabel: "Language",
     themeGroup: "Color theme", themeAuto: "Auto", themeLight: "Light", themeDark: "Dark",
     consentTitle: "Cookies and storage",
-    consentText: "ConvSpark sets no cookies and does not load ads, analytics or other third-party content. Your language choice and this choice are stored in localStorage on this device. If ads or analytics are added later, they load only after you allow them.",
+    consentText: "ConvSpark sets no cookies of its own. Analytics and ads load only after you allow them. Your language, theme and this choice are stored in localStorage on this device.",
     consentAccept: "Accept all", consentNecessary: "Necessary only", consentSettings: "Settings", consentSave: "Save choices",
     consentNecessaryLabel: "Necessary",
     consentNecessaryHelp: "Stores this choice and your language in localStorage on this device. Always on.",
     consentAdsLabel: "Ads",
-    consentAdsHelp: "Reserved for a future ad network. Nothing is loaded today.",
+    consentAdsHelp: "Google AdSense, when ads are switched on. No ad script is loaded today.",
     consentAnalyticsLabel: "Analytics",
-    consentAnalyticsHelp: "Reserved for future measurement. Nothing is loaded today.",
+    consentAnalyticsHelp: "Cloudflare Web Analytics. The script loads only if you allow analytics, and only on convspark.com.",
     notFoundTitle: "Page not found",
     notFoundBody: "That page does not exist. Choose a language to continue.",
     aboutTitle: "About ConvSpark", privacyTitle: "Privacy",
@@ -58,9 +58,9 @@ export const PACK_A = {
       "Decimal data prefixes (kB, MB, GB) are powers of 1,000. Binary prefixes (KiB, MiB, GiB) are powers of 1,024. Metric horsepower is 735.49875 watts. Mechanical horsepower is 745.6998715822702 watts. A year here is 365.25 days."
     ],
     privacyParas: [
-      "This site sets no cookies. Pages do not call a server and do not load third-party scripts, fonts, ads or analytics.",
-      "Two things may be stored in localStorage on your device: your answer here (necessary, ads and analytics) and your language choice. Clearing site data removes them. The ad and analytics switches do nothing until a script is added, and that script may load only after you opt in.",
-      "The footer link “Cookie settings” opens the same choices again."
+      "The controller is Fredrik Nilsson, privacy@convspark.com. There is no company behind the site.",
+      "Language, theme and consent may be stored in localStorage. Analytics loads only after consent, and only on convspark.com. Ads stay off until they are switched on.",
+      "The footer link Cookie settings opens the same choices again. You can complain to the Swedish Authority for Privacy Protection (IMY)."
     ],
     categories: {
       length: cat("Length", "length", "Meters, inches, miles and other lengths."),
@@ -106,14 +106,14 @@ export const PACK_A = {
     adLabel: "Annons", homeName: "Start", langLabel: "Språk",
     themeGroup: "Färgläge", themeAuto: "Auto", themeLight: "Ljust", themeDark: "Mörkt",
     consentTitle: "Kakor och lagring",
-    consentText: "ConvSpark sätter inga kakor och laddar inga annonser, ingen analys och inget annat innehåll från tredje part. Språkvalet och det här valet sparas i localStorage på den här enheten. Om annonser eller analys läggs till senare laddas de bara efter att du har godkänt dem.",
+    consentText: "ConvSpark sätter inga egna kakor. Analys och annonser laddas bara efter att du har tillåtit dem. Språk, tema och det här valet sparas i localStorage på den här enheten.",
     consentAccept: "Acceptera alla", consentNecessary: "Endast nödvändiga", consentSettings: "Inställningar", consentSave: "Spara val",
     consentNecessaryLabel: "Nödvändiga",
     consentNecessaryHelp: "Sparar det här valet och ditt språk i localStorage på enheten. Alltid på.",
     consentAdsLabel: "Annonser",
-    consentAdsHelp: "Reserverat för ett framtida annonsnätverk. Inget laddas i dag.",
+    consentAdsHelp: "Google AdSense, när annonser aktiveras. Inget annonsskript laddas i dag.",
     consentAnalyticsLabel: "Analys",
-    consentAnalyticsHelp: "Reserverat för framtida mätning. Inget laddas i dag.",
+    consentAnalyticsHelp: "Cloudflare Web Analytics. Skriptet laddas bara om du tillåter analys, och bara på convspark.com.",
     notFoundTitle: "Sidan finns inte",
     notFoundBody: "Den sidan finns inte. Välj ett språk för att fortsätta.",
     aboutTitle: "Om ConvSpark", privacyTitle: "Integritet",
@@ -136,9 +136,9 @@ export const PACK_A = {
       "Decimala dataprefix (kB, MB, GB) är potenser av 1 000. Binära prefix (KiB, MiB, GiB) är potenser av 1 024. Metrisk hästkraft är 735,49875 watt. Mekanisk hästkraft är 745,6998715822702 watt. Ett år är här 365,25 dygn."
     ],
     privacyParas: [
-      "Webbplatsen sätter inga kakor. Sidorna anropar ingen server och laddar inga skript, typsnitt, annonser eller analys från tredje part.",
-      "Två saker kan sparas i localStorage på din enhet: ditt svar här (nödvändiga, annonser och analys) och ditt språkval. Rensar du webbplatsdata försvinner de. Avbrytarna för annonser och analys gör ingenting förrän ett skript läggs till, och det skriptet får bara laddas efter att du sagt ja.",
-      "Länken ”Cookie-inställningar” i sidfoten öppnar samma val igen."
+      "Personuppgiftsansvarig är Fredrik Nilsson, privacy@convspark.com. Det finns inget bolag bakom sidan.",
+      "Språk, tema och samtycke kan sparas i localStorage. Analys laddas bara efter samtycke, och bara på convspark.com. Annonser är avstängda tills de aktiveras.",
+      "Länken Cookie-inställningar i sidfoten öppnar samma val igen. Du kan klaga hos Integritetsskyddsmyndigheten (IMY)."
     ],
     categories: {
       length: cat("Längd", "langd", "Meter, tum, engelska mil och andra längder."),

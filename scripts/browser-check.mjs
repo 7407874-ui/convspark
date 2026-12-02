@@ -510,7 +510,7 @@ await check("footer alignment and homepage spacing", async () => {
           scroll: document.documentElement.scrollWidth <= document.documentElement.clientWidth + 1
         };
       })()`);
-      assert(info.count === 4, `${path} ${width} footer items ${info.count}`);
+      assert(info.count === 5, `${path} ${width} footer items ${info.count}`);
       assert(info.aligned, `${path} ${width} misaligned ${JSON.stringify(info.rows)}`);
       assert(info.scroll, `${path} ${width} horizontal scroll`);
       if (info.categoryGap != null) assert(info.categoryGap >= 24 && info.categoryGap <= 48, `${path} category gap ${info.categoryGap}`);

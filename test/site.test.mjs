@@ -101,5 +101,15 @@ test("hreflang, canonical and sitemap stay consistent", () => {
   const alternateOrder = [...head.matchAll(/<link rel="alternate" hreflang="([^"]+)"/g)].map((match) => match[1]);
   assert.deepEqual(alternateOrder, [...ACTIVE_LANGS.map((lang) => UI[lang].html), "x-default"]);
   assert.match(readFileSync(join(root, "en-GB", "index.html"), "utf8"), /English \(UK\)/);
+  const svPolicy = readFileSync(join(root, "sv", "integritet", "index.html"), "utf8");
+  const enPolicy = readFileSync(join(root, "en", "privacy", "index.html"), "utf8");
+  assert.match(svPolicy, /Fredrik Nilsson/);
+  assert.match(enPolicy, /Fredrik Nilsson/);
+  assert.match(svPolicy, /mailto:privacy@convspark.com/);
+  assert.equal(svPolicy.includes("tredje part"), false);
+  assert.equal(enPolicy.includes("third-party scripts"), false);
+  assert.equal(existsSync(join(root, "de", "datenschutz", "index.html")), false);
+  assert.match(readFileSync(join(root, "de", "index.html"), "utf8"), /href="\.\.\/en\/privacy\/"/);
+  assert.equal(existsSync(join(root, "ads.txt")), false);
   assert.match(readFileSync(join(root, "en-GB", "litres-to-gallons", "index.html"), "utf8"), /litre/);
 });
