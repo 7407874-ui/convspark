@@ -6,6 +6,7 @@ import { convert, describeConversion, formatNumber } from "../assets/convert.js"
 import { ICONS, LOGO } from "../src/icons.mjs";
 import { UI } from "../src/i18n.mjs";
 import { ACTIVE_LANGS, LANGS as ALL_LANGS, RTL_LANGS, SITE } from "../src/meta.mjs";
+import { ARTICLES } from "../src/articles.mjs";
 import { PRIVACY, PRIVACY_LANGS } from "../src/privacy.mjs";
 import { SWITCH_LANGS } from "../src/switch-order.mjs";
 
@@ -397,6 +398,7 @@ for (const file of ["assets/style.css", "assets/convert.js", "assets/search.js",
 hash.update(JSON.stringify(LANGS));
 hash.update(JSON.stringify(SWITCH_LANGS));
 hash.update(JSON.stringify(PRIVACY));
+hash.update(JSON.stringify(ARTICLES));
 hash.update(sourceApp);
 version = hash.digest("hex").slice(0, 10);
 write("assets/app.js", sourceApp.replaceAll("__V__", version).replaceAll("__ACTIVE_LANGS__", JSON.stringify(LANGS)));
@@ -563,22 +565,26 @@ for (const pair of PAIRS) {
       value,
       formula: describeConversion(UNIT_BY_ID[pair.from], UNIT_BY_ID[pair.to], ui.html)
     };
-    const question1 = fill(ui.faqHowMany, map);
-    const answer1 = fill(ui.faqHowManyAnswer, map);
-    const question2 = fill(ui.faqHow, map);
-    const answer2 = fill(ui.faqHowAnswer, map);
+    const article = ARTICLES[`${lang}:${pair.from}:${pair.to}`];
+    const faqs = article?.faqs || [
+      { q: fill(ui.faqHowMany, map), a: fill(ui.faqHowManyAnswer, map) },
+      { q: fill(ui.faqHow, map), a: fill(ui.faqHowAnswer, map) }
+    ];
+    const lead = article?.lead || fill(ui.intro, map);
+    const story = article ? article.body.map((para) => `<p>${esc(para)}</p>`).join("") : "";
+    const faqHtml = faqs.map((item) => `<article><h3>${esc(item.q)}</h3><p>${esc(item.a)}</p></article>`).join("");
     const main = `${crumbs(path, ui, [{ label: ui.homeName, path: home }, { label: category.name, path: catPath }, { label: title, path }])}
       <div class="layout"><div class="primary">
         <h1>${esc(title)}</h1>
-        <p>${esc(fill(ui.intro, map))}</p>
+        <p>${esc(lead)}</p>
         <noscript><p>${esc(ui.noscript)}</p></noscript>
         ${converterHtml(pair.category, pair.from, pair.to, lang)}
         <p id="formula" class="formula">${esc(map.formula)}</p>
         ${ad(ui.adLabel, "mid", "ad-mid")}
+        ${story}
         ${tableHtml(pair.from, pair.to, lang, ui)}
         <section class="faq" aria-labelledby="faq-title"><h2 id="faq-title">${esc(ui.formulaHeading)}</h2>
-          <article><h3>${esc(question1)}</h3><p>${esc(answer1)}</p></article>
-          <article><h3>${esc(question2)}</h3><p>${esc(answer2)}</p></article>
+          ${faqHtml}
         </section>
         ${ad(ui.adLabel, "bottom", "ad-bottom")}
       </div><aside class="sidebar">${relatedHtml(pair.category, lang, slug)}</aside></div>`;
@@ -598,10 +604,11 @@ for (const pair of PAIRS) {
         ]),
         {
           "@type": "FAQPage",
-          mainEntity: [
-            { "@type": "Question", name: question1, acceptedAnswer: { "@type": "Answer", text: answer1 } },
-            { "@type": "Question", name: question2, acceptedAnswer: { "@type": "Answer", text: answer2 } }
-          ]
+          mainEntity: faqs.map((item) => ({
+            "@type": "Question",
+            name: item.q,
+            acceptedAnswer: { "@type": "Answer", text: item.a }
+          }))
         }
       ]),
       main
