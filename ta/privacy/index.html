@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ta" dir="ltr" data-lang="ta">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta id="theme-color" name="theme-color" content="#f3efe6">
+<meta id="color-scheme" name="color-scheme" content="light dark">
+<script>
+(function () {
+  var mode = "auto";
+  try {
+    var stored = localStorage.getItem("convspark.theme");
+    if (stored === "light" || stored === "dark" || stored === "auto") mode = stored;
+  } catch (e) {}
+  var root = document.documentElement;
+  root.setAttribute("data-theme", mode);
+  var dark = mode === "dark" || (mode !== "light" && window.matchMedia("(prefers-color-scheme: dark)").matches);
+  root.style.colorScheme = dark ? "dark" : "light";
+  var theme = document.getElementById("theme-color");
+  if (theme) theme.setAttribute("content", dark ? "#141311" : "#f3efe6");
+  var scheme = document.getElementById("color-scheme");
+  if (scheme) scheme.setAttribute("content", mode === "auto" ? "light dark" : (dark ? "dark" : "light"));
+})();
+</script>
+<title>தனியுரிமை – ConvSpark</title>
+<meta name="description" content="இந்தத் தளம் குக்கீ வைக்காது. பக்கங்கள் சேவையகத்தை அழைக்காது, மூன்றாம் தரப்புச் சிறுநிரல், எழுத்துரு, விளம்பரம் அல்லது பகுப்பாய்வை ஏற்றாது.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://convspark.com/ta/privacy/">
+<link rel="alternate" hreflang="en" href="https://convspark.com/en/privacy/">
+<link rel="alternate" hreflang="en-GB" href="https://convspark.com/en-GB/privacy/">
+<link rel="alternate" hreflang="de" href="https://convspark.com/de/datenschutz/">
+<link rel="alternate" hreflang="fr" href="https://convspark.com/fr/confidentialite/">
+<link rel="alternate" hreflang="es" href="https://convspark.com/es/privacidad/">
+<link rel="alternate" hreflang="nb" href="https://convspark.com/no/personvern/">
+<link rel="alternate" hreflang="fi" href="https://convspark.com/fi/tietosuoja/">
+<link rel="alternate" hreflang="pt" href="https://convspark.com/pt/privacidade/">
+<link rel="alternate" hreflang="zh-Hans" href="https://convspark.com/zh/yinsi/">
+<link rel="alternate" hreflang="hi" href="https://convspark.com/hi/gopniyata/">
+<link rel="alternate" hreflang="ru" href="https://convspark.com/ru/privatnost/">
+<link rel="alternate" hreflang="sv" href="https://convspark.com/sv/integritet/">
+<link rel="alternate" hreflang="uk" href="https://convspark.com/uk/pryvatnist/">
+<link rel="alternate" hreflang="hu" href="https://convspark.com/hu/adatvedelem/">
+<link rel="alternate" hreflang="cs" href="https://convspark.com/cs/soukromi/">
+<link rel="alternate" hreflang="it" href="https://convspark.com/it/privacy/">
+<link rel="alternate" hreflang="sw" href="https://convspark.com/sw/faragha/">
+<link rel="alternate" hreflang="pl" href="https://convspark.com/pl/prywatnosc/">
+<link rel="alternate" hreflang="et" href="https://convspark.com/et/privaatsus/">
+<link rel="alternate" hreflang="lt" href="https://convspark.com/lt/privatumas/">
+<link rel="alternate" hreflang="lv" href="https://convspark.com/lv/privatums/">
+<link rel="alternate" hreflang="da" href="https://convspark.com/da/privatliv/">
+<link rel="alternate" hreflang="ar" href="https://convspark.com/ar/privacy/">
+<link rel="alternate" hreflang="bn" href="https://convspark.com/bn/privacy/">
+<link rel="alternate" hreflang="id" href="https://convspark.com/id/privasi/">
+<link rel="alternate" hreflang="ur" href="https://convspark.com/ur/privacy/">
+<link rel="alternate" hreflang="ja" href="https://convspark.com/ja/privacy/">
+<link rel="alternate" hreflang="pcm" href="https://convspark.com/pcm/privacy/">
+<link rel="alternate" hreflang="mr" href="https://convspark.com/mr/privacy/">
+<link rel="alternate" hreflang="vi" href="https://convspark.com/vi/quyen-rieng-tu/">
+<link rel="alternate" hreflang="te" href="https://convspark.com/te/privacy/">
+<link rel="alternate" hreflang="ha" href="https://convspark.com/ha/sirri/">
+<link rel="alternate" hreflang="tr" href="https://convspark.com/tr/gizlilik/">
+<link rel="alternate" hreflang="pnb" href="https://convspark.com/pnb/privacy/">
+<link rel="alternate" hreflang="tl" href="https://convspark.com/tl/privacy/">
+<link rel="alternate" hreflang="ta" href="https://convspark.com/ta/privacy/">
+<link rel="alternate" hreflang="fa" href="https://convspark.com/fa/privacy/">
+<link rel="alternate" hreflang="ko" href="https://convspark.com/ko/privacy/">
+<link rel="alternate" hreflang="th" href="https://convspark.com/th/privacy/">
+<link rel="alternate" hreflang="x-default" href="https://convspark.com/en/privacy/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ConvSpark">
+<meta property="og:title" content="தனியுரிமை – ConvSpark">
+<meta property="og:description" content="இந்தத் தளம் குக்கீ வைக்காது. பக்கங்கள் சேவையகத்தை அழைக்காது, மூன்றாம் தரப்புச் சிறுநிரல், எழுத்துரு, விளம்பரம் அல்லது பகுப்பாய்வை ஏற்றாது.">
+<meta property="og:url" content="https://convspark.com/ta/privacy/">
+<meta property="og:locale" content="ta_IN">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="தனியுரிமை – ConvSpark">
+<meta name="twitter:description" content="இந்தத் தளம் குக்கீ வைக்காது. பக்கங்கள் சேவையகத்தை அழைக்காது, மூன்றாம் தரப்புச் சிறுநிரல், எழுத்துரு, விளம்பரம் அல்லது பகுப்பாய்வை ஏற்றாது.">
+<link rel="icon" href="../../assets/favicon.svg?v=fd795cd26a" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="stylesheet" href="../../assets/style.css?v=fd795cd26a">
+<script>try{if(localStorage.getItem("convspark.consent"))document.documentElement.classList.add("consent-known");}catch(e){}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"முகப்பு","item":"https://convspark.com/ta/"},{"@type":"ListItem","position":2,"name":"தனியுரிமை","item":"https://convspark.com/ta/privacy/"}]}]}</script>
+</head>
+<body data-lang="ta" data-root="../" data-search="../search.json">
+<a class="skip" href="#content">உள்ளடக்கத்திற்குச் செல்</a>
+<div class="wrap">
+<aside id="suggest" class="banner" hidden>
+      <p id="suggest-text"></p>
+      <div class="banner-actions">
+        <button type="button" class="btn primary" id="suggest-yes"></button>
+        <button type="button" class="btn ghost" id="suggest-no"></button>
+      </div>
+    </aside>
+    <section id="consent" class="banner" aria-labelledby="consent-title">
+      <h2 id="consent-title">குக்கீகளும் சேமிப்பும்</h2>
+      <p>ConvSpark குக்கீ வைக்காது, விளம்பரம், பகுப்பாய்வு அல்லது மூன்றாம் தரப்பு உள்ளடக்கத்தை ஏற்றாது. மொழியும் இந்தத் தேர்வும் இந்தச் சாதனத்தின் localStorage-இல் இருக்கும். பின்னர் விளம்பரம் சேர்ந்தால் அது உங்கள் அனுமதிக்குப் பிறகே ஏற்றப்படும்.</p>
+      <div class="banner-actions">
+        <button type="button" class="btn primary" id="consent-accept">அனைத்தையும் ஏற்றுக்கொள்</button>
+        <button type="button" class="btn ghost" id="consent-necessary">தேவையானவை மட்டும்</button>
+        <button type="button" class="btn ghost" id="consent-settings" aria-expanded="false" aria-controls="consent-panel">அமைப்புகள்</button>
+      </div>
+      <div id="consent-panel" hidden>
+        <div class="checks">
+          <label><input type="checkbox" checked disabled> <span><strong>தேவை</strong><br><span class="hint">இந்தத் தேர்வையும் உங்கள் மொழியையும் இந்தச் சாதனத்தின் localStorage-இல் வைக்கும். எப்போதும் இயக்கத்தில்.</span></span></label>
+          <label><input type="checkbox" id="consent-ads"> <span><strong>விளம்பரங்கள்</strong><br><span class="hint">வரும் விளம்பர வலைக்கு ஒதுக்கப்பட்டது. இன்று ஒன்றும் ஏற்றப்படாது.</span></span></label>
+          <label><input type="checkbox" id="consent-analytics"> <span><strong>பகுப்பாய்வு</strong><br><span class="hint">வரும் அளவீட்டுக்கு ஒதுக்கப்பட்டது. இன்று ஒன்றும் ஏற்றப்படாது.</span></span></label>
+        </div>
+        <p><button type="button" class="btn primary" id="consent-save">தேர்வுகளைச் சேமி</button></p>
+      </div>
+    </section>
+<header class="top">
+      <a class="brand" href="../../ta/"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+  <rect x="1" y="1" width="30" height="30" rx="8" fill="currentColor"/>
+  <path d="M7 18h5.2l1.6-4 2.7 7 1.7-4H25" fill="none" stroke="#fff7ef" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="23.5" cy="9" r="1.6" fill="#ffb089"/>
+</svg><span>ConvSpark</span></a>
+      <form class="search" role="search" action="../../ta/" method="get">
+        <label class="sr-only" for="q">அலகுகளும் மாற்றங்களும் தேடுங்கள்</label>
+        <input id="q" name="q" type="search" autocomplete="off" placeholder="தேடுங்கள், எ.கா. cm இருந்து அங்குலம்" aria-autocomplete="list" aria-controls="search-results" aria-expanded="false" data-empty="பொருத்தம் இல்லை.">
+        <ul id="search-results" class="search-results" role="listbox" hidden></ul>
+      </form>
+      <div class="theme">
+        <button type="button" class="theme-btn" id="theme-button" aria-haspopup="menu" aria-expanded="false" aria-controls="theme-menu" aria-label="நிற தீம்: தானியங்கி" data-label-group="நிற தீம்" data-label-auto="தானியங்கி" data-label-light="வெளிச்சம்" data-label-dark="இருட்டு">
+          <svg class="theme-icon theme-icon-auto" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 0 0 16z" fill="currentColor" stroke="none"/></svg>
+          <svg class="theme-icon theme-icon-light" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4 12H2M22 12h-2M5 5l1.5 1.5M17.5 17.5L19 19M19 5l-1.5 1.5M6.5 17.5L5 19"/></svg>
+          <svg class="theme-icon theme-icon-dark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 14.5A8.5 8.5 0 0 1 9.5 3 7 7 0 1 0 21 14.5z"/></svg>
+        </button>
+        <ul id="theme-menu" class="menu" role="menu" hidden>
+          <li role="none"><button type="button" role="menuitemradio" data-theme-choice="auto" aria-checked="true">தானியங்கி</button></li>
+          <li role="none"><button type="button" role="menuitemradio" data-theme-choice="light" aria-checked="false">வெளிச்சம்</button></li>
+          <li role="none"><button type="button" role="menuitemradio" data-theme-choice="dark" aria-checked="false">இருட்டு</button></li>
+        </ul>
+      </div>
+      <nav class="lang" aria-label="மொழி">
+        <button type="button" class="lang-btn" data-lang-button aria-expanded="false" aria-controls="lang-menu">
+          <img class="flag" src="../../assets/flags/ta.svg?v=fd795cd26a" alt="" width="20" height="14">
+          <span>தமிழ்</span>
+        </button>
+        <ul id="lang-menu" class="menu" hidden><li><a href="../../en/privacy/" hreflang="en" lang="en" data-lang="en"><img class="flag" src="../../assets/flags/en.svg?v=fd795cd26a" alt="" width="20" height="14">English</a></li><li><a href="../../en-GB/privacy/" hreflang="en-GB" lang="en-GB" data-lang="en-GB"><img class="flag" src="../../assets/flags/en-GB.svg?v=fd795cd26a" alt="" width="20" height="14">English (UK)</a></li><li><a href="../../de/datenschutz/" hreflang="de" lang="de" data-lang="de"><img class="flag" src="../../assets/flags/de.svg?v=fd795cd26a" alt="" width="20" height="14">Deutsch</a></li><li><a href="../../fr/confidentialite/" hreflang="fr" lang="fr" data-lang="fr"><img class="flag" src="../../assets/flags/fr.svg?v=fd795cd26a" alt="" width="20" height="14">Français</a></li><li><a href="../../es/privacidad/" hreflang="es" lang="es" data-lang="es"><img class="flag" src="../../assets/flags/es.svg?v=fd795cd26a" alt="" width="20" height="14">Español</a></li><li><a href="../../no/personvern/" hreflang="nb" lang="nb" data-lang="no"><img class="flag" src="../../assets/flags/no.svg?v=fd795cd26a" alt="" width="20" height="14">Norsk</a></li><li><a href="../../fi/tietosuoja/" hreflang="fi" lang="fi" data-lang="fi"><img class="flag" src="../../assets/flags/fi.svg?v=fd795cd26a" alt="" width="20" height="14">Suomi</a></li><li><a href="../../pt/privacidade/" hreflang="pt" lang="pt" data-lang="pt"><img class="flag" src="../../assets/flags/pt.svg?v=fd795cd26a" alt="" width="20" height="14">Português</a></li><li><a href="../../zh/yinsi/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh"><img class="flag" src="../../assets/flags/zh.svg?v=fd795cd26a" alt="" width="20" height="14">中文</a></li><li><a href="../../hi/gopniyata/" hreflang="hi" lang="hi" data-lang="hi"><img class="flag" src="../../assets/flags/hi.svg?v=fd795cd26a" alt="" width="20" height="14">हिन्दी</a></li><li><a href="../../ru/privatnost/" hreflang="ru" lang="ru" data-lang="ru"><img class="flag" src="../../assets/flags/ru.svg?v=fd795cd26a" alt="" width="20" height="14">Русский</a></li><li><a href="../../sv/integritet/" hreflang="sv" lang="sv" data-lang="sv"><img class="flag" src="../../assets/flags/sv.svg?v=fd795cd26a" alt="" width="20" height="14">Svenska</a></li><li><a href="../../uk/pryvatnist/" hreflang="uk" lang="uk" data-lang="uk"><img class="flag" src="../../assets/flags/uk.svg?v=fd795cd26a" alt="" width="20" height="14">Українська</a></li><li><a href="../../hu/adatvedelem/" hreflang="hu" lang="hu" data-lang="hu"><img class="flag" src="../../assets/flags/hu.svg?v=fd795cd26a" alt="" width="20" height="14">Magyar</a></li><li><a href="../../cs/soukromi/" hreflang="cs" lang="cs" data-lang="cs"><img class="flag" src="../../assets/flags/cs.svg?v=fd795cd26a" alt="" width="20" height="14">Čeština</a></li><li><a href="../../it/privacy/" hreflang="it" lang="it" data-lang="it"><img class="flag" src="../../assets/flags/it.svg?v=fd795cd26a" alt="" width="20" height="14">Italiano</a></li><li><a href="../../sw/faragha/" hreflang="sw" lang="sw" data-lang="sw"><img class="flag" src="../../assets/flags/sw.svg?v=fd795cd26a" alt="" width="20" height="14">Kiswahili</a></li><li><a href="../../pl/prywatnosc/" hreflang="pl" lang="pl" data-lang="pl"><img class="flag" src="../../assets/flags/pl.svg?v=fd795cd26a" alt="" width="20" height="14">Polski</a></li><li><a href="../../et/privaatsus/" hreflang="et" lang="et" data-lang="et"><img class="flag" src="../../assets/flags/et.svg?v=fd795cd26a" alt="" width="20" height="14">Eesti</a></li><li><a href="../../lt/privatumas/" hreflang="lt" lang="lt" data-lang="lt"><img class="flag" src="../../assets/flags/lt.svg?v=fd795cd26a" alt="" width="20" height="14">Lietuvių</a></li><li><a href="../../lv/privatums/" hreflang="lv" lang="lv" data-lang="lv"><img class="flag" src="../../assets/flags/lv.svg?v=fd795cd26a" alt="" width="20" height="14">Latviešu</a></li><li><a href="../../da/privatliv/" hreflang="da" lang="da" data-lang="da"><img class="flag" src="../../assets/flags/da.svg?v=fd795cd26a" alt="" width="20" height="14">Dansk</a></li><li><a href="../../ar/privacy/" hreflang="ar" lang="ar" data-lang="ar"><img class="flag" src="../../assets/flags/ar.svg?v=fd795cd26a" alt="" width="20" height="14">العربية</a></li><li><a href="../../bn/privacy/" hreflang="bn" lang="bn" data-lang="bn"><img class="flag" src="../../assets/flags/bn.svg?v=fd795cd26a" alt="" width="20" height="14">বাংলা</a></li><li><a href="../../id/privasi/" hreflang="id" lang="id" data-lang="id"><img class="flag" src="../../assets/flags/id.svg?v=fd795cd26a" alt="" width="20" height="14">Indonesia</a></li><li><a href="../../ur/privacy/" hreflang="ur" lang="ur" data-lang="ur"><img class="flag" src="../../assets/flags/ur.svg?v=fd795cd26a" alt="" width="20" height="14">اردو</a></li><li><a href="../../ja/privacy/" hreflang="ja" lang="ja" data-lang="ja"><img class="flag" src="../../assets/flags/ja.svg?v=fd795cd26a" alt="" width="20" height="14">日本語</a></li><li><a href="../../pcm/privacy/" hreflang="pcm" lang="pcm" data-lang="pcm"><img class="flag" src="../../assets/flags/pcm.svg?v=fd795cd26a" alt="" width="20" height="14">Naijá</a></li><li><a href="../../mr/privacy/" hreflang="mr" lang="mr" data-lang="mr"><img class="flag" src="../../assets/flags/mr.svg?v=fd795cd26a" alt="" width="20" height="14">मराठी</a></li><li><a href="../../vi/quyen-rieng-tu/" hreflang="vi" lang="vi" data-lang="vi"><img class="flag" src="../../assets/flags/vi.svg?v=fd795cd26a" alt="" width="20" height="14">Tiếng Việt</a></li><li><a href="../../te/privacy/" hreflang="te" lang="te" data-lang="te"><img class="flag" src="../../assets/flags/te.svg?v=fd795cd26a" alt="" width="20" height="14">తెలుగు</a></li><li><a href="../../ha/sirri/" hreflang="ha" lang="ha" data-lang="ha"><img class="flag" src="../../assets/flags/ha.svg?v=fd795cd26a" alt="" width="20" height="14">Hausa</a></li><li><a href="../../tr/gizlilik/" hreflang="tr" lang="tr" data-lang="tr"><img class="flag" src="../../assets/flags/tr.svg?v=fd795cd26a" alt="" width="20" height="14">Türkçe</a></li><li><a href="../../pnb/privacy/" hreflang="pnb" lang="pnb" data-lang="pnb"><img class="flag" src="../../assets/flags/pnb.svg?v=fd795cd26a" alt="" width="20" height="14">پنجابی</a></li><li><a href="../../tl/privacy/" hreflang="tl" lang="tl" data-lang="tl"><img class="flag" src="../../assets/flags/tl.svg?v=fd795cd26a" alt="" width="20" height="14">Tagalog</a></li><li><a href="../../ta/privacy/" hreflang="ta" lang="ta" data-lang="ta" aria-current="page"><img class="flag" src="../../assets/flags/ta.svg?v=fd795cd26a" alt="" width="20" height="14">தமிழ்</a></li><li><a href="../../fa/privacy/" hreflang="fa" lang="fa" data-lang="fa"><img class="flag" src="../../assets/flags/fa.svg?v=fd795cd26a" alt="" width="20" height="14">فارسی</a></li><li><a href="../../ko/privacy/" hreflang="ko" lang="ko" data-lang="ko"><img class="flag" src="../../assets/flags/ko.svg?v=fd795cd26a" alt="" width="20" height="14">한국어</a></li><li><a href="../../th/privacy/" hreflang="th" lang="th" data-lang="th"><img class="flag" src="../../assets/flags/th.svg?v=fd795cd26a" alt="" width="20" height="14">ไทย</a></li></ul>
+      </nav>
+    </header>
+<aside class="ad-slot ad-top" data-ad-slot="top" hidden><p class="ad-label">விளம்பரம்</p><div class="ad-frame" data-ad-frame="top"></div></aside>
+<main id="content">
+<nav class="crumbs" aria-label="பாதை"><ol><li><a href="../../ta/">முகப்பு</a></li><li aria-current="page">தனியுரிமை</li></ol></nav>
+      <h1>தனியுரிமை</h1>
+      <p>இந்தத் தளம் குக்கீ வைக்காது. பக்கங்கள் சேவையகத்தை அழைக்காது, மூன்றாம் தரப்புச் சிறுநிரல், எழுத்துரு, விளம்பரம் அல்லது பகுப்பாய்வை ஏற்றாது.</p><p>உங்கள் சாதனத்தின் localStorage-இல் இரண்டு விஷயங்கள் இருக்கலாம்: இங்கேயான பதிலும் மொழித் தேர்வும். தளத் தரவை அழித்தால் அவை போகும்.</p>
+      <aside class="ad-slot ad-bottom" data-ad-slot="bottom" hidden><p class="ad-label">விளம்பரம்</p><div class="ad-frame" data-ad-frame="bottom"></div></aside>
+</main>
+<footer class="footer">
+      <nav aria-label="ConvSpark">
+        <a href="../../ta/about/">பற்றி</a>
+        <a href="../../ta/privacy/">தனியுரிமை</a>
+        <a id="report-problem" href="mailto:error@convspark.com" data-subject="சிக்கல் அறிக்கை convspark: " data-prompt="சிக்கலை எழுதுங்கள். என்ன நடந்தது, நீங்கள் என்ன எதிர்பார்த்தீர்கள்?">சிக்கலைத் தெரிவி</a>
+        <button type="button" class="text-link" id="cookie-settings">குக்கீ அமைப்புகள்</button>
+      </nav>
+      <p>ConvSpark முழுவதும் உங்கள் உலாவியில் இயங்கும்.</p>
+    </footer>
+</div>
+<script src="../../assets/config.js?v=fd795cd26a"></script>
+<script src="../../assets/consent.js?v=fd795cd26a"></script>
+<script src="../../assets/suggest.js?v=fd795cd26a"></script>
+<script type="module" src="../../assets/app.js?v=fd795cd26a"></script>
+</body>
+</html>

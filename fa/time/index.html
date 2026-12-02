@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" data-lang="fa">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta id="theme-color" name="theme-color" content="#f3efe6">
+<meta id="color-scheme" name="color-scheme" content="light dark">
+<script>
+(function () {
+  var mode = "auto";
+  try {
+    var stored = localStorage.getItem("convspark.theme");
+    if (stored === "light" || stored === "dark" || stored === "auto") mode = stored;
+  } catch (e) {}
+  var root = document.documentElement;
+  root.setAttribute("data-theme", mode);
+  var dark = mode === "dark" || (mode !== "light" && window.matchMedia("(prefers-color-scheme: dark)").matches);
+  root.style.colorScheme = dark ? "dark" : "light";
+  var theme = document.getElementById("theme-color");
+  if (theme) theme.setAttribute("content", dark ? "#141311" : "#f3efe6");
+  var scheme = document.getElementById("color-scheme");
+  if (scheme) scheme.setAttribute("content", mode === "auto" ? "light dark" : (dark ? "dark" : "light"));
+})();
+</script>
+<title>زمان – ConvSpark</title>
+<meta name="description" content="زمان را میان واحدهای رایج، در خود مرورگر تبدیل کنید.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://convspark.com/fa/time/">
+<link rel="alternate" hreflang="en" href="https://convspark.com/en/time/">
+<link rel="alternate" hreflang="en-GB" href="https://convspark.com/en-GB/time/">
+<link rel="alternate" hreflang="de" href="https://convspark.com/de/zeit/">
+<link rel="alternate" hreflang="fr" href="https://convspark.com/fr/temps/">
+<link rel="alternate" hreflang="es" href="https://convspark.com/es/tiempo/">
+<link rel="alternate" hreflang="nb" href="https://convspark.com/no/tid/">
+<link rel="alternate" hreflang="fi" href="https://convspark.com/fi/aika/">
+<link rel="alternate" hreflang="pt" href="https://convspark.com/pt/tempo/">
+<link rel="alternate" hreflang="zh-Hans" href="https://convspark.com/zh/shijian/">
+<link rel="alternate" hreflang="hi" href="https://convspark.com/hi/samay/">
+<link rel="alternate" hreflang="ru" href="https://convspark.com/ru/vremya/">
+<link rel="alternate" hreflang="sv" href="https://convspark.com/sv/tid/">
+<link rel="alternate" hreflang="uk" href="https://convspark.com/uk/chas/">
+<link rel="alternate" hreflang="hu" href="https://convspark.com/hu/ido/">
+<link rel="alternate" hreflang="cs" href="https://convspark.com/cs/cas/">
+<link rel="alternate" hreflang="it" href="https://convspark.com/it/tempo/">
+<link rel="alternate" hreflang="sw" href="https://convspark.com/sw/muda/">
+<link rel="alternate" hreflang="pl" href="https://convspark.com/pl/czas/">
+<link rel="alternate" hreflang="et" href="https://convspark.com/et/aeg/">
+<link rel="alternate" hreflang="lt" href="https://convspark.com/lt/laikas/">
+<link rel="alternate" hreflang="lv" href="https://convspark.com/lv/laiks/">
+<link rel="alternate" hreflang="da" href="https://convspark.com/da/tid/">
+<link rel="alternate" hreflang="ar" href="https://convspark.com/ar/time/">
+<link rel="alternate" hreflang="bn" href="https://convspark.com/bn/time/">
+<link rel="alternate" hreflang="id" href="https://convspark.com/id/waktu/">
+<link rel="alternate" hreflang="ur" href="https://convspark.com/ur/time/">
+<link rel="alternate" hreflang="ja" href="https://convspark.com/ja/time/">
+<link rel="alternate" hreflang="pcm" href="https://convspark.com/pcm/time/">
+<link rel="alternate" hreflang="mr" href="https://convspark.com/mr/time/">
+<link rel="alternate" hreflang="vi" href="https://convspark.com/vi/thoi-gian/">
+<link rel="alternate" hreflang="te" href="https://convspark.com/te/time/">
+<link rel="alternate" hreflang="ha" href="https://convspark.com/ha/lokaci/">
+<link rel="alternate" hreflang="tr" href="https://convspark.com/tr/zaman/">
+<link rel="alternate" hreflang="pnb" href="https://convspark.com/pnb/time/">
+<link rel="alternate" hreflang="tl" href="https://convspark.com/tl/oras/">
+<link rel="alternate" hreflang="ta" href="https://convspark.com/ta/time/">
+<link rel="alternate" hreflang="fa" href="https://convspark.com/fa/time/">
+<link rel="alternate" hreflang="ko" href="https://convspark.com/ko/time/">
+<link rel="alternate" hreflang="th" href="https://convspark.com/th/time/">
+<link rel="alternate" hreflang="x-default" href="https://convspark.com/en/time/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ConvSpark">
+<meta property="og:title" content="زمان – ConvSpark">
+<meta property="og:description" content="زمان را میان واحدهای رایج، در خود مرورگر تبدیل کنید.">
+<meta property="og:url" content="https://convspark.com/fa/time/">
+<meta property="og:locale" content="fa_IR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="زمان – ConvSpark">
+<meta name="twitter:description" content="زمان را میان واحدهای رایج، در خود مرورگر تبدیل کنید.">
+<link rel="icon" href="../../assets/favicon.svg?v=fd795cd26a" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="stylesheet" href="../../assets/style.css?v=fd795cd26a">
+<script>try{if(localStorage.getItem("convspark.consent"))document.documentElement.classList.add("consent-known");}catch(e){}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://convspark.com/fa/"},{"@type":"ListItem","position":2,"name":"زمان","item":"https://convspark.com/fa/time/"}]},{"@type":"WebApplication","name":"ConvSpark","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","url":"https://convspark.com/fa/time/","inLanguage":"fa","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}]}</script>
+</head>
+<body data-lang="fa" data-root="../" data-search="../search.json">
+<a class="skip" href="#content">رفتن به محتوا</a>
+<div class="wrap">
+<aside id="suggest" class="banner" hidden>
+      <p id="suggest-text"></p>
+      <div class="banner-actions">
+        <button type="button" class="btn primary" id="suggest-yes"></button>
+        <button type="button" class="btn ghost" id="suggest-no"></button>
+      </div>
+    </aside>
+    <section id="consent" class="banner" aria-labelledby="consent-title">
+      <h2 id="consent-title">کوکی و ذخیره‌سازی</h2>
+      <p>ConvSpark کوکی نمی‌گذارد و آگهی، آمار یا محتوای شخص ثالث بار نمی‌کند. زبان و این انتخاب در localStorage همین دستگاه می‌ماند. اگر بعداً آگهی یا آمار اضافه شود، فقط پس از اجازه شما بار می‌شود.</p>
+      <div class="banner-actions">
+        <button type="button" class="btn primary" id="consent-accept">پذیرفتن همه</button>
+        <button type="button" class="btn ghost" id="consent-necessary">فقط ضروری</button>
+        <button type="button" class="btn ghost" id="consent-settings" aria-expanded="false" aria-controls="consent-panel">تنظیمات</button>
+      </div>
+      <div id="consent-panel" hidden>
+        <div class="checks">
+          <label><input type="checkbox" checked disabled> <span><strong>ضروری</strong><br><span class="hint">این انتخاب و زبان شما را در localStorage همین دستگاه نگه می‌دارد. همیشه روشن است.</span></span></label>
+          <label><input type="checkbox" id="consent-ads"> <span><strong>آگهی‌ها</strong><br><span class="hint">برای شبکه آگهی آینده کنار گذاشته شده. امروز چیزی بار نمی‌شود.</span></span></label>
+          <label><input type="checkbox" id="consent-analytics"> <span><strong>آمار</strong><br><span class="hint">برای سنجش آینده کنار گذاشته شده. امروز چیزی بار نمی‌شود.</span></span></label>
+        </div>
+        <p><button type="button" class="btn primary" id="consent-save">ذخیره انتخاب‌ها</button></p>
+      </div>
+    </section>
+<header class="top">
+      <a class="brand" href="../../fa/"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+  <rect x="1" y="1" width="30" height="30" rx="8" fill="currentColor"/>
+  <path d="M7 18h5.2l1.6-4 2.7 7 1.7-4H25" fill="none" stroke="#fff7ef" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="23.5" cy="9" r="1.6" fill="#ffb089"/>
+</svg><span>ConvSpark</span></a>
+      <form class="search" role="search" action="../../fa/" method="get">
+        <label class="sr-only" for="q">جستجوی واحدها و تبدیل‌ها</label>
+        <input id="q" name="q" type="search" autocomplete="off" placeholder="جستجو، مثلاً cm به اینچ" aria-autocomplete="list" aria-controls="search-results" aria-expanded="false" data-empty="نتیجه‌ای نیست.">
+        <ul id="search-results" class="search-results" role="listbox" hidden></ul>
+      </form>
+      <div class="theme">
+        <button type="button" class="theme-btn" id="theme-button" aria-haspopup="menu" aria-expanded="false" aria-controls="theme-menu" aria-label="رنگ زمینه: خودکار" data-label-group="رنگ زمینه" data-label-auto="خودکار" data-label-light="روشن" data-label-dark="تیره">
+          <svg class="theme-icon theme-icon-auto" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 0 0 16z" fill="currentColor" stroke="none"/></svg>
+          <svg class="theme-icon theme-icon-light" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4 12H2M22 12h-2M5 5l1.5 1.5M17.5 17.5L19 19M19 5l-1.5 1.5M6.5 17.5L5 19"/></svg>
+          <svg class="theme-icon theme-icon-dark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 14.5A8.5 8.5 0 0 1 9.5 3 7 7 0 1 0 21 14.5z"/></svg>
+        </button>
+        <ul id="theme-menu" class="menu" role="menu" hidden>
+          <li role="none"><button type="button" role="menuitemradio" data-theme-choice="auto" aria-checked="true">خودکار</button></li>
+          <li role="none"><button type="button" role="menuitemradio" data-theme-choice="light" aria-checked="false">روشن</button></li>
+          <li role="none"><button type="button" role="menuitemradio" data-theme-choice="dark" aria-checked="false">تیره</button></li>
+        </ul>
+      </div>
+      <nav class="lang" aria-label="زبان">
+        <button type="button" class="lang-btn" data-lang-button aria-expanded="false" aria-controls="lang-menu">
+          <img class="flag" src="../../assets/flags/fa.svg?v=fd795cd26a" alt="" width="20" height="14">
+          <span>فارسی</span>
+        </button>
+        <ul id="lang-menu" class="menu" hidden><li><a href="../../en/time/" hreflang="en" lang="en" data-lang="en"><img class="flag" src="../../assets/flags/en.svg?v=fd795cd26a" alt="" width="20" height="14">English</a></li><li><a href="../../en-GB/time/" hreflang="en-GB" lang="en-GB" data-lang="en-GB"><img class="flag" src="../../assets/flags/en-GB.svg?v=fd795cd26a" alt="" width="20" height="14">English (UK)</a></li><li><a href="../../de/zeit/" hreflang="de" lang="de" data-lang="de"><img class="flag" src="../../assets/flags/de.svg?v=fd795cd26a" alt="" width="20" height="14">Deutsch</a></li><li><a href="../../fr/temps/" hreflang="fr" lang="fr" data-lang="fr"><img class="flag" src="../../assets/flags/fr.svg?v=fd795cd26a" alt="" width="20" height="14">Français</a></li><li><a href="../../es/tiempo/" hreflang="es" lang="es" data-lang="es"><img class="flag" src="../../assets/flags/es.svg?v=fd795cd26a" alt="" width="20" height="14">Español</a></li><li><a href="../../no/tid/" hreflang="nb" lang="nb" data-lang="no"><img class="flag" src="../../assets/flags/no.svg?v=fd795cd26a" alt="" width="20" height="14">Norsk</a></li><li><a href="../../fi/aika/" hreflang="fi" lang="fi" data-lang="fi"><img class="flag" src="../../assets/flags/fi.svg?v=fd795cd26a" alt="" width="20" height="14">Suomi</a></li><li><a href="../../pt/tempo/" hreflang="pt" lang="pt" data-lang="pt"><img class="flag" src="../../assets/flags/pt.svg?v=fd795cd26a" alt="" width="20" height="14">Português</a></li><li><a href="../../zh/shijian/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh"><img class="flag" src="../../assets/flags/zh.svg?v=fd795cd26a" alt="" width="20" height="14">中文</a></li><li><a href="../../hi/samay/" hreflang="hi" lang="hi" data-lang="hi"><img class="flag" src="../../assets/flags/hi.svg?v=fd795cd26a" alt="" width="20" height="14">हिन्दी</a></li><li><a href="../../ru/vremya/" hreflang="ru" lang="ru" data-lang="ru"><img class="flag" src="../../assets/flags/ru.svg?v=fd795cd26a" alt="" width="20" height="14">Русский</a></li><li><a href="../../sv/tid/" hreflang="sv" lang="sv" data-lang="sv"><img class="flag" src="../../assets/flags/sv.svg?v=fd795cd26a" alt="" width="20" height="14">Svenska</a></li><li><a href="../../uk/chas/" hreflang="uk" lang="uk" data-lang="uk"><img class="flag" src="../../assets/flags/uk.svg?v=fd795cd26a" alt="" width="20" height="14">Українська</a></li><li><a href="../../hu/ido/" hreflang="hu" lang="hu" data-lang="hu"><img class="flag" src="../../assets/flags/hu.svg?v=fd795cd26a" alt="" width="20" height="14">Magyar</a></li><li><a href="../../cs/cas/" hreflang="cs" lang="cs" data-lang="cs"><img class="flag" src="../../assets/flags/cs.svg?v=fd795cd26a" alt="" width="20" height="14">Čeština</a></li><li><a href="../../it/tempo/" hreflang="it" lang="it" data-lang="it"><img class="flag" src="../../assets/flags/it.svg?v=fd795cd26a" alt="" width="20" height="14">Italiano</a></li><li><a href="../../sw/muda/" hreflang="sw" lang="sw" data-lang="sw"><img class="flag" src="../../assets/flags/sw.svg?v=fd795cd26a" alt="" width="20" height="14">Kiswahili</a></li><li><a href="../../pl/czas/" hreflang="pl" lang="pl" data-lang="pl"><img class="flag" src="../../assets/flags/pl.svg?v=fd795cd26a" alt="" width="20" height="14">Polski</a></li><li><a href="../../et/aeg/" hreflang="et" lang="et" data-lang="et"><img class="flag" src="../../assets/flags/et.svg?v=fd795cd26a" alt="" width="20" height="14">Eesti</a></li><li><a href="../../lt/laikas/" hreflang="lt" lang="lt" data-lang="lt"><img class="flag" src="../../assets/flags/lt.svg?v=fd795cd26a" alt="" width="20" height="14">Lietuvių</a></li><li><a href="../../lv/laiks/" hreflang="lv" lang="lv" data-lang="lv"><img class="flag" src="../../assets/flags/lv.svg?v=fd795cd26a" alt="" width="20" height="14">Latviešu</a></li><li><a href="../../da/tid/" hreflang="da" lang="da" data-lang="da"><img class="flag" src="../../assets/flags/da.svg?v=fd795cd26a" alt="" width="20" height="14">Dansk</a></li><li><a href="../../ar/time/" hreflang="ar" lang="ar" data-lang="ar"><img class="flag" src="../../assets/flags/ar.svg?v=fd795cd26a" alt="" width="20" height="14">العربية</a></li><li><a href="../../bn/time/" hreflang="bn" lang="bn" data-lang="bn"><img class="flag" src="../../assets/flags/bn.svg?v=fd795cd26a" alt="" width="20" height="14">বাংলা</a></li><li><a href="../../id/waktu/" hreflang="id" lang="id" data-lang="id"><img class="flag" src="../../assets/flags/id.svg?v=fd795cd26a" alt="" width="20" height="14">Indonesia</a></li><li><a href="../../ur/time/" hreflang="ur" lang="ur" data-lang="ur"><img class="flag" src="../../assets/flags/ur.svg?v=fd795cd26a" alt="" width="20" height="14">اردو</a></li><li><a href="../../ja/time/" hreflang="ja" lang="ja" data-lang="ja"><img class="flag" src="../../assets/flags/ja.svg?v=fd795cd26a" alt="" width="20" height="14">日本語</a></li><li><a href="../../pcm/time/" hreflang="pcm" lang="pcm" data-lang="pcm"><img class="flag" src="../../assets/flags/pcm.svg?v=fd795cd26a" alt="" width="20" height="14">Naijá</a></li><li><a href="../../mr/time/" hreflang="mr" lang="mr" data-lang="mr"><img class="flag" src="../../assets/flags/mr.svg?v=fd795cd26a" alt="" width="20" height="14">मराठी</a></li><li><a href="../../vi/thoi-gian/" hreflang="vi" lang="vi" data-lang="vi"><img class="flag" src="../../assets/flags/vi.svg?v=fd795cd26a" alt="" width="20" height="14">Tiếng Việt</a></li><li><a href="../../te/time/" hreflang="te" lang="te" data-lang="te"><img class="flag" src="../../assets/flags/te.svg?v=fd795cd26a" alt="" width="20" height="14">తెలుగు</a></li><li><a href="../../ha/lokaci/" hreflang="ha" lang="ha" data-lang="ha"><img class="flag" src="../../assets/flags/ha.svg?v=fd795cd26a" alt="" width="20" height="14">Hausa</a></li><li><a href="../../tr/zaman/" hreflang="tr" lang="tr" data-lang="tr"><img class="flag" src="../../assets/flags/tr.svg?v=fd795cd26a" alt="" width="20" height="14">Türkçe</a></li><li><a href="../../pnb/time/" hreflang="pnb" lang="pnb" data-lang="pnb"><img class="flag" src="../../assets/flags/pnb.svg?v=fd795cd26a" alt="" width="20" height="14">پنجابی</a></li><li><a href="../../tl/oras/" hreflang="tl" lang="tl" data-lang="tl"><img class="flag" src="../../assets/flags/tl.svg?v=fd795cd26a" alt="" width="20" height="14">Tagalog</a></li><li><a href="../../ta/time/" hreflang="ta" lang="ta" data-lang="ta"><img class="flag" src="../../assets/flags/ta.svg?v=fd795cd26a" alt="" width="20" height="14">தமிழ்</a></li><li><a href="../../fa/time/" hreflang="fa" lang="fa" data-lang="fa" aria-current="page"><img class="flag" src="../../assets/flags/fa.svg?v=fd795cd26a" alt="" width="20" height="14">فارسی</a></li><li><a href="../../ko/time/" hreflang="ko" lang="ko" data-lang="ko"><img class="flag" src="../../assets/flags/ko.svg?v=fd795cd26a" alt="" width="20" height="14">한국어</a></li><li><a href="../../th/time/" hreflang="th" lang="th" data-lang="th"><img class="flag" src="../../assets/flags/th.svg?v=fd795cd26a" alt="" width="20" height="14">ไทย</a></li></ul>
+      </nav>
+    </header>
+<aside class="ad-slot ad-top" data-ad-slot="top" hidden><p class="ad-label">آگهی</p><div class="ad-frame" data-ad-frame="top"></div></aside>
+<main id="content">
+<nav class="crumbs" aria-label="مسیر"><ol><li><a href="../../fa/">خانه</a></li><li aria-current="page">زمان</li></ol></nav>
+      <div class="layout"><div class="primary">
+        <h1>زمان</h1>
+        <p class="lead">ثانیه، دقیقه، ساعت، روز، سال.</p>
+        <noscript><p>تبدیل زنده جاوااسکریپت می‌خواهد. جدول پایین همچنان درست است.</p></noscript>
+        <form id="converter" class="panel" action="#content" data-line="{amount} {from} = {value} {to}" data-invalid="یک عدد وارد کنید." data-copied="کپی شد" data-copyfail="کپی نشد">
+      <div class="field"><label for="amount">مقدار</label><input id="amount" name="amount" type="text" inputmode="decimal" autocomplete="off" value="1"></div>
+      <div class="unit-row">
+        <div class="field"><label for="from">از</label><select id="from"><option value="mst">میلیثانیه (ms)</option><option value="s">ثانیه (s)</option><option value="min">دقیقه (min)</option><option value="h" selected>ساعت (h)</option><option value="d">روز (d)</option><option value="wk">هفته (wk)</option><option value="yr">سال (yr)</option></select></div>
+        <button type="button" class="btn ghost swap" id="swap">برعکس کردن</button>
+        <div class="field"><label for="to">به</label><select id="to"><option value="mst">میلیثانیه (ms)</option><option value="s">ثانیه (s)</option><option value="min" selected>دقیقه (min)</option><option value="h">ساعت (h)</option><option value="d">روز (d)</option><option value="wk">هفته (wk)</option><option value="yr">سال (yr)</option></select></div>
+      </div>
+      <p id="result" class="result" aria-live="polite"></p>
+      <fieldset class="precision"><legend>دقت</legend>
+        <label><input type="radio" name="precision" value="sig" checked> رقم بامعنی</label>
+        <label><input type="radio" name="precision" value="dec"> رقم اعشار</label>
+        <label for="digits">رقم</label>
+        <input id="digits" type="number" min="1" max="12" value="10">
+      </fieldset>
+      <div class="actions"><button type="button" class="btn primary" id="copy">کپی نتیجه</button></div>
+      <p id="copy-status" class="sr-only" aria-live="polite"></p>
+    </form>
+    <script type="application/json" id="conv-data">{"units":[{"id":"mst","symbol":"ms","name":"میلیثانیه","type":"factor","factor":0.001,"samples":[1,10,50,100,250,500,1000]},{"id":"s","symbol":"s","name":"ثانیه","type":"factor","factor":1,"samples":[1,5,10,15,30,45,60]},{"id":"min","symbol":"min","name":"دقیقه","type":"factor","factor":60,"samples":[1,2,5,10,15,30,45,60,90]},{"id":"h","symbol":"h","name":"ساعت","type":"factor","factor":3600,"samples":[1,2,4,8,12,24,48]},{"id":"d","symbol":"d","name":"روز","type":"factor","factor":86400,"samples":[1,2,5,7,14,30,365]},{"id":"wk","symbol":"wk","name":"هفته","type":"factor","factor":604800,"samples":[1,2,4,8,12,52]},{"id":"yr","symbol":"yr","name":"سال","type":"factor","factor":31557600,"samples":[1,2,5,10,20,50]}],"from":"h","to":"min"}</script>
+        <p id="formula" class="formula">min = h × ۶۰</p>
+        <aside class="ad-slot ad-mid" data-ad-slot="mid" hidden><p class="ad-label">آگهی</p><div class="ad-frame" data-ad-frame="mid"></div></aside>
+        <div class="table-wrap"><table>
+      <caption>مقدارهای رایج</caption>
+      <thead><tr><th id="table-from" scope="col">ساعت</th><th id="table-to" scope="col">دقیقه</th></tr></thead>
+      <tbody id="value-body"><tr><td>۱</td><td>۶۰</td></tr><tr><td>۲</td><td>۱۲۰</td></tr><tr><td>۴</td><td>۲۴۰</td></tr><tr><td>۸</td><td>۴۸۰</td></tr><tr><td>۱۲</td><td>۷۲۰</td></tr><tr><td>۲۴</td><td>۱٬۴۴۰</td></tr><tr><td>۴۸</td><td>۲٬۸۸۰</td></tr></tbody>
+    </table></div>
+        <aside class="ad-slot ad-bottom" data-ad-slot="bottom" hidden><p class="ad-label">آگهی</p><div class="ad-frame" data-ad-frame="bottom"></div></aside>
+      </div><aside class="sidebar"><aside class="ad-slot ad-side" data-ad-slot="side" hidden><p class="ad-label">آگهی</p><div class="ad-frame" data-ad-frame="side"></div></aside><section class="sidebar-block"><h2>تبدیل‌های بیشتر</h2><div class="pills"><a href="../hours-be-minutes/">ساعت به دقیقه</a><a href="../minutes-be-seconds/">دقیقه به ثانیه</a><a href="../days-be-hours/">روز به ساعت</a><a href="../weeks-be-days/">هفته به روز</a><a href="../hours-be-seconds/">ساعت به ثانیه</a></div></section></aside></div>
+</main>
+<footer class="footer">
+      <nav aria-label="ConvSpark">
+        <a href="../../fa/about/">درباره</a>
+        <a href="../../fa/privacy/">حریم خصوصی</a>
+        <a id="report-problem" href="mailto:error@convspark.com" data-subject="گزارش مشکل convspark: " data-prompt="مشکل را بنویسید. چه شد و چه انتظاری داشتید؟">گزارش مشکل</a>
+        <button type="button" class="text-link" id="cookie-settings">تنظیمات کوکی</button>
+      </nav>
+      <p>ConvSpark کاملاً در مرورگر شما اجرا می‌شود.</p>
+    </footer>
+</div>
+<script src="../../assets/config.js?v=fd795cd26a"></script>
+<script src="../../assets/consent.js?v=fd795cd26a"></script>
+<script src="../../assets/suggest.js?v=fd795cd26a"></script>
+<script type="module" src="../../assets/app.js?v=fd795cd26a"></script>
+</body>
+</html>

@@ -31,7 +31,7 @@
   var index = path.indexOf(marker);
   var root = index !== -1 ? path.slice(0, index + marker.length) : "/";
   document.write('<link rel="icon" href="' + root + 'assets/favicon.svg">');
-  document.write('<link rel="stylesheet" href="' + root + 'assets/style.css?v=48d353402f">');
+  document.write('<link rel="stylesheet" href="' + root + 'assets/style.css?v=fd795cd26a">');
   window.__ROOT = root;
 })();
 </script>
@@ -60,7 +60,7 @@
 <script>
 (function () {
   var root = window.__ROOT || "/";
-  var langs = [{"id":"en","name":"English"},{"id":"en-GB","name":"English (UK)"},{"id":"de","name":"Deutsch"},{"id":"fr","name":"Français"},{"id":"es","name":"Español"},{"id":"no","name":"Norsk"},{"id":"fi","name":"Suomi"},{"id":"pt","name":"Português"},{"id":"zh","name":"中文"},{"id":"hi","name":"हिन्दी"},{"id":"ru","name":"Русский"},{"id":"sv","name":"Svenska"},{"id":"uk","name":"Українська"},{"id":"hu","name":"Magyar"},{"id":"cs","name":"Čeština"},{"id":"it","name":"Italiano"},{"id":"sw","name":"Kiswahili"},{"id":"pl","name":"Polski"},{"id":"et","name":"Eesti"},{"id":"lt","name":"Lietuvių"},{"id":"lv","name":"Latviešu"},{"id":"da","name":"Dansk"},{"id":"ar","name":"العربية"},{"id":"bn","name":"বাংলা"},{"id":"id","name":"Indonesia"},{"id":"ur","name":"اردو"},{"id":"ja","name":"日本語"},{"id":"pcm","name":"Naijá"},{"id":"mr","name":"मराठी"},{"id":"vi","name":"Tiếng Việt"}];
+  var langs = [{"id":"en","name":"English"},{"id":"en-GB","name":"English (UK)"},{"id":"de","name":"Deutsch"},{"id":"fr","name":"Français"},{"id":"es","name":"Español"},{"id":"no","name":"Norsk"},{"id":"fi","name":"Suomi"},{"id":"pt","name":"Português"},{"id":"zh","name":"中文"},{"id":"hi","name":"हिन्दी"},{"id":"ru","name":"Русский"},{"id":"sv","name":"Svenska"},{"id":"uk","name":"Українська"},{"id":"hu","name":"Magyar"},{"id":"cs","name":"Čeština"},{"id":"it","name":"Italiano"},{"id":"sw","name":"Kiswahili"},{"id":"pl","name":"Polski"},{"id":"et","name":"Eesti"},{"id":"lt","name":"Lietuvių"},{"id":"lv","name":"Latviešu"},{"id":"da","name":"Dansk"},{"id":"ar","name":"العربية"},{"id":"bn","name":"বাংলা"},{"id":"id","name":"Indonesia"},{"id":"ur","name":"اردو"},{"id":"ja","name":"日本語"},{"id":"pcm","name":"Naijá"},{"id":"mr","name":"मराठी"},{"id":"vi","name":"Tiếng Việt"},{"id":"te","name":"తెలుగు"},{"id":"ha","name":"Hausa"},{"id":"tr","name":"Türkçe"},{"id":"pnb","name":"پنجابی"},{"id":"tl","name":"Tagalog"},{"id":"ta","name":"தமிழ்"},{"id":"fa","name":"فارسی"},{"id":"ko","name":"한국어"},{"id":"th","name":"ไทย"}];
   var list = document.getElementById("missing-langs");
   langs.forEach(function (lang) {
     var item = document.createElement("li");

@@ -1,9 +1,10 @@
 import { NAMES_1 } from "./names-1.mjs";
 import { NAMES_2 } from "./names-2.mjs";
+import { NAMES_3 } from "./names-3.mjs";
 
 const IDS = "mm cm m km um nm in ft yd mi nmi kg g mg ug t lb oz st ton_us ton_uk C F K R m3 l ml cl dl cm3 gal_us gal_uk qt_us pt_us pt_uk cup_us floz_us tbsp_us tsp_us in3 ft3 tsp_m tbsp_m cup_m m2 km2 cm2 ha acre ft2 in2 yd2 mi2 mps kmh mph kn fps s mst min h d wk yr bit B kB MB GB TB KiB MiB GiB TiB Mbit Gbit J kJ MJ cal kcal Wh kWh BTU Pa kPa MPa bar mbar atm psi torr mmHg inHg W kW MW hp ps btuh deg rad grad turn Hz kHz MHz GHz rpm l100 mpgus mpguk kml N kN kgf lbf".split(" ");
 
-export const EXTRA_NAMES = { ...NAMES_1, ...NAMES_2 };
+export const EXTRA_NAMES = { ...NAMES_1, ...NAMES_2, ...NAMES_3 };
 
 const SLUGS = {
   id: {
@@ -25,6 +26,22 @@ const SLUGS = {
   pcm: {
     in: "inch", ft: "fut", mi: "mail", nmi: "mail-sea", l: "lita", gal_us: "galon-us", gal_uk: "galon-uk",
     s: "sekond", min: "minit", h: "awa", cm: "cm"
+  },
+  ha: {
+    in: "inci", ft: "kafa", yd: "yadi", mi: "mil", nmi: "mil-teku", t: "tan", lb: "laba", oz: "awns",
+    l: "lita", gal_us: "galan-amurka", gal_uk: "galan-biritaniya", s: "sakan", min: "minti", h: "awa",
+    d: "rana", wk: "mako", yr: "shekara", m: "mita", km: "kilomita"
+  },
+  tr: {
+    in: "inc", ft: "fit", yd: "yarda", mi: "mil", nmi: "deniz-mili", lb: "libre", oz: "ons", l: "litre",
+    gal_us: "galon-abd", gal_uk: "galon-ing", s: "saniye", min: "dakika", h: "saat", d: "gun", wk: "hafta",
+    yr: "yil", ha: "hektar", acre: "akre", hp: "beygir", ps: "metrik-beygir", deg: "derece", m: "metre",
+    km: "kilometre", t: "ton"
+  },
+  tl: {
+    in: "pulgada", ft: "talampakan", yd: "yarda", mi: "milya", nmi: "milya-dagat", t: "tonelada",
+    lb: "libra", oz: "onsa", l: "litro", gal_us: "galon-us", gal_uk: "galon-uk", s: "segundo",
+    min: "minuto", h: "oras", d: "araw", wk: "linggo", yr: "taon", hp: "kabayo", ps: "kabayo-metriko"
   }
 };
 

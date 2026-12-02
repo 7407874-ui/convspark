@@ -67,7 +67,16 @@ test("each published language finds centimetres to inches", () => {
     ja: ["cm から インチ", "cm-kara-inches/"],
     pcm: ["cm to inch", "cm-to-inch/"],
     mr: ["cm पासून इंच", "cm-pasun-inches/"],
-    vi: ["cm sang inch", "cm-sang-inch/"]
+    vi: ["cm sang inch", "cm-sang-inch/"],
+    te: ["cm నుండి అంగుళం", "cm-nundi-inches/"],
+    ha: ["cm zuwa inci", "cm-zuwa-inci/"],
+    tr: ["cm den inç", "cm-den-inc/"],
+    pnb: ["cm توں انچ", "cm-ton-inches/"],
+    tl: ["cm sa pulgada", "cm-sa-pulgada/"],
+    ta: ["cm இருந்து அங்குலம்", "cm-irunthu-inches/"],
+    fa: ["cm به اینچ", "cm-be-inches/"],
+    ko: ["cm 에서 인치", "cm-eseo-inches/"],
+    th: ["cm เป็น นิ้ว", "cm-pen-inches/"]
   };
   for (const [lang, [query, path]] of Object.entries(cases)) {
     const file = join(root, lang, "search.json");

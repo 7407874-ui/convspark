@@ -1,6 +1,6 @@
 # ConvSpark
 
-Enhetsomvandlare som en statisk sajt: HTML, CSS och vanlig JavaScript. Ingen backend, inget konto och inga anrop till andra servrar. Just nu publiceras **svenska och engelska**. Översättningar för ytterligare 19 språk ligger redan i `src/`, men de byggs inte förrän de läggs till i listan över aktiva språk.
+Enhetsomvandlare som en statisk sajt: HTML, CSS och vanlig JavaScript. Ingen backend, inget konto och inga anrop till andra servrar. Sajten publicerar samma 39 språk som Tomato25, i samma ordning i språkväljaren. Engelska (en) använder USA-flaggan. Engelska (UK) är ett eget val med koden en-GB. Arabiska, urdu, persiska och västpunjabi (pnb) är höger-till-vänster.
 
 Sajten publiceras på <https://convspark.com/>. GitHub Pages läser filen `CNAME` i roten. När den är aktiv skickas `https://7407874-ui.github.io/convspark/` vidare till domänen.
 
@@ -18,7 +18,7 @@ Generatorn skriver färdiga sidor i repots rot. GitHub Pages ska inte bygga någ
 
 ## Lägga till språk, enhet eller omvandling
 
-1. **Språk.** Översättningarna finns redan för 21 språk i `src/i18n-a.mjs`, `src/i18n-b.mjs` och `src/i18n-c.mjs`. Enhetsnamn och sluggar finns i `src/units-a.mjs`, `src/units-b.mjs` och `src/units-c.mjs`. Lägg språkkoden i `ACTIVE_LANGS` i `src/meta.mjs` (till exempel `"de"`) och kör generatorn igen. Språkväxlaren, hreflang och sitemap följer den listan.
+1. **Språk.** De 21 ursprungliga språken ligger i `src/i18n-a.mjs`, `src/i18n-b.mjs`, `src/i18n-c.mjs` och `src/units-*.mjs`. en-GB skapas från engelskan med brittisk stavning. Övriga språk ligger i `src/i18n-d.mjs`, `src/i18n-e.mjs`, `src/i18n-f.mjs` och `src/names-*.mjs`. Publicerade språk är `ACTIVE_LANGS` i `src/meta.mjs`, i Tomato25-ordning. Lägg en kod där och kör generatorn igen. Språkväljaren, hreflang och sitemap följer listan. `RTL_LANGS` sätter `dir="rtl"`.
 2. **Enhet.** Lägg en post i rätt `src/units-*.mjs` med faktor mot SI-enheten, symbol, namn och slugg på alla förberedda språk. Temperatur använder `affine` (kelvin). Bränsleförbrukning som går åt andra hållet använder `reciprocal`. Lägg id:t i kategorins lista i `src/units.mjs`.
 3. **Omvandlingssida.** Lägg ett par i `src/pairs.mjs`. `home: true` visar det på startsidan. Kör sedan generatorn.
 

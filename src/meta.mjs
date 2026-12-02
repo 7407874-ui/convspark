@@ -19,7 +19,8 @@ export const LANG_ORDER = [
 export const LANGS = [
   ...CORE_LANGS,
   "en-GB",
-  "ar", "bn", "id", "ur", "ja", "pcm", "mr", "vi"
+  "ar", "bn", "id", "ur", "ja", "pcm", "mr", "vi",
+  "te", "ha", "tr", "pnb", "tl", "ta", "fa", "ko", "th"
 ];
 
 /** Right-to-left pages. Layout follows the dir attribute. */
@@ -32,7 +33,8 @@ export const RTL_LANGS = new Set(["ar", "ur", "fa", "pnb"]);
 const READY = new Set([
   "en", "en-GB", "de", "fr", "es", "no", "fi", "pt", "zh", "hi",
   "ru", "sv", "uk", "hu", "cs", "it", "sw", "pl", "et", "lt", "lv", "da",
-  "ar", "bn", "id", "ur", "ja", "pcm", "mr", "vi"
+  "ar", "bn", "id", "ur", "ja", "pcm", "mr", "vi",
+  "te", "ha", "tr", "pnb", "tl", "ta", "fa", "ko", "th"
 ]);
 
 export const ACTIVE_LANGS = LANG_ORDER.filter((code) => READY.has(code));
