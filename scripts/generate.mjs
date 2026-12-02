@@ -684,7 +684,6 @@ ${themeBoot}
   </script>
   <noscript>
     <p><a href="${SITE}/">convspark.com</a></p>
-    <p><a href="https://7407874-ui.github.io/convspark/">7407874-ui.github.io/convspark</a></p>
   </noscript>
 </main>
 <script>

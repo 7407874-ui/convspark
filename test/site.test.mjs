@@ -26,7 +26,7 @@ test("only Swedish and English are published", () => {
     const present = existsSync(join(root, lang, "index.html"));
     assert.equal(present, ACTIVE_LANGS.includes(lang), lang);
   }
-  assert.equal(existsSync(join(root, "CNAME")), false);
+  assert.equal(readFileSync(join(root, "CNAME"), "utf8"), "convspark.com\n");
 });
 
 test("internal links resolve and scripts stay local", () => {
@@ -64,7 +64,11 @@ test("hreflang, canonical and sitemap stay consistent", () => {
   assert.equal(locs.length, htmlFiles.filter((file) => !file.endsWith(`${join(root, "404.html")}`)).length);
   const config = readFileSync(join(root, "assets/config.js"), "utf8");
   assert.match(config, /ADS_ENABLED:\s*false/);
-  assert.match(readFileSync(join(root, "robots.txt"), "utf8"), /Sitemap: https:\/\/convspark\.com\/sitemap\.xml/);
+  const robots = readFileSync(join(root, "robots.txt"), "utf8");
+  assert.match(robots, /Sitemap: https:\/\/convspark\.com\/sitemap\.xml/);
+  assert.equal(robots.includes("github.io"), false);
+  assert.equal(sitemap.includes("github.io/convspark"), false);
+  assert.equal(sitemap.includes("https://convspark.com/convspark/"), false);
   for (const file of htmlFiles) {
     if (file.endsWith("404.html")) {
       assert.match(readFileSync(file, "utf8"), /noindex/);
@@ -77,6 +81,8 @@ test("hreflang, canonical and sitemap stay consistent", () => {
     assert.ok(alternates.includes("x-default"), rel(file));
     assert.equal(alternates.length, 3, rel(file));
     assert.match(html, /rel="canonical" href="https:\/\/convspark\.com\//);
+    assert.equal(html.includes("github.io/convspark"), false, rel(file));
+    assert.equal(html.includes("https://convspark.com/convspark/"), false, rel(file));
     for (const code of ["de", "fr", "uk", "zh"]) {
       assert.equal(html.includes(`hreflang="${code}"`), false, rel(file));
     }

@@ -2,9 +2,7 @@
 
 Enhetsomvandlare som en statisk sajt: HTML, CSS och vanlig JavaScript. Ingen backend, inget konto och inga anrop till andra servrar. Just nu publiceras **svenska och engelska**. Översättningar för ytterligare 19 språk ligger redan i `src/`, men de byggs inte förrän de läggs till i listan över aktiva språk.
 
-Förhandsvisning, när GitHub Pages är påslaget: <https://7407874-ui.github.io/convspark/>
-
-Produktionsadress, när DNS pekar hit: <https://convspark.com/>
+Sajten publiceras på <https://convspark.com/>. GitHub Pages läser filen `CNAME` i roten. När den är aktiv skickas `https://7407874-ui.github.io/convspark/` vidare till domänen.
 
 ## Köra generatorn och testerna
 
@@ -62,47 +60,27 @@ Byt ut exemplet mot nätverkets riktiga kod och lägg själva annonsmärkningen 
 
 ## Domänen convspark.com
 
-Gör inget av det här i det här repot. Det är inställningar hos Hostup, eller hos Cloudflare om du hellre använder dem, och i GitHub.
+Domänen ligger redan på Cloudflares namnservrar `jake.ns.cloudflare.com` och `ullis.ns.cloudflare.com`. DNS ändras i Cloudflare, inte hos Hostup. Repot innehåller redan `CNAME` med raden `convspark.com`. Rör inte namnservrarna.
 
-### CNAME-filen
+### DNS i Cloudflare
 
-`CNAME` med `convspark.com` är **inte** incheckad. Med den filen skickar GitHub Pages besökare från `https://7407874-ui.github.io/convspark/` till domänen. Innan DNS svarar slutar förhandsvisningen att fungera. Lägg till filen först när domänen pekar rätt:
+I Cloudflare → DNS → Records för `convspark.com`, med proxystatus **DNS only** (grått moln), inte proxat orange moln:
 
-1. Skapa en fil `CNAME` i repots rot med exakt innehållet `convspark.com`.
-2. Committa och pusha till `main`.
-3. I GitHub: Settings → Pages → Custom domain: `convspark.com`, och slå på **Enforce HTTPS** när certifikatet finns.
+| Typ | Namn | Värde | Proxy |
+| --- | --- | --- | --- |
+| A | `@` | `185.199.108.153` | DNS only |
+| A | `@` | `185.199.109.153` | DNS only |
+| A | `@` | `185.199.110.153` | DNS only |
+| A | `@` | `185.199.111.153` | DNS only |
+| CNAME | `www` | `7407874-ui.github.io` | DNS only |
 
-### Peka domänen från Hostup
-
-Hos Hostup, DNS för `convspark.com`:
-
-| Typ | Namn | Värde |
-| --- | --- | --- |
-| A | `@` | `185.199.108.153` |
-| A | `@` | `185.199.109.153` |
-| A | `@` | `185.199.110.153` |
-| A | `@` | `185.199.111.153` |
-| CNAME | `www` | `7407874-ui.github.io` |
-
-Ta bort andra A- eller AAAA-poster på roten som pekar någon annanstans. Vänta tills det slår igenom, lägg sedan till `CNAME`-filen och slå på Enforce HTTPS.
-
-### Eller via Cloudflare
-
-1. Skapa ett konto på Cloudflare och lägg till zonen `convspark.com`.
-2. Byt namnservrarna hos Hostup till de två som Cloudflare visar.
-3. I Cloudflare DNS, samma poster som ovan. Proxyn (orange moln) kan vara på.
-4. SSL/TLS-läget ska vara **Full**.
-5. Lägg sedan till `CNAME`-filen i repot och slå på Enforce HTTPS hos GitHub.
+Ta bort andra A- eller AAAA-poster på `@` som pekar någon annanstans.
 
 ### GitHub Pages
 
-Pages ska deploya från grenen **main** och mappen **/ (root)**. Om det inte redan är på:
+Pages ska deploya från grenen **main** och mappen **/ (root)**. Custom domain är `convspark.com` (samma som `CNAME`).
 
-1. Öppna repot på GitHub.
-2. Settings → Pages.
-3. Build and deployment → Source: **Deploy from a branch**.
-4. Branch: **main**, folder: **/ (root)**.
-5. Spara.
+När DNS svarar och GitHub har utfärdat certifikatet: Settings → Pages → slå på **Enforce HTTPS**.
 
 ## Vad som finns
 
