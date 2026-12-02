@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ja" dir="ltr" data-lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta id="theme-color" name="theme-color" content="#f3efe6">
+<meta id="color-scheme" name="color-scheme" content="light dark">
+<script>
+(function () {
+  var mode = "auto";
+  try {
+    var stored = localStorage.getItem("convspark.theme");
+    if (stored === "light" || stored === "dark" || stored === "auto") mode = stored;
+  } catch (e) {}
+  var root = document.documentElement;
+  root.setAttribute("data-theme", mode);
+  var dark = mode === "dark" || (mode !== "light" && window.matchMedia("(prefers-color-scheme: dark)").matches);
+  root.style.colorScheme = dark ? "dark" : "light";
+  var theme = document.getElementById("theme-color");
+  if (theme) theme.setAttribute("content", dark ? "#141311" : "#f3efe6");
+  var scheme = document.getElementById("color-scheme");
+  if (scheme) scheme.setAttribute("content", mode === "auto" ? "light dark" : (dark ? "dark" : "light"));
+})();
+</script>
+<title>ConvSpark — 単位変換</title>
+<meta name="description" content="長さ、重さ、温度、体積などを変換。無料で、アカウントも追跡もありません。">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://convspark.com/ja/">
+<link rel="alternate" hreflang="en" href="https://convspark.com/en/">
+<link rel="alternate" hreflang="en-GB" href="https://convspark.com/en-GB/">
+<link rel="alternate" hreflang="de" href="https://convspark.com/de/">
+<link rel="alternate" hreflang="fr" href="https://convspark.com/fr/">
+<link rel="alternate" hreflang="es" href="https://convspark.com/es/">
+<link rel="alternate" hreflang="nb" href="https://convspark.com/no/">
+<link rel="alternate" hreflang="fi" href="https://convspark.com/fi/">
+<link rel="alternate" hreflang="pt" href="https://convspark.com/pt/">
+<link rel="alternate" hreflang="zh-Hans" href="https://convspark.com/zh/">
+<link rel="alternate" hreflang="hi" href="https://convspark.com/hi/">
+<link rel="alternate" hreflang="ru" href="https://convspark.com/ru/">
+<link rel="alternate" hreflang="sv" href="https://convspark.com/sv/">
+<link rel="alternate" hreflang="uk" href="https://convspark.com/uk/">
+<link rel="alternate" hreflang="hu" href="https://convspark.com/hu/">
+<link rel="alternate" hreflang="cs" href="https://convspark.com/cs/">
+<link rel="alternate" hreflang="it" href="https://convspark.com/it/">
+<link rel="alternate" hreflang="sw" href="https://convspark.com/sw/">
+<link rel="alternate" hreflang="pl" href="https://convspark.com/pl/">
+<link rel="alternate" hreflang="et" href="https://convspark.com/et/">
+<link rel="alternate" hreflang="lt" href="https://convspark.com/lt/">
+<link rel="alternate" hreflang="lv" href="https://convspark.com/lv/">
+<link rel="alternate" hreflang="da" href="https://convspark.com/da/">
+<link rel="alternate" hreflang="ar" href="https://convspark.com/ar/">
+<link rel="alternate" hreflang="bn" href="https://convspark.com/bn/">
+<link rel="alternate" hreflang="id" href="https://convspark.com/id/">
+<link rel="alternate" hreflang="ur" href="https://convspark.com/ur/">
+<link rel="alternate" hreflang="ja" href="https://convspark.com/ja/">
+<link rel="alternate" hreflang="pcm" href="https://convspark.com/pcm/">
+<link rel="alternate" hreflang="mr" href="https://convspark.com/mr/">
+<link rel="alternate" hreflang="vi" href="https://convspark.com/vi/">
+<link rel="alternate" hreflang="x-default" href="https://convspark.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ConvSpark">
+<meta property="og:title" content="ConvSpark — 単位変換">
+<meta property="og:description" content="長さ、重さ、温度、体積などを変換。無料で、アカウントも追跡もありません。">
+<meta property="og:url" content="https://convspark.com/ja/">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="ConvSpark — 単位変換">
+<meta name="twitter:description" content="長さ、重さ、温度、体積などを変換。無料で、アカウントも追跡もありません。">
+<link rel="icon" href="../assets/favicon.svg?v=48d353402f" type="image/svg+xml">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="stylesheet" href="../assets/style.css?v=48d353402f">
+<script>try{if(localStorage.getItem("convspark.consent"))document.documentElement.classList.add("consent-known");}catch(e){}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"ConvSpark","url":"https://convspark.com/ja/","inLanguage":"ja","potentialAction":{"@type":"SearchAction","target":"https://convspark.com/ja/?q={search_term_string}","query-input":"required name=search_term_string"}},{"@type":"WebApplication","name":"ConvSpark","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","url":"https://convspark.com/ja/","inLanguage":"ja","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}]}</script>
+</head>
+<body data-lang="ja" data-root="" data-search="search.json">
+<a class="skip" href="#content">本文へ</a>
+<div class="wrap">
+<aside id="suggest" class="banner" hidden>
+      <p id="suggest-text"></p>
+      <div class="banner-actions">
+        <button type="button" class="btn primary" id="suggest-yes"></button>
+        <button type="button" class="btn ghost" id="suggest-no"></button>
+      </div>
+    </aside>
+    <section id="consent" class="banner" aria-labelledby="consent-title">
+      <h2 id="consent-title">クッキーと保存</h2>
+      <p>ConvSpark はクッキーを置かず、広告・解析・第三者の内容を読み込みません。言語とこの選択はこの端末の localStorage に保存されます。後から広告や解析を足す場合も、許可したあとにだけ読み込まれます。</p>
+      <div class="banner-actions">
+        <button type="button" class="btn primary" id="consent-accept">すべて許可</button>
+        <button type="button" class="btn ghost" id="consent-necessary">必要なものだけ</button>
+        <button type="button" class="btn ghost" id="consent-settings" aria-expanded="false" aria-controls="consent-panel">設定</button>
+      </div>
+      <div id="consent-panel" hidden>
+        <div class="checks">
+          <label><input type="checkbox" checked disabled> <span><strong>必要</strong><br><span class="hint">この選択と言語を、この端末の localStorage に保存します。常にオンです。</span></span></label>
+          <label><input type="checkbox" id="consent-ads"> <span><strong>広告</strong><br><span class="hint">将来の広告ネットワーク用です。今は何も読み込みません。</span></span></label>
+          <label><input type="checkbox" id="consent-analytics"> <span><strong>解析</strong><br><span class="hint">将来の計測用です。今は何も読み込みません。</span></span></label>
+        </div>
+        <p><button type="button" class="btn primary" id="consent-save">選択を保存</button></p>
+      </div>
+    </section>
+<header class="top">
+      <a class="brand" href="../ja/"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+  <rect x="1" y="1" width="30" height="30" rx="8" fill="currentColor"/>
+  <path d="M7 18h5.2l1.6-4 2.7 7 1.7-4H25" fill="none" stroke="#fff7ef" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="23.5" cy="9" r="1.6" fill="#ffb089"/>
+</svg><span>ConvSpark</span></a>
+      <form class="search" role="search" action="../ja/" method="get">
+        <label class="sr-only" for="q">単位と変換を検索</label>
+        <input id="q" name="q" type="search" autocomplete="off" placeholder="検索。例: cm から インチ" aria-autocomplete="list" aria-controls="search-results" aria-expanded="false" data-empty="一致しません。">
+        <ul id="search-results" class="search-results" role="listbox" hidden></ul>
+      </form>
+      <div class="theme">
+        <button type="button" class="theme-btn" id="theme-button" aria-haspopup="menu" aria-expanded="false" aria-controls="theme-menu" aria-label="配色: 自動" data-label-group="配色" data-label-auto="自動" data-label-light="ライト" data-label-dark="ダーク">
+          <svg class="theme-icon theme-icon-auto" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 0 0 16z" fill="currentColor" stroke="none"/></svg>
+          <svg class="theme-icon theme-icon-light" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4 12H2M22 12h-2M5 5l1.5 1.5M17.5 17.5L19 19M19 5l-1.5 1.5M6.5 17.5L5 19"/></svg>
+          <svg class="theme-icon theme-icon-dark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 14.5A8.5 8.5 0 0 1 9.5 3 7 7 0 1 0 21 14.5z"/></svg>
+        </button>
+        <ul id="theme-menu" class="menu" role="menu" hidden>
+          <li role="none"><button type="button" role="menuitemradio" data-theme-choice="auto" aria-checked="true">自動</button></li>
+          <li role="none"><button type="button" role="menuitemradio" data-theme-choice="light" aria-checked="false">ライト</button></li>
+          <li role="none"><button type="button" role="menuitemradio" data-theme-choice="dark" aria-checked="false">ダーク</button></li>
+        </ul>
+      </div>
+      <nav class="lang" aria-label="言語">
+        <button type="button" class="lang-btn" data-lang-button aria-expanded="false" aria-controls="lang-menu">
+          <img class="flag" src="../assets/flags/ja.svg?v=48d353402f" alt="" width="20" height="14">
+          <span>日本語</span>
+        </button>
+        <ul id="lang-menu" class="menu" hidden><li><a href="../en/" hreflang="en" lang="en" data-lang="en"><img class="flag" src="../assets/flags/en.svg?v=48d353402f" alt="" width="20" height="14">English</a></li><li><a href="../en-GB/" hreflang="en-GB" lang="en-GB" data-lang="en-GB"><img class="flag" src="../assets/flags/en-GB.svg?v=48d353402f" alt="" width="20" height="14">English (UK)</a></li><li><a href="../de/" hreflang="de" lang="de" data-lang="de"><img class="flag" src="../assets/flags/de.svg?v=48d353402f" alt="" width="20" height="14">Deutsch</a></li><li><a href="../fr/" hreflang="fr" lang="fr" data-lang="fr"><img class="flag" src="../assets/flags/fr.svg?v=48d353402f" alt="" width="20" height="14">Français</a></li><li><a href="../es/" hreflang="es" lang="es" data-lang="es"><img class="flag" src="../assets/flags/es.svg?v=48d353402f" alt="" width="20" height="14">Español</a></li><li><a href="../no/" hreflang="nb" lang="nb" data-lang="no"><img class="flag" src="../assets/flags/no.svg?v=48d353402f" alt="" width="20" height="14">Norsk</a></li><li><a href="../fi/" hreflang="fi" lang="fi" data-lang="fi"><img class="flag" src="../assets/flags/fi.svg?v=48d353402f" alt="" width="20" height="14">Suomi</a></li><li><a href="../pt/" hreflang="pt" lang="pt" data-lang="pt"><img class="flag" src="../assets/flags/pt.svg?v=48d353402f" alt="" width="20" height="14">Português</a></li><li><a href="../zh/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh"><img class="flag" src="../assets/flags/zh.svg?v=48d353402f" alt="" width="20" height="14">中文</a></li><li><a href="../hi/" hreflang="hi" lang="hi" data-lang="hi"><img class="flag" src="../assets/flags/hi.svg?v=48d353402f" alt="" width="20" height="14">हिन्दी</a></li><li><a href="../ru/" hreflang="ru" lang="ru" data-lang="ru"><img class="flag" src="../assets/flags/ru.svg?v=48d353402f" alt="" width="20" height="14">Русский</a></li><li><a href="../sv/" hreflang="sv" lang="sv" data-lang="sv"><img class="flag" src="../assets/flags/sv.svg?v=48d353402f" alt="" width="20" height="14">Svenska</a></li><li><a href="../uk/" hreflang="uk" lang="uk" data-lang="uk"><img class="flag" src="../assets/flags/uk.svg?v=48d353402f" alt="" width="20" height="14">Українська</a></li><li><a href="../hu/" hreflang="hu" lang="hu" data-lang="hu"><img class="flag" src="../assets/flags/hu.svg?v=48d353402f" alt="" width="20" height="14">Magyar</a></li><li><a href="../cs/" hreflang="cs" lang="cs" data-lang="cs"><img class="flag" src="../assets/flags/cs.svg?v=48d353402f" alt="" width="20" height="14">Čeština</a></li><li><a href="../it/" hreflang="it" lang="it" data-lang="it"><img class="flag" src="../assets/flags/it.svg?v=48d353402f" alt="" width="20" height="14">Italiano</a></li><li><a href="../sw/" hreflang="sw" lang="sw" data-lang="sw"><img class="flag" src="../assets/flags/sw.svg?v=48d353402f" alt="" width="20" height="14">Kiswahili</a></li><li><a href="../pl/" hreflang="pl" lang="pl" data-lang="pl"><img class="flag" src="../assets/flags/pl.svg?v=48d353402f" alt="" width="20" height="14">Polski</a></li><li><a href="../et/" hreflang="et" lang="et" data-lang="et"><img class="flag" src="../assets/flags/et.svg?v=48d353402f" alt="" width="20" height="14">Eesti</a></li><li><a href="../lt/" hreflang="lt" lang="lt" data-lang="lt"><img class="flag" src="../assets/flags/lt.svg?v=48d353402f" alt="" width="20" height="14">Lietuvių</a></li><li><a href="../lv/" hreflang="lv" lang="lv" data-lang="lv"><img class="flag" src="../assets/flags/lv.svg?v=48d353402f" alt="" width="20" height="14">Latviešu</a></li><li><a href="../da/" hreflang="da" lang="da" data-lang="da"><img class="flag" src="../assets/flags/da.svg?v=48d353402f" alt="" width="20" height="14">Dansk</a></li><li><a href="../ar/" hreflang="ar" lang="ar" data-lang="ar"><img class="flag" src="../assets/flags/ar.svg?v=48d353402f" alt="" width="20" height="14">العربية</a></li><li><a href="../bn/" hreflang="bn" lang="bn" data-lang="bn"><img class="flag" src="../assets/flags/bn.svg?v=48d353402f" alt="" width="20" height="14">বাংলা</a></li><li><a href="../id/" hreflang="id" lang="id" data-lang="id"><img class="flag" src="../assets/flags/id.svg?v=48d353402f" alt="" width="20" height="14">Indonesia</a></li><li><a href="../ur/" hreflang="ur" lang="ur" data-lang="ur"><img class="flag" src="../assets/flags/ur.svg?v=48d353402f" alt="" width="20" height="14">اردو</a></li><li><a href="../ja/" hreflang="ja" lang="ja" data-lang="ja" aria-current="page"><img class="flag" src="../assets/flags/ja.svg?v=48d353402f" alt="" width="20" height="14">日本語</a></li><li><a href="../pcm/" hreflang="pcm" lang="pcm" data-lang="pcm"><img class="flag" src="../assets/flags/pcm.svg?v=48d353402f" alt="" width="20" height="14">Naijá</a></li><li><a href="../mr/" hreflang="mr" lang="mr" data-lang="mr"><img class="flag" src="../assets/flags/mr.svg?v=48d353402f" alt="" width="20" height="14">मराठी</a></li><li><a href="../vi/" hreflang="vi" lang="vi" data-lang="vi"><img class="flag" src="../assets/flags/vi.svg?v=48d353402f" alt="" width="20" height="14">Tiếng Việt</a></li></ul>
+      </nav>
+    </header>
+<aside class="ad-slot ad-top" data-ad-slot="top" hidden><p class="ad-label">広告</p><div class="ad-frame" data-ad-frame="top"></div></aside>
+<main id="content">
+<h1>単位変換</h1><p class="lead">ブラウザの中で完結する、わかりやすい単位変換。</p>
+    <div class="layout"><div class="primary">
+      <aside class="ad-slot ad-mid" data-ad-slot="mid" hidden><p class="ad-label">広告</p><div class="ad-frame" data-ad-frame="mid"></div></aside>
+      <section class="home-categories"><h2>カテゴリ</h2><div class="cards"><a class="card" href="length/"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h16v8H4z"/><path d="M8 8v3M12 8v4M16 8v3"/></svg></span><strong>長さ</strong><span>メートル、インチ、マイルなど。</span></a><a class="card" href="weight/"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v2"/><path d="M8 7h8l1 12H7L8 7z"/><path d="M9 11h6"/></svg></span><strong>重さ</strong><span>キログラム、ポンド、オンス、トン。</span></a><a class="card" href="temperature/"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14.5V6a2 2 0 1 1 4 0v8.5a3.5 3.5 0 1 1-4 0z"/><path d="M12 10v5"/></svg></span><strong>温度</strong><span>摂氏、華氏、ケルビン、ランキン。</span></a><a class="card" href="volume/"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4h8l-1 16H9L8 4z"/><path d="M8.5 9h7"/></svg></span><strong>体積</strong><span>リットル、ガロン、立方メートルなど。</span></a><a class="card" href="area/"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="5" width="14" height="14" rx="2"/><path d="M9 15l3-6 3 6"/></svg></span><strong>面積</strong><span>平方メートル、エーカー、ヘクタール。</span></a><a class="card" href="speed/"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 16a7 7 0 1 1 14 0"/><path d="M12 16l4-4"/><path d="M7 19h10"/></svg></span><strong>速さ</strong><span>km/h、mph、ノット、メートル毎秒。</span></a><a class="card" href="time/"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><path d="M12 8v4.5L15 15"/></svg></span><strong>時間</strong><span>秒、分、時間、日、年。</span></a><a class="card" href="data/"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="4" width="12" height="16" rx="2"/><path d="M9 8h6M9 12h6M9 16h3"/></svg></span><strong>データ</strong><span>バイトとビット。十進と二進の接頭辞。</span></a><a class="card" href="energy/"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M13 3L6 13h5l-1 8 8-12h-5l0-6z"/></svg></span><strong>エネルギー</strong><span>ジュール、カロリー、キロワット時、BTU。</span></a><a class="card" href="pressure/"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><path d="M12 12l3-4"/><path d="M12 7v1"/></svg></span><strong>圧力</strong><span>パスカル、バール、psi、気圧。</span></a><a class="card" href="power/"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M9 8V4M15 8V4"/><path d="M8 8h8v5a4 4 0 0 1-8 0V8z"/><path d="M12 17v3"/></svg></span><strong>仕事率</strong><span>ワット、キロワット、馬力。</span></a><a class="card" href="angle/"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 18h14"/><path d="M5 18L17 7"/><path d="M8 18a4 4 0 0 1 3.2-3.9"/></svg></span><strong>角度</strong><span>度、ラジアン、グラジアン。</span></a><a class="card" href="frequency/"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h2l2-5 3 10 2-5h2l2 3 1-1h2"/></svg></span><strong>周波数</strong><span>ヘルツと毎分回転数。</span></a><a class="card" href="fuel/"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s5 5.2 5 9a5 5 0 0 1-10 0c0-3.8 5-9 5-9z"/></svg></span><strong>燃費</strong><span>L/100 km、mpg、キロメートル毎リットル。</span></a><a class="card" href="force/"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h12"/><path d="M13 7l5 5-5 5"/><path d="M4 7v10"/></svg></span><strong>力</strong><span>ニュートン、重量キログラム、重量ポンド。</span></a><a class="card" href="cooking/"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M8 10h8v2a4 4 0 0 1-8 0v-2z"/><path d="M12 16v3M9 20h6"/><path d="M8 7V4M12 7V3M16 7V4"/></svg></span><strong>料理</strong><span>カップ、スプーン、ミリリットル。</span></a></div></section>
+      <section class="home-popular"><h2>よく使う変換</h2><div class="pills"><a href="cm-kara-inches/">センチメートル から インチ</a><a href="km-kara-miles/">キロメートル から マイル</a><a href="kg-kara-pounds/">キログラム から ポンド</a><a href="celsius-kara-fahrenheit/">摂氏 から 華氏</a><a href="liters-kara-gallons/">リットル から 米ガロン</a><a href="mps-kara-kmh/">メートル毎秒 から キロメートル毎時</a><a href="mb-kara-gb/">メガバイト から ギガバイト</a><a href="kwh-kara-mj/">キロワット時 から メガジュール</a><a href="bar-kara-psi/">バール から 重量ポンド毎平方インチ</a><a href="metric-hp-kara-kw/">メートル法馬力 から キロワット</a></div></section>
+      <aside class="ad-slot ad-bottom" data-ad-slot="bottom" hidden><p class="ad-label">広告</p><div class="ad-frame" data-ad-frame="bottom"></div></aside>
+    </div><aside class="sidebar"><aside class="ad-slot ad-side" data-ad-slot="side" hidden><p class="ad-label">広告</p><div class="ad-frame" data-ad-frame="side"></div></aside></aside></div>
+</main>
+<footer class="footer">
+      <nav aria-label="ConvSpark">
+        <a href="../ja/about/">このサイト</a>
+        <a href="../ja/privacy/">プライバシー</a>
+        <a id="report-problem" href="mailto:error@convspark.com" data-subject="不具合報告 convspark: " data-prompt="不具合を書いてください。何が起きて、何を期待していましたか？">不具合を報告</a>
+        <button type="button" class="text-link" id="cookie-settings">クッキー設定</button>
+      </nav>
+      <p>ConvSpark はブラウザの中だけで動きます。</p>
+    </footer>
+</div>
+<script src="../assets/config.js?v=48d353402f"></script>
+<script src="../assets/consent.js?v=48d353402f"></script>
+<script src="../assets/suggest.js?v=48d353402f"></script>
+<script type="module" src="../assets/app.js?v=48d353402f"></script>
+</body>
+</html>

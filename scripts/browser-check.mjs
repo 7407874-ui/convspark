@@ -550,6 +550,33 @@ await check("root routes to English", async () => {
   assert(href === "/en/" || href === "/en/index.html", href);
 });
 
+await check("Arabic page is right to left", async () => {
+  for (const width of [320, 375, 1280]) {
+    await setSize(width, 900);
+    await go(`http://127.0.0.1:${port}/ar/`);
+    const info = await evaluate(`(() => {
+      const root = document.documentElement;
+      const hreflang = [...document.querySelectorAll('link[rel="alternate"]')].map((node) => node.getAttribute("hreflang"));
+      const scroll = root.scrollWidth <= root.clientWidth + 1;
+      return { lang: root.lang, dir: root.dir, hreflang, scroll, title: document.title };
+    })()`);
+    assert(info.lang === "ar" && info.dir === "rtl", `${info.lang} ${info.dir}`);
+    assert(info.hreflang.includes("ar") && info.hreflang.includes("en-GB") && info.hreflang.includes("x-default"), info.hreflang.join(","));
+    assert(info.scroll, `scroll ${width}`);
+    assert(info.title.includes("محوّل"), info.title);
+    const hits = await evaluate(`(() => {
+      const field = document.getElementById("q");
+      field.value = "cm إلى بوصة";
+      field.dispatchEvent(new Event("input", { bubbles: true }));
+      return new Promise((resolve) => setTimeout(() => {
+        const link = document.querySelector("#search-results a");
+        resolve(link ? link.getAttribute("href") : "");
+      }, 400));
+    })()`);
+    assert(hits.includes("cm-ila-"), hits || "no arabic search hit");
+  }
+});
+
 await check("Chinese page has no horizontal scroll", async () => {
   for (const width of [320, 1280]) {
     await setSize(width, 900);

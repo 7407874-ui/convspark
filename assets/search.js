@@ -2,7 +2,8 @@
 
 const STOP = new Set([
   "till", "to", "para", "dao", "hadi", "ksi", "bol", "och", "and", "und",
-  "til", "na", "uz", "se", "en", "a", "y", "the"
+  "til", "na", "uz", "se", "en", "a", "y", "the",
+  "ke", "sa", "den", "be", "il", "te", "ki", "tu", "wa", "dan", "sang", "zuwa", "ila", "kara", "theke", "pen"
 ]);
 
 export function normalize(text, locale = "en") {

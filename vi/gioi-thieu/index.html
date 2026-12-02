@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="vi" dir="ltr" data-lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta id="theme-color" name="theme-color" content="#f3efe6">
+<meta id="color-scheme" name="color-scheme" content="light dark">
+<script>
+(function () {
+  var mode = "auto";
+  try {
+    var stored = localStorage.getItem("convspark.theme");
+    if (stored === "light" || stored === "dark" || stored === "auto") mode = stored;
+  } catch (e) {}
+  var root = document.documentElement;
+  root.setAttribute("data-theme", mode);
+  var dark = mode === "dark" || (mode !== "light" && window.matchMedia("(prefers-color-scheme: dark)").matches);
+  root.style.colorScheme = dark ? "dark" : "light";
+  var theme = document.getElementById("theme-color");
+  if (theme) theme.setAttribute("content", dark ? "#141311" : "#f3efe6");
+  var scheme = document.getElementById("color-scheme");
+  if (scheme) scheme.setAttribute("content", mode === "auto" ? "light dark" : (dark ? "dark" : "light"));
+})();
+</script>
+<title>Về ConvSpark – ConvSpark</title>
+<meta name="description" content="ConvSpark đổi các đơn vị hàng ngày trong trình duyệt. Không có tài khoản và không cần cài đặt.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://convspark.com/vi/gioi-thieu/">
+<link rel="alternate" hreflang="en" href="https://convspark.com/en/about/">
+<link rel="alternate" hreflang="en-GB" href="https://convspark.com/en-GB/about/">
+<link rel="alternate" hreflang="de" href="https://convspark.com/de/ueber/">
+<link rel="alternate" hreflang="fr" href="https://convspark.com/fr/a-propos/">
+<link rel="alternate" hreflang="es" href="https://convspark.com/es/acerca/">
+<link rel="alternate" hreflang="nb" href="https://convspark.com/no/om/">
+<link rel="alternate" hreflang="fi" href="https://convspark.com/fi/tietoa/">
+<link rel="alternate" hreflang="pt" href="https://convspark.com/pt/sobre/">
+<link rel="alternate" hreflang="zh-Hans" href="https://convspark.com/zh/guanyu/">
+<link rel="alternate" hreflang="hi" href="https://convspark.com/hi/hamare-bare/">
+<link rel="alternate" hreflang="ru" href="https://convspark.com/ru/o-sayte/">
+<link rel="alternate" hreflang="sv" href="https://convspark.com/sv/om/">
+<link rel="alternate" hreflang="uk" href="https://convspark.com/uk/pro-sait/">
+<link rel="alternate" hreflang="hu" href="https://convspark.com/hu/rolunk/">
+<link rel="alternate" hreflang="cs" href="https://convspark.com/cs/o-webu/">
+<link rel="alternate" hreflang="it" href="https://convspark.com/it/informazioni/">
+<link rel="alternate" hreflang="sw" href="https://convspark.com/sw/kuhusu/">
+<link rel="alternate" hreflang="pl" href="https://convspark.com/pl/o-stronie/">
+<link rel="alternate" hreflang="et" href="https://convspark.com/et/meist/">
+<link rel="alternate" hreflang="lt" href="https://convspark.com/lt/apie/">
+<link rel="alternate" hreflang="lv" href="https://convspark.com/lv/par-mums/">
+<link rel="alternate" hreflang="da" href="https://convspark.com/da/om/">
+<link rel="alternate" hreflang="ar" href="https://convspark.com/ar/about/">
+<link rel="alternate" hreflang="bn" href="https://convspark.com/bn/about/">
+<link rel="alternate" hreflang="id" href="https://convspark.com/id/tentang/">
+<link rel="alternate" hreflang="ur" href="https://convspark.com/ur/about/">
+<link rel="alternate" hreflang="ja" href="https://convspark.com/ja/about/">
+<link rel="alternate" hreflang="pcm" href="https://convspark.com/pcm/about/">
+<link rel="alternate" hreflang="mr" href="https://convspark.com/mr/about/">
+<link rel="alternate" hreflang="vi" href="https://convspark.com/vi/gioi-thieu/">
+<link rel="alternate" hreflang="x-default" href="https://convspark.com/en/about/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ConvSpark">
+<meta property="og:title" content="Về ConvSpark – ConvSpark">
+<meta property="og:description" content="ConvSpark đổi các đơn vị hàng ngày trong trình duyệt. Không có tài khoản và không cần cài đặt.">
+<meta property="og:url" content="https://convspark.com/vi/gioi-thieu/">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Về ConvSpark – ConvSpark">
+<meta name="twitter:description" content="ConvSpark đổi các đơn vị hàng ngày trong trình duyệt. Không có tài khoản và không cần cài đặt.">
+<link rel="icon" href="../../assets/favicon.svg?v=48d353402f" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="stylesheet" href="../../assets/style.css?v=48d353402f">
+<script>try{if(localStorage.getItem("convspark.consent"))document.documentElement.classList.add("consent-known");}catch(e){}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Trang chủ","item":"https://convspark.com/vi/"},{"@type":"ListItem","position":2,"name":"Giới thiệu","item":"https://convspark.com/vi/gioi-thieu/"}]}]}</script>
+</head>
+<body data-lang="vi" data-root="../" data-search="../search.json">
+<a class="skip" href="#content">Tới nội dung</a>
+<div class="wrap">
+<aside id="suggest" class="banner" hidden>
+      <p id="suggest-text"></p>
+      <div class="banner-actions">
+        <button type="button" class="btn primary" id="suggest-yes"></button>
+        <button type="button" class="btn ghost" id="suggest-no"></button>
+      </div>
+    </aside>
+    <section id="consent" class="banner" aria-labelledby="consent-title">
+      <h2 id="consent-title">Cookie và lưu trữ</h2>
+      <p>ConvSpark không đặt cookie và không tải quảng cáo, thống kê hay nội dung bên thứ ba. Lựa chọn ngôn ngữ và lựa chọn này được lưu trong localStorage trên thiết bị này. Nếu sau này có quảng cáo hoặc thống kê, chúng chỉ tải sau khi bạn cho phép.</p>
+      <div class="banner-actions">
+        <button type="button" class="btn primary" id="consent-accept">Chấp nhận tất cả</button>
+        <button type="button" class="btn ghost" id="consent-necessary">Chỉ phần cần</button>
+        <button type="button" class="btn ghost" id="consent-settings" aria-expanded="false" aria-controls="consent-panel">Cài đặt</button>
+      </div>
+      <div id="consent-panel" hidden>
+        <div class="checks">
+          <label><input type="checkbox" checked disabled> <span><strong>Cần thiết</strong><br><span class="hint">Lưu lựa chọn này và ngôn ngữ của bạn trong localStorage trên thiết bị này. Luôn bật.</span></span></label>
+          <label><input type="checkbox" id="consent-ads"> <span><strong>Quảng cáo</strong><br><span class="hint">Dành cho mạng quảng cáo sau này. Hôm nay không tải gì.</span></span></label>
+          <label><input type="checkbox" id="consent-analytics"> <span><strong>Thống kê</strong><br><span class="hint">Dành cho việc đo lường sau này. Hôm nay không tải gì.</span></span></label>
+        </div>
+        <p><button type="button" class="btn primary" id="consent-save">Lưu lựa chọn</button></p>
+      </div>
+    </section>
+<header class="top">
+      <a class="brand" href="../../vi/"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+  <rect x="1" y="1" width="30" height="30" rx="8" fill="currentColor"/>
+  <path d="M7 18h5.2l1.6-4 2.7 7 1.7-4H25" fill="none" stroke="#fff7ef" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="23.5" cy="9" r="1.6" fill="#ffb089"/>
+</svg><span>ConvSpark</span></a>
+      <form class="search" role="search" action="../../vi/" method="get">
+        <label class="sr-only" for="q">Tìm đơn vị và phép đổi</label>
+        <input id="q" name="q" type="search" autocomplete="off" placeholder="Tìm, ví dụ cm sang inch" aria-autocomplete="list" aria-controls="search-results" aria-expanded="false" data-empty="Không có kết quả.">
+        <ul id="search-results" class="search-results" role="listbox" hidden></ul>
+      </form>
+      <div class="theme">
+        <button type="button" class="theme-btn" id="theme-button" aria-haspopup="menu" aria-expanded="false" aria-controls="theme-menu" aria-label="Giao diện màu: Tự động" data-label-group="Giao diện màu" data-label-auto="Tự động" data-label-light="Sáng" data-label-dark="Tối">
+          <svg class="theme-icon theme-icon-auto" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 0 0 16z" fill="currentColor" stroke="none"/></svg>
+          <svg class="theme-icon theme-icon-light" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4 12H2M22 12h-2M5 5l1.5 1.5M17.5 17.5L19 19M19 5l-1.5 1.5M6.5 17.5L5 19"/></svg>
+          <svg class="theme-icon theme-icon-dark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 14.5A8.5 8.5 0 0 1 9.5 3 7 7 0 1 0 21 14.5z"/></svg>
+        </button>
+        <ul id="theme-menu" class="menu" role="menu" hidden>
+          <li role="none"><button type="button" role="menuitemradio" data-theme-choice="auto" aria-checked="true">Tự động</button></li>
+          <li role="none"><button type="button" role="menuitemradio" data-theme-choice="light" aria-checked="false">Sáng</button></li>
+          <li role="none"><button type="button" role="menuitemradio" data-theme-choice="dark" aria-checked="false">Tối</button></li>
+        </ul>
+      </div>
+      <nav class="lang" aria-label="Ngôn ngữ">
+        <button type="button" class="lang-btn" data-lang-button aria-expanded="false" aria-controls="lang-menu">
+          <img class="flag" src="../../assets/flags/vi.svg?v=48d353402f" alt="" width="20" height="14">
+          <span>Tiếng Việt</span>
+        </button>
+        <ul id="lang-menu" class="menu" hidden><li><a href="../../en/about/" hreflang="en" lang="en" data-lang="en"><img class="flag" src="../../assets/flags/en.svg?v=48d353402f" alt="" width="20" height="14">English</a></li><li><a href="../../en-GB/about/" hreflang="en-GB" lang="en-GB" data-lang="en-GB"><img class="flag" src="../../assets/flags/en-GB.svg?v=48d353402f" alt="" width="20" height="14">English (UK)</a></li><li><a href="../../de/ueber/" hreflang="de" lang="de" data-lang="de"><img class="flag" src="../../assets/flags/de.svg?v=48d353402f" alt="" width="20" height="14">Deutsch</a></li><li><a href="../../fr/a-propos/" hreflang="fr" lang="fr" data-lang="fr"><img class="flag" src="../../assets/flags/fr.svg?v=48d353402f" alt="" width="20" height="14">Français</a></li><li><a href="../../es/acerca/" hreflang="es" lang="es" data-lang="es"><img class="flag" src="../../assets/flags/es.svg?v=48d353402f" alt="" width="20" height="14">Español</a></li><li><a href="../../no/om/" hreflang="nb" lang="nb" data-lang="no"><img class="flag" src="../../assets/flags/no.svg?v=48d353402f" alt="" width="20" height="14">Norsk</a></li><li><a href="../../fi/tietoa/" hreflang="fi" lang="fi" data-lang="fi"><img class="flag" src="../../assets/flags/fi.svg?v=48d353402f" alt="" width="20" height="14">Suomi</a></li><li><a href="../../pt/sobre/" hreflang="pt" lang="pt" data-lang="pt"><img class="flag" src="../../assets/flags/pt.svg?v=48d353402f" alt="" width="20" height="14">Português</a></li><li><a href="../../zh/guanyu/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh"><img class="flag" src="../../assets/flags/zh.svg?v=48d353402f" alt="" width="20" height="14">中文</a></li><li><a href="../../hi/hamare-bare/" hreflang="hi" lang="hi" data-lang="hi"><img class="flag" src="../../assets/flags/hi.svg?v=48d353402f" alt="" width="20" height="14">हिन्दी</a></li><li><a href="../../ru/o-sayte/" hreflang="ru" lang="ru" data-lang="ru"><img class="flag" src="../../assets/flags/ru.svg?v=48d353402f" alt="" width="20" height="14">Русский</a></li><li><a href="../../sv/om/" hreflang="sv" lang="sv" data-lang="sv"><img class="flag" src="../../assets/flags/sv.svg?v=48d353402f" alt="" width="20" height="14">Svenska</a></li><li><a href="../../uk/pro-sait/" hreflang="uk" lang="uk" data-lang="uk"><img class="flag" src="../../assets/flags/uk.svg?v=48d353402f" alt="" width="20" height="14">Українська</a></li><li><a href="../../hu/rolunk/" hreflang="hu" lang="hu" data-lang="hu"><img class="flag" src="../../assets/flags/hu.svg?v=48d353402f" alt="" width="20" height="14">Magyar</a></li><li><a href="../../cs/o-webu/" hreflang="cs" lang="cs" data-lang="cs"><img class="flag" src="../../assets/flags/cs.svg?v=48d353402f" alt="" width="20" height="14">Čeština</a></li><li><a href="../../it/informazioni/" hreflang="it" lang="it" data-lang="it"><img class="flag" src="../../assets/flags/it.svg?v=48d353402f" alt="" width="20" height="14">Italiano</a></li><li><a href="../../sw/kuhusu/" hreflang="sw" lang="sw" data-lang="sw"><img class="flag" src="../../assets/flags/sw.svg?v=48d353402f" alt="" width="20" height="14">Kiswahili</a></li><li><a href="../../pl/o-stronie/" hreflang="pl" lang="pl" data-lang="pl"><img class="flag" src="../../assets/flags/pl.svg?v=48d353402f" alt="" width="20" height="14">Polski</a></li><li><a href="../../et/meist/" hreflang="et" lang="et" data-lang="et"><img class="flag" src="../../assets/flags/et.svg?v=48d353402f" alt="" width="20" height="14">Eesti</a></li><li><a href="../../lt/apie/" hreflang="lt" lang="lt" data-lang="lt"><img class="flag" src="../../assets/flags/lt.svg?v=48d353402f" alt="" width="20" height="14">Lietuvių</a></li><li><a href="../../lv/par-mums/" hreflang="lv" lang="lv" data-lang="lv"><img class="flag" src="../../assets/flags/lv.svg?v=48d353402f" alt="" width="20" height="14">Latviešu</a></li><li><a href="../../da/om/" hreflang="da" lang="da" data-lang="da"><img class="flag" src="../../assets/flags/da.svg?v=48d353402f" alt="" width="20" height="14">Dansk</a></li><li><a href="../../ar/about/" hreflang="ar" lang="ar" data-lang="ar"><img class="flag" src="../../assets/flags/ar.svg?v=48d353402f" alt="" width="20" height="14">العربية</a></li><li><a href="../../bn/about/" hreflang="bn" lang="bn" data-lang="bn"><img class="flag" src="../../assets/flags/bn.svg?v=48d353402f" alt="" width="20" height="14">বাংলা</a></li><li><a href="../../id/tentang/" hreflang="id" lang="id" data-lang="id"><img class="flag" src="../../assets/flags/id.svg?v=48d353402f" alt="" width="20" height="14">Indonesia</a></li><li><a href="../../ur/about/" hreflang="ur" lang="ur" data-lang="ur"><img class="flag" src="../../assets/flags/ur.svg?v=48d353402f" alt="" width="20" height="14">اردو</a></li><li><a href="../../ja/about/" hreflang="ja" lang="ja" data-lang="ja"><img class="flag" src="../../assets/flags/ja.svg?v=48d353402f" alt="" width="20" height="14">日本語</a></li><li><a href="../../pcm/about/" hreflang="pcm" lang="pcm" data-lang="pcm"><img class="flag" src="../../assets/flags/pcm.svg?v=48d353402f" alt="" width="20" height="14">Naijá</a></li><li><a href="../../mr/about/" hreflang="mr" lang="mr" data-lang="mr"><img class="flag" src="../../assets/flags/mr.svg?v=48d353402f" alt="" width="20" height="14">मराठी</a></li><li><a href="../../vi/gioi-thieu/" hreflang="vi" lang="vi" data-lang="vi" aria-current="page"><img class="flag" src="../../assets/flags/vi.svg?v=48d353402f" alt="" width="20" height="14">Tiếng Việt</a></li></ul>
+      </nav>
+    </header>
+<aside class="ad-slot ad-top" data-ad-slot="top" hidden><p class="ad-label">Quảng cáo</p><div class="ad-frame" data-ad-frame="top"></div></aside>
+<main id="content">
+<nav class="crumbs" aria-label="Đường dẫn"><ol><li><a href="../../vi/">Trang chủ</a></li><li aria-current="page">Giới thiệu</li></ol></nav>
+      <h1>Về ConvSpark</h1>
+      <p>ConvSpark đổi các đơn vị hàng ngày trong trình duyệt. Không có tài khoản và không cần cài đặt.</p><p>Đơn vị tuyến tính dùng hệ số quốc tế chính xác: 1 inch = 2,54 cm, 1 pound = 0,45359237 kg, 1 gallon Mỹ = 3,785411784 lít và 1 dặm = 1,609344 km. Nhiệt độ dùng công thức chuẩn. Mức tiêu thụ nhiên liệu đi ngược lại: mpg cao hơn nghĩa là L/100 km thấp hơn.</p><p>Tiền tố dữ liệu thập phân (kB, MB, GB) là lũy thừa của 1.000. Tiền tố nhị phân (KiB, MiB, GiB) là lũy thừa của 1.024. Mã lực mét là 735,49875 watt. Mã lực cơ là 745,6998715822702 watt. Một năm ở đây là 365,25 ngày.</p>
+      <aside class="ad-slot ad-bottom" data-ad-slot="bottom" hidden><p class="ad-label">Quảng cáo</p><div class="ad-frame" data-ad-frame="bottom"></div></aside>
+</main>
+<footer class="footer">
+      <nav aria-label="ConvSpark">
+        <a href="../../vi/gioi-thieu/">Giới thiệu</a>
+        <a href="../../vi/quyen-rieng-tu/">Quyền riêng tư</a>
+        <a id="report-problem" href="mailto:error@convspark.com" data-subject="Báo lỗi convspark: " data-prompt="Mô tả lỗi. Chuyện gì đã xảy ra, và bạn mong đợi điều gì?">Báo lỗi</a>
+        <button type="button" class="text-link" id="cookie-settings">Cài đặt cookie</button>
+      </nav>
+      <p>ConvSpark chạy hoàn toàn trong trình duyệt của bạn.</p>
+    </footer>
+</div>
+<script src="../../assets/config.js?v=48d353402f"></script>
+<script src="../../assets/consent.js?v=48d353402f"></script>
+<script src="../../assets/suggest.js?v=48d353402f"></script>
+<script type="module" src="../../assets/app.js?v=48d353402f"></script>
+</body>
+</html>

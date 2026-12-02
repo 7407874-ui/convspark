@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pcm" dir="ltr" data-lang="pcm">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta id="theme-color" name="theme-color" content="#f3efe6">
+<meta id="color-scheme" name="color-scheme" content="light dark">
+<script>
+(function () {
+  var mode = "auto";
+  try {
+    var stored = localStorage.getItem("convspark.theme");
+    if (stored === "light" || stored === "dark" || stored === "auto") mode = stored;
+  } catch (e) {}
+  var root = document.documentElement;
+  root.setAttribute("data-theme", mode);
+  var dark = mode === "dark" || (mode !== "light" && window.matchMedia("(prefers-color-scheme: dark)").matches);
+  root.style.colorScheme = dark ? "dark" : "light";
+  var theme = document.getElementById("theme-color");
+  if (theme) theme.setAttribute("content", dark ? "#141311" : "#f3efe6");
+  var scheme = document.getElementById("color-scheme");
+  if (scheme) scheme.setAttribute("content", mode === "auto" ? "light dark" : (dark ? "dark" : "light"));
+})();
+</script>
+<title>Privacy – ConvSpark</title>
+<meta name="description" content="This site no dey set cookies. Pages no dey call server and dem no load third-party scripts, fonts, ads or analytics.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://convspark.com/pcm/privacy/">
+<link rel="alternate" hreflang="en" href="https://convspark.com/en/privacy/">
+<link rel="alternate" hreflang="en-GB" href="https://convspark.com/en-GB/privacy/">
+<link rel="alternate" hreflang="de" href="https://convspark.com/de/datenschutz/">
+<link rel="alternate" hreflang="fr" href="https://convspark.com/fr/confidentialite/">
+<link rel="alternate" hreflang="es" href="https://convspark.com/es/privacidad/">
+<link rel="alternate" hreflang="nb" href="https://convspark.com/no/personvern/">
+<link rel="alternate" hreflang="fi" href="https://convspark.com/fi/tietosuoja/">
+<link rel="alternate" hreflang="pt" href="https://convspark.com/pt/privacidade/">
+<link rel="alternate" hreflang="zh-Hans" href="https://convspark.com/zh/yinsi/">
+<link rel="alternate" hreflang="hi" href="https://convspark.com/hi/gopniyata/">
+<link rel="alternate" hreflang="ru" href="https://convspark.com/ru/privatnost/">
+<link rel="alternate" hreflang="sv" href="https://convspark.com/sv/integritet/">
+<link rel="alternate" hreflang="uk" href="https://convspark.com/uk/pryvatnist/">
+<link rel="alternate" hreflang="hu" href="https://convspark.com/hu/adatvedelem/">
+<link rel="alternate" hreflang="cs" href="https://convspark.com/cs/soukromi/">
+<link rel="alternate" hreflang="it" href="https://convspark.com/it/privacy/">
+<link rel="alternate" hreflang="sw" href="https://convspark.com/sw/faragha/">
+<link rel="alternate" hreflang="pl" href="https://convspark.com/pl/prywatnosc/">
+<link rel="alternate" hreflang="et" href="https://convspark.com/et/privaatsus/">
+<link rel="alternate" hreflang="lt" href="https://convspark.com/lt/privatumas/">
+<link rel="alternate" hreflang="lv" href="https://convspark.com/lv/privatums/">
+<link rel="alternate" hreflang="da" href="https://convspark.com/da/privatliv/">
+<link rel="alternate" hreflang="ar" href="https://convspark.com/ar/privacy/">
+<link rel="alternate" hreflang="bn" href="https://convspark.com/bn/privacy/">
+<link rel="alternate" hreflang="id" href="https://convspark.com/id/privasi/">
+<link rel="alternate" hreflang="ur" href="https://convspark.com/ur/privacy/">
+<link rel="alternate" hreflang="ja" href="https://convspark.com/ja/privacy/">
+<link rel="alternate" hreflang="pcm" href="https://convspark.com/pcm/privacy/">
+<link rel="alternate" hreflang="mr" href="https://convspark.com/mr/privacy/">
+<link rel="alternate" hreflang="vi" href="https://convspark.com/vi/quyen-rieng-tu/">
+<link rel="alternate" hreflang="x-default" href="https://convspark.com/en/privacy/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ConvSpark">
+<meta property="og:title" content="Privacy – ConvSpark">
+<meta property="og:description" content="This site no dey set cookies. Pages no dey call server and dem no load third-party scripts, fonts, ads or analytics.">
+<meta property="og:url" content="https://convspark.com/pcm/privacy/">
+<meta property="og:locale" content="pcm_NG">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Privacy – ConvSpark">
+<meta name="twitter:description" content="This site no dey set cookies. Pages no dey call server and dem no load third-party scripts, fonts, ads or analytics.">
+<link rel="icon" href="../../assets/favicon.svg?v=48d353402f" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="stylesheet" href="../../assets/style.css?v=48d353402f">
+<script>try{if(localStorage.getItem("convspark.consent"))document.documentElement.classList.add("consent-known");}catch(e){}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://convspark.com/pcm/"},{"@type":"ListItem","position":2,"name":"Privacy","item":"https://convspark.com/pcm/privacy/"}]}]}</script>
+</head>
+<body data-lang="pcm" data-root="../" data-search="../search.json">
+<a class="skip" href="#content">Skip to content</a>
+<div class="wrap">
+<aside id="suggest" class="banner" hidden>
+      <p id="suggest-text"></p>
+      <div class="banner-actions">
+        <button type="button" class="btn primary" id="suggest-yes"></button>
+        <button type="button" class="btn ghost" id="suggest-no"></button>
+      </div>
+    </aside>
+    <section id="consent" class="banner" aria-labelledby="consent-title">
+      <h2 id="consent-title">Cookies and storage</h2>
+      <p>ConvSpark no dey set cookies and e no load ads, analytics or other third-party content. Your language and this choice dey localStorage for this device. If ads or analytics come later, dem load only after you allow am.</p>
+      <div class="banner-actions">
+        <button type="button" class="btn primary" id="consent-accept">Accept all</button>
+        <button type="button" class="btn ghost" id="consent-necessary">Necessary only</button>
+        <button type="button" class="btn ghost" id="consent-settings" aria-expanded="false" aria-controls="consent-panel">Settings</button>
+      </div>
+      <div id="consent-panel" hidden>
+        <div class="checks">
+          <label><input type="checkbox" checked disabled> <span><strong>Necessary</strong><br><span class="hint">E store this choice and your language for localStorage on this device. E dey always on.</span></span></label>
+          <label><input type="checkbox" id="consent-ads"> <span><strong>Ads</strong><br><span class="hint">E dey reserved for future ad network. Nothing dey load today.</span></span></label>
+          <label><input type="checkbox" id="consent-analytics"> <span><strong>Analytics</strong><br><span class="hint">E dey reserved for future measurement. Nothing dey load today.</span></span></label>
+        </div>
+        <p><button type="button" class="btn primary" id="consent-save">Save choices</button></p>
+      </div>
+    </section>
+<header class="top">
+      <a class="brand" href="../../pcm/"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+  <rect x="1" y="1" width="30" height="30" rx="8" fill="currentColor"/>
+  <path d="M7 18h5.2l1.6-4 2.7 7 1.7-4H25" fill="none" stroke="#fff7ef" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="23.5" cy="9" r="1.6" fill="#ffb089"/>
+</svg><span>ConvSpark</span></a>
+      <form class="search" role="search" action="../../pcm/" method="get">
+        <label class="sr-only" for="q">Find units and conversions</label>
+        <input id="q" name="q" type="search" autocomplete="off" placeholder="Search, like cm to inch" aria-autocomplete="list" aria-controls="search-results" aria-expanded="false" data-empty="Nothing match.">
+        <ul id="search-results" class="search-results" role="listbox" hidden></ul>
+      </form>
+      <div class="theme">
+        <button type="button" class="theme-btn" id="theme-button" aria-haspopup="menu" aria-expanded="false" aria-controls="theme-menu" aria-label="Color theme: Auto" data-label-group="Color theme" data-label-auto="Auto" data-label-light="Light" data-label-dark="Dark">
+          <svg class="theme-icon theme-icon-auto" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 0 0 16z" fill="currentColor" stroke="none"/></svg>
+          <svg class="theme-icon theme-icon-light" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4 12H2M22 12h-2M5 5l1.5 1.5M17.5 17.5L19 19M19 5l-1.5 1.5M6.5 17.5L5 19"/></svg>
+          <svg class="theme-icon theme-icon-dark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 14.5A8.5 8.5 0 0 1 9.5 3 7 7 0 1 0 21 14.5z"/></svg>
+        </button>
+        <ul id="theme-menu" class="menu" role="menu" hidden>
+          <li role="none"><button type="button" role="menuitemradio" data-theme-choice="auto" aria-checked="true">Auto</button></li>
+          <li role="none"><button type="button" role="menuitemradio" data-theme-choice="light" aria-checked="false">Light</button></li>
+          <li role="none"><button type="button" role="menuitemradio" data-theme-choice="dark" aria-checked="false">Dark</button></li>
+        </ul>
+      </div>
+      <nav class="lang" aria-label="Language">
+        <button type="button" class="lang-btn" data-lang-button aria-expanded="false" aria-controls="lang-menu">
+          <img class="flag" src="../../assets/flags/pcm.svg?v=48d353402f" alt="" width="20" height="14">
+          <span>Naijá</span>
+        </button>
+        <ul id="lang-menu" class="menu" hidden><li><a href="../../en/privacy/" hreflang="en" lang="en" data-lang="en"><img class="flag" src="../../assets/flags/en.svg?v=48d353402f" alt="" width="20" height="14">English</a></li><li><a href="../../en-GB/privacy/" hreflang="en-GB" lang="en-GB" data-lang="en-GB"><img class="flag" src="../../assets/flags/en-GB.svg?v=48d353402f" alt="" width="20" height="14">English (UK)</a></li><li><a href="../../de/datenschutz/" hreflang="de" lang="de" data-lang="de"><img class="flag" src="../../assets/flags/de.svg?v=48d353402f" alt="" width="20" height="14">Deutsch</a></li><li><a href="../../fr/confidentialite/" hreflang="fr" lang="fr" data-lang="fr"><img class="flag" src="../../assets/flags/fr.svg?v=48d353402f" alt="" width="20" height="14">Français</a></li><li><a href="../../es/privacidad/" hreflang="es" lang="es" data-lang="es"><img class="flag" src="../../assets/flags/es.svg?v=48d353402f" alt="" width="20" height="14">Español</a></li><li><a href="../../no/personvern/" hreflang="nb" lang="nb" data-lang="no"><img class="flag" src="../../assets/flags/no.svg?v=48d353402f" alt="" width="20" height="14">Norsk</a></li><li><a href="../../fi/tietosuoja/" hreflang="fi" lang="fi" data-lang="fi"><img class="flag" src="../../assets/flags/fi.svg?v=48d353402f" alt="" width="20" height="14">Suomi</a></li><li><a href="../../pt/privacidade/" hreflang="pt" lang="pt" data-lang="pt"><img class="flag" src="../../assets/flags/pt.svg?v=48d353402f" alt="" width="20" height="14">Português</a></li><li><a href="../../zh/yinsi/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh"><img class="flag" src="../../assets/flags/zh.svg?v=48d353402f" alt="" width="20" height="14">中文</a></li><li><a href="../../hi/gopniyata/" hreflang="hi" lang="hi" data-lang="hi"><img class="flag" src="../../assets/flags/hi.svg?v=48d353402f" alt="" width="20" height="14">हिन्दी</a></li><li><a href="../../ru/privatnost/" hreflang="ru" lang="ru" data-lang="ru"><img class="flag" src="../../assets/flags/ru.svg?v=48d353402f" alt="" width="20" height="14">Русский</a></li><li><a href="../../sv/integritet/" hreflang="sv" lang="sv" data-lang="sv"><img class="flag" src="../../assets/flags/sv.svg?v=48d353402f" alt="" width="20" height="14">Svenska</a></li><li><a href="../../uk/pryvatnist/" hreflang="uk" lang="uk" data-lang="uk"><img class="flag" src="../../assets/flags/uk.svg?v=48d353402f" alt="" width="20" height="14">Українська</a></li><li><a href="../../hu/adatvedelem/" hreflang="hu" lang="hu" data-lang="hu"><img class="flag" src="../../assets/flags/hu.svg?v=48d353402f" alt="" width="20" height="14">Magyar</a></li><li><a href="../../cs/soukromi/" hreflang="cs" lang="cs" data-lang="cs"><img class="flag" src="../../assets/flags/cs.svg?v=48d353402f" alt="" width="20" height="14">Čeština</a></li><li><a href="../../it/privacy/" hreflang="it" lang="it" data-lang="it"><img class="flag" src="../../assets/flags/it.svg?v=48d353402f" alt="" width="20" height="14">Italiano</a></li><li><a href="../../sw/faragha/" hreflang="sw" lang="sw" data-lang="sw"><img class="flag" src="../../assets/flags/sw.svg?v=48d353402f" alt="" width="20" height="14">Kiswahili</a></li><li><a href="../../pl/prywatnosc/" hreflang="pl" lang="pl" data-lang="pl"><img class="flag" src="../../assets/flags/pl.svg?v=48d353402f" alt="" width="20" height="14">Polski</a></li><li><a href="../../et/privaatsus/" hreflang="et" lang="et" data-lang="et"><img class="flag" src="../../assets/flags/et.svg?v=48d353402f" alt="" width="20" height="14">Eesti</a></li><li><a href="../../lt/privatumas/" hreflang="lt" lang="lt" data-lang="lt"><img class="flag" src="../../assets/flags/lt.svg?v=48d353402f" alt="" width="20" height="14">Lietuvių</a></li><li><a href="../../lv/privatums/" hreflang="lv" lang="lv" data-lang="lv"><img class="flag" src="../../assets/flags/lv.svg?v=48d353402f" alt="" width="20" height="14">Latviešu</a></li><li><a href="../../da/privatliv/" hreflang="da" lang="da" data-lang="da"><img class="flag" src="../../assets/flags/da.svg?v=48d353402f" alt="" width="20" height="14">Dansk</a></li><li><a href="../../ar/privacy/" hreflang="ar" lang="ar" data-lang="ar"><img class="flag" src="../../assets/flags/ar.svg?v=48d353402f" alt="" width="20" height="14">العربية</a></li><li><a href="../../bn/privacy/" hreflang="bn" lang="bn" data-lang="bn"><img class="flag" src="../../assets/flags/bn.svg?v=48d353402f" alt="" width="20" height="14">বাংলা</a></li><li><a href="../../id/privasi/" hreflang="id" lang="id" data-lang="id"><img class="flag" src="../../assets/flags/id.svg?v=48d353402f" alt="" width="20" height="14">Indonesia</a></li><li><a href="../../ur/privacy/" hreflang="ur" lang="ur" data-lang="ur"><img class="flag" src="../../assets/flags/ur.svg?v=48d353402f" alt="" width="20" height="14">اردو</a></li><li><a href="../../ja/privacy/" hreflang="ja" lang="ja" data-lang="ja"><img class="flag" src="../../assets/flags/ja.svg?v=48d353402f" alt="" width="20" height="14">日本語</a></li><li><a href="../../pcm/privacy/" hreflang="pcm" lang="pcm" data-lang="pcm" aria-current="page"><img class="flag" src="../../assets/flags/pcm.svg?v=48d353402f" alt="" width="20" height="14">Naijá</a></li><li><a href="../../mr/privacy/" hreflang="mr" lang="mr" data-lang="mr"><img class="flag" src="../../assets/flags/mr.svg?v=48d353402f" alt="" width="20" height="14">मराठी</a></li><li><a href="../../vi/quyen-rieng-tu/" hreflang="vi" lang="vi" data-lang="vi"><img class="flag" src="../../assets/flags/vi.svg?v=48d353402f" alt="" width="20" height="14">Tiếng Việt</a></li></ul>
+      </nav>
+    </header>
+<aside class="ad-slot ad-top" data-ad-slot="top" hidden><p class="ad-label">Ad</p><div class="ad-frame" data-ad-frame="top"></div></aside>
+<main id="content">
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../pcm/">Home</a></li><li aria-current="page">Privacy</li></ol></nav>
+      <h1>Privacy</h1>
+      <p>This site no dey set cookies. Pages no dey call server and dem no load third-party scripts, fonts, ads or analytics.</p><p>Two things fit stay for localStorage on your device: your answer here and your language choice. If you clear site data, dem go comot. The ad and analytics switches no do anything until script dey, and that script fit load only after you agree.</p><p>The footer link “Cookie settings” go open the same choices again.</p>
+      <aside class="ad-slot ad-bottom" data-ad-slot="bottom" hidden><p class="ad-label">Ad</p><div class="ad-frame" data-ad-frame="bottom"></div></aside>
+</main>
+<footer class="footer">
+      <nav aria-label="ConvSpark">
+        <a href="../../pcm/about/">About</a>
+        <a href="../../pcm/privacy/">Privacy</a>
+        <a id="report-problem" href="mailto:error@convspark.com" data-subject="Problem report convspark: " data-prompt="Talk the problem. Wetin happen, and wetin you expect?">Report problem</a>
+        <button type="button" class="text-link" id="cookie-settings">Cookie settings</button>
+      </nav>
+      <p>ConvSpark dey run inside your browser.</p>
+    </footer>
+</div>
+<script src="../../assets/config.js?v=48d353402f"></script>
+<script src="../../assets/consent.js?v=48d353402f"></script>
+<script src="../../assets/suggest.js?v=48d353402f"></script>
+<script type="module" src="../../assets/app.js?v=48d353402f"></script>
+</body>
+</html>

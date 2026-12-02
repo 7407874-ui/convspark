@@ -59,7 +59,15 @@ test("each published language finds centimetres to inches", () => {
     et: ["cm toll", "cm-st-tollid/"],
     lt: ["cm colis", "cm-i-coliai/"],
     lv: ["cm colla", "cm-uz-collas/"],
-    da: ["cm til tommer", "cm-til-tommer/"]
+    da: ["cm til tommer", "cm-til-tommer/"],
+    ar: ["cm إلى بوصة", "cm-ila-inches/"],
+    bn: ["cm থেকে ইঞ্চি", "cm-theke-inches/"],
+    id: ["cm ke inci", "cm-ke-inci/"],
+    ur: ["cm سے انچ", "cm-se-inches/"],
+    ja: ["cm から インチ", "cm-kara-inches/"],
+    pcm: ["cm to inch", "cm-to-inch/"],
+    mr: ["cm पासून इंच", "cm-pasun-inches/"],
+    vi: ["cm sang inch", "cm-sang-inch/"]
   };
   for (const [lang, [query, path]] of Object.entries(cases)) {
     const file = join(root, lang, "search.json");

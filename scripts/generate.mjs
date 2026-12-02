@@ -143,16 +143,20 @@ const themeBoot = `<meta id="theme-color" name="theme-color" content="#f3efe6">
 
 function themeControl(ui) {
   const icon = (cls, body) => `<svg class="theme-icon ${cls}" viewBox="0 0 24 24" aria-hidden="true" focusable="false">${body}</svg>`;
+  const group = ui.themeGroup || UI.en.themeGroup;
+  const auto = ui.themeAuto || UI.en.themeAuto;
+  const light = ui.themeLight || UI.en.themeLight;
+  const dark = ui.themeDark || UI.en.themeDark;
   return `<div class="theme">
-        <button type="button" class="theme-btn" id="theme-button" aria-haspopup="menu" aria-expanded="false" aria-controls="theme-menu" aria-label="${esc(ui.themeGroup)}: ${esc(ui.themeAuto)}" data-label-group="${esc(ui.themeGroup)}" data-label-auto="${esc(ui.themeAuto)}" data-label-light="${esc(ui.themeLight)}" data-label-dark="${esc(ui.themeDark)}">
+        <button type="button" class="theme-btn" id="theme-button" aria-haspopup="menu" aria-expanded="false" aria-controls="theme-menu" aria-label="${esc(group)}: ${esc(auto)}" data-label-group="${esc(group)}" data-label-auto="${esc(auto)}" data-label-light="${esc(light)}" data-label-dark="${esc(dark)}">
           ${icon("theme-icon-auto", '<circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 0 0 16z" fill="currentColor" stroke="none"/>')}
           ${icon("theme-icon-light", '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4 12H2M22 12h-2M5 5l1.5 1.5M17.5 17.5L19 19M19 5l-1.5 1.5M6.5 17.5L5 19"/>')}
           ${icon("theme-icon-dark", '<path d="M21 14.5A8.5 8.5 0 0 1 9.5 3 7 7 0 1 0 21 14.5z"/>')}
         </button>
         <ul id="theme-menu" class="menu" role="menu" hidden>
-          <li role="none"><button type="button" role="menuitemradio" data-theme-choice="auto" aria-checked="true">${esc(ui.themeAuto)}</button></li>
-          <li role="none"><button type="button" role="menuitemradio" data-theme-choice="light" aria-checked="false">${esc(ui.themeLight)}</button></li>
-          <li role="none"><button type="button" role="menuitemradio" data-theme-choice="dark" aria-checked="false">${esc(ui.themeDark)}</button></li>
+          <li role="none"><button type="button" role="menuitemradio" data-theme-choice="auto" aria-checked="true">${esc(auto)}</button></li>
+          <li role="none"><button type="button" role="menuitemradio" data-theme-choice="light" aria-checked="false">${esc(light)}</button></li>
+          <li role="none"><button type="button" role="menuitemradio" data-theme-choice="dark" aria-checked="false">${esc(dark)}</button></li>
         </ul>
       </div>`;
 }

@@ -16,7 +16,11 @@ export const LANG_ORDER = [
  * Languages with complete unit names and UI packs.
  * en-GB is cloned from English. Later languages are merged from unit-extra and i18n-extra.
  */
-export const LANGS = [...CORE_LANGS, "en-GB"];
+export const LANGS = [
+  ...CORE_LANGS,
+  "en-GB",
+  "ar", "bn", "id", "ur", "ja", "pcm", "mr", "vi"
+];
 
 /** Right-to-left pages. Layout follows the dir attribute. */
 export const RTL_LANGS = new Set(["ar", "ur", "fa", "pnb"]);
@@ -27,7 +31,8 @@ export const RTL_LANGS = new Set(["ar", "ur", "fa", "pnb"]);
  */
 const READY = new Set([
   "en", "en-GB", "de", "fr", "es", "no", "fi", "pt", "zh", "hi",
-  "ru", "sv", "uk", "hu", "cs", "it", "sw", "pl", "et", "lt", "lv", "da"
+  "ru", "sv", "uk", "hu", "cs", "it", "sw", "pl", "et", "lt", "lv", "da",
+  "ar", "bn", "id", "ur", "ja", "pcm", "mr", "vi"
 ]);
 
 export const ACTIVE_LANGS = LANG_ORDER.filter((code) => READY.has(code));

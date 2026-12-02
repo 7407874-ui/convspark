@@ -1,10 +1,12 @@
 import { PACK_A } from "./i18n-a.mjs";
 import { PACK_B } from "./i18n-b.mjs";
 import { PACK_C } from "./i18n-c.mjs";
+import { PACK_D } from "./i18n-d.mjs";
+import { PACK_E } from "./i18n-e.mjs";
 import { LANGS } from "./meta.mjs";
 import { CATEGORIES } from "./units.mjs";
 
-export const UI = { ...PACK_A, ...PACK_B, ...PACK_C };
+export const UI = { ...PACK_A, ...PACK_B, ...PACK_C, ...PACK_D, ...PACK_E };
 
 function british(text) {
   return text

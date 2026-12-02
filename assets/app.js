@@ -1,10 +1,10 @@
-import { convert, describeConversion, formatNumber, tidy } from "./convert.js?v=4476dbb0a5";
-import { rankItems } from "./search.js?v=4476dbb0a5";
+import { convert, describeConversion, formatNumber, tidy } from "./convert.js?v=48d353402f";
+import { rankItems } from "./search.js?v=48d353402f";
 
 const root = document.body.dataset.root || "";
 const pageLang = document.documentElement.dataset.lang || "";
 const locale = document.documentElement.lang || "en";
-const LANGS = ["en","en-GB","de","fr","es","no","fi","pt","zh","hi","ru","sv","uk","hu","cs","it","sw","pl","et","lt","lv","da"];
+const LANGS = ["en","en-GB","de","fr","es","no","fi","pt","zh","hi","ru","sv","uk","hu","cs","it","sw","pl","et","lt","lv","da","ar","bn","id","ur","ja","pcm","mr","vi"];
 
 function mapLang(tag) {
   if (!tag) return null;
