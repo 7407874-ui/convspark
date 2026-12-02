@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found – ConvSpark</title>
+<meta name="robots" content="noindex">
+<script>
+(function () {
+  var path = location.pathname;
+  var marker = "/convspark/";
+  var index = path.indexOf(marker);
+  var root = index !== -1 ? path.slice(0, index + marker.length) : "/";
+  document.write('<link rel="icon" href="' + root + 'assets/favicon.svg">');
+  document.write('<link rel="stylesheet" href="' + root + 'assets/style.css?v=528e03509a">');
+  window.__ROOT = root;
+})();
+</script>
+</head>
+<body>
+<main class="wrap" id="content">
+  <h1>Page not found</h1>
+  <p>That page does not exist. Choose a language to continue.</p>
+  <ul class="lang-list" id="missing-langs"></ul>
+  <noscript>
+    <p><a href="https://convspark.com/">convspark.com</a></p>
+    <p><a href="https://7407874-ui.github.io/convspark/">7407874-ui.github.io/convspark</a></p>
+  </noscript>
+</main>
+<script>
+(function () {
+  var root = window.__ROOT || "/";
+  var langs = [{"id":"sv","name":"Svenska"},{"id":"en","name":"English"}];
+  var list = document.getElementById("missing-langs");
+  langs.forEach(function (lang) {
+    var item = document.createElement("li");
+    var link = document.createElement("a");
+    link.href = root + lang.id + "/";
+    link.textContent = lang.name;
+    item.appendChild(link);
+    list.appendChild(item);
+  });
+})();
+</script>
+</body>
+</html>

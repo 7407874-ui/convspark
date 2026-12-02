@@ -1,0 +1,92 @@
+import assert from "node:assert/strict";
+import { existsSync, readFileSync, readdirSync, statSync } from "node:fs";
+import { dirname, join, normalize } from "node:path";
+import test from "node:test";
+import { ACTIVE_LANGS, LANGS } from "../src/meta.mjs";
+
+const root = join(import.meta.dirname, "..");
+const htmlFiles = [];
+
+function walk(dir) {
+  for (const entry of readdirSync(dir)) {
+    if (entry === "node_modules" || entry === ".git" || entry === "src") continue;
+    const full = join(dir, entry);
+    if (statSync(full).isDirectory()) walk(full);
+    else if (entry.endsWith(".html")) htmlFiles.push(full);
+  }
+}
+walk(root);
+
+function rel(file) {
+  return file.slice(root.length + 1).replaceAll("\\", "/");
+}
+
+test("only Swedish and English are published", () => {
+  for (const lang of LANGS) {
+    const present = existsSync(join(root, lang, "index.html"));
+    assert.equal(present, ACTIVE_LANGS.includes(lang), lang);
+  }
+  assert.equal(existsSync(join(root, "CNAME")), false);
+});
+
+test("internal links resolve and scripts stay local", () => {
+  const missing = [];
+  const externalScripts = [];
+  for (const file of htmlFiles) {
+    if (file.endsWith(`${join(root, "404.html")}`)) continue;
+    const html = readFileSync(file, "utf8");
+    if (/adsbygoogle|googlesyndication|google-analytics|gtag\(/.test(html)) {
+      externalScripts.push(rel(file));
+    }
+    for (const match of html.matchAll(/\s(?:href|src)="([^"]+)"/g)) {
+      const href = match[1];
+      if (href.startsWith("http://") || href.startsWith("https://") || href.startsWith("#") || href.startsWith("data:")) {
+        if ((href.startsWith("http://") || href.startsWith("https://")) && /<script[^>]+src=/.test(match[0]) === false) {
+          const script = new RegExp(`<script[^>]+src="${href.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}"`);
+          if (script.test(html)) externalScripts.push(`${rel(file)} ${href}`);
+        }
+        continue;
+      }
+      const clean = href.split("#")[0].split("?")[0];
+      if (!clean) continue;
+      const target = normalize(join(dirname(file), clean));
+      const candidate = clean.endsWith("/") ? join(target, "index.html") : target;
+      if (!existsSync(candidate)) missing.push(`${rel(file)} -> ${href}`);
+    }
+  }
+  assert.deepEqual(externalScripts, []);
+  assert.deepEqual(missing.slice(0, 20), [], `${missing.length} missing links`);
+});
+
+test("hreflang, canonical and sitemap stay consistent", () => {
+  const sitemap = readFileSync(join(root, "sitemap.xml"), "utf8");
+  const locs = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((match) => match[1]);
+  assert.equal(locs.length, htmlFiles.filter((file) => !file.endsWith(`${join(root, "404.html")}`)).length);
+  const config = readFileSync(join(root, "assets/config.js"), "utf8");
+  assert.match(config, /ADS_ENABLED:\s*false/);
+  assert.match(readFileSync(join(root, "robots.txt"), "utf8"), /Sitemap: https:\/\/convspark\.com\/sitemap\.xml/);
+  for (const file of htmlFiles) {
+    if (file.endsWith("404.html")) {
+      assert.match(readFileSync(file, "utf8"), /noindex/);
+      continue;
+    }
+    const html = readFileSync(file, "utf8");
+    const alternates = [...html.matchAll(/hreflang="([^"]+)" href="([^"]+)"/g)].map((match) => match[1]);
+    assert.ok(alternates.includes("sv"), rel(file));
+    assert.ok(alternates.includes("en"), rel(file));
+    assert.ok(alternates.includes("x-default"), rel(file));
+    assert.equal(alternates.length, 3, rel(file));
+    assert.match(html, /rel="canonical" href="https:\/\/convspark\.com\//);
+    for (const code of ["de", "fr", "uk", "zh"]) {
+      assert.equal(html.includes(`hreflang="${code}"`), false, rel(file));
+    }
+  }
+  assert.match(readFileSync(join(root, "en", "inches-to-cm", "index.html"), "utf8"), /2\.54/);
+  assert.match(readFileSync(join(root, "sv", "tum-till-cm", "index.html"), "utf8"), /2,54/);
+  assert.equal(existsSync(join(root, "en", "search.json")), true);
+  assert.equal(existsSync(join(root, "sv", "search.json")), true);
+  const enMenu = readFileSync(join(root, "en", "index.html"), "utf8");
+  assert.match(enMenu, /data-lang="sv"/);
+  assert.match(enMenu, /data-lang="en"/);
+  assert.equal(enMenu.includes('data-lang="de"'), false);
+});

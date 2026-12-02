@@ -1,0 +1,11 @@
+{
+  "name": "convspark",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "generate": "node scripts/generate.mjs",
+    "test": "node --test test/convert.test.mjs test/site.test.mjs",
+    "test:site": "node --test test/site.test.mjs",
+    "test:browser": "node scripts/browser-check.mjs"
+  }
+}

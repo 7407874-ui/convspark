@@ -1,0 +1,1 @@
+window.CONVSPARK_SUGGEST = {"sv":{"text":"Det ser ut som att du är från Sverige. Vill du använda svenska eller behålla engelska?","yes":"Svenska","no":"Engelska"},"en":{"text":"It looks like you are from an English-speaking country. Keep English?","yes":"English","no":"English"}};

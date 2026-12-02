@@ -1,0 +1,1341 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://convspark.com/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/om/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/om/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/about/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/integritet/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/integritet/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/privacy/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/langd/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/langd/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/length/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/length/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/vikt/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/vikt/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/weight/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/weight/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/temperatur/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/temperatur/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/temperature/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/temperature/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/volym/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/volym/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/volume/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/volume/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/area/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/area/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/area/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/area/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/hastighet/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/hastighet/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/speed/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/speed/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/tid/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/tid/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/time/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/time/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/data/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/data/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/data/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/data/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/energi/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/energi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/energy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/energy/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/tryck/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/tryck/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/pressure/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/pressure/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/effekt/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/effekt/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/power/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/power/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/vinkel/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/vinkel/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/angle/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/angle/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/frekvens/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/frekvens/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/frequency/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/frequency/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/bransle/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/bransle/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/fuel/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/fuel/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/kraft/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/kraft/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/force/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/force/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/matlagning/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/matlagning/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/cooking/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/cooking/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/about/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/om/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/about/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/integritet/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/privacy/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/length/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/langd/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/length/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/length/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/weight/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/vikt/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/weight/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/weight/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/temperature/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/temperatur/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/temperature/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/temperature/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/volume/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/volym/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/volume/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/volume/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/area/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/area/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/area/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/area/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/speed/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/hastighet/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/speed/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/speed/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/time/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/tid/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/time/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/time/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/data/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/data/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/data/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/data/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/energy/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/energi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/energy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/energy/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/pressure/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/tryck/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/pressure/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/pressure/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/power/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/effekt/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/power/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/power/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/angle/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/vinkel/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/angle/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/angle/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/frequency/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/frekvens/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/frequency/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/frequency/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/fuel/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/bransle/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/fuel/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/fuel/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/force/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/kraft/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/force/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/force/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/cooking/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/matlagning/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/cooking/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/cooking/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/cm-till-tum/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/cm-till-tum/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/cm-to-inches/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/cm-to-inches/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/cm-to-inches/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/cm-till-tum/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/cm-to-inches/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/cm-to-inches/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/tum-till-cm/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/tum-till-cm/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/inches-to-cm/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/inches-to-cm/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/inches-to-cm/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/tum-till-cm/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/inches-to-cm/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/inches-to-cm/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/km-till-engelska-mil/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/km-till-engelska-mil/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/km-to-miles/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/km-to-miles/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/km-to-miles/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/km-till-engelska-mil/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/km-to-miles/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/km-to-miles/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/engelska-mil-till-km/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/engelska-mil-till-km/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/miles-to-km/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/miles-to-km/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/miles-to-km/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/engelska-mil-till-km/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/miles-to-km/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/miles-to-km/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/m-till-fot/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/m-till-fot/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/m-to-feet/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/m-to-feet/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/m-to-feet/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/m-till-fot/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/m-to-feet/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/m-to-feet/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/fot-till-m/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/fot-till-m/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/feet-to-m/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/feet-to-m/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/feet-to-m/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/fot-till-m/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/feet-to-m/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/feet-to-m/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/m-till-yard/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/m-till-yard/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/m-to-yards/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/m-to-yards/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/m-to-yards/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/m-till-yard/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/m-to-yards/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/m-to-yards/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/yard-till-m/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/yard-till-m/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/yards-to-m/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/yards-to-m/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/yards-to-m/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/yard-till-m/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/yards-to-m/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/yards-to-m/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/mm-till-tum/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/mm-till-tum/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/mm-to-inches/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/mm-to-inches/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/mm-to-inches/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/mm-till-tum/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/mm-to-inches/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/mm-to-inches/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/nautiska-mil-till-km/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/nautiska-mil-till-km/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/nautical-miles-to-km/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/nautical-miles-to-km/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/nautical-miles-to-km/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/nautiska-mil-till-km/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/nautical-miles-to-km/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/nautical-miles-to-km/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/cm-till-m/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/cm-till-m/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/cm-to-m/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/cm-to-m/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/cm-to-m/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/cm-till-m/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/cm-to-m/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/cm-to-m/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/kg-till-pund/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/kg-till-pund/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/kg-to-pounds/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/kg-to-pounds/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/kg-to-pounds/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/kg-till-pund/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/kg-to-pounds/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/kg-to-pounds/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/pund-till-kg/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/pund-till-kg/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/pounds-to-kg/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/pounds-to-kg/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/pounds-to-kg/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/pund-till-kg/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/pounds-to-kg/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/pounds-to-kg/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/g-till-uns/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/g-till-uns/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/g-to-ounces/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/g-to-ounces/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/g-to-ounces/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/g-till-uns/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/g-to-ounces/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/g-to-ounces/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/uns-till-g/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/uns-till-g/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/ounces-to-g/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/ounces-to-g/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/ounces-to-g/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/uns-till-g/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/ounces-to-g/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/ounces-to-g/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/kg-till-stone/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/kg-till-stone/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/kg-to-stone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/kg-to-stone/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/kg-to-stone/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/kg-till-stone/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/kg-to-stone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/kg-to-stone/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/g-till-kg/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/g-till-kg/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/g-to-kg/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/g-to-kg/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/g-to-kg/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/g-till-kg/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/g-to-kg/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/g-to-kg/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/ton-till-pund/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/ton-till-pund/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/tonnes-to-pounds/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/tonnes-to-pounds/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/tonnes-to-pounds/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/ton-till-pund/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/tonnes-to-pounds/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/tonnes-to-pounds/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/mg-till-g/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/mg-till-g/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/mg-to-g/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/mg-to-g/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/mg-to-g/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/mg-till-g/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/mg-to-g/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/mg-to-g/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/celsius-till-fahrenheit/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/celsius-till-fahrenheit/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/celsius-to-fahrenheit/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/celsius-to-fahrenheit/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/celsius-to-fahrenheit/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/celsius-till-fahrenheit/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/celsius-to-fahrenheit/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/celsius-to-fahrenheit/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/fahrenheit-till-celsius/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/fahrenheit-till-celsius/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/fahrenheit-to-celsius/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/fahrenheit-to-celsius/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/fahrenheit-to-celsius/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/fahrenheit-till-celsius/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/fahrenheit-to-celsius/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/fahrenheit-to-celsius/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/celsius-till-kelvin/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/celsius-till-kelvin/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/celsius-to-kelvin/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/celsius-to-kelvin/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/celsius-to-kelvin/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/celsius-till-kelvin/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/celsius-to-kelvin/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/celsius-to-kelvin/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/kelvin-till-celsius/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/kelvin-till-celsius/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/kelvin-to-celsius/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/kelvin-to-celsius/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/kelvin-to-celsius/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/kelvin-till-celsius/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/kelvin-to-celsius/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/kelvin-to-celsius/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/fahrenheit-till-kelvin/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/fahrenheit-till-kelvin/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/fahrenheit-to-kelvin/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/fahrenheit-to-kelvin/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/fahrenheit-to-kelvin/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/fahrenheit-till-kelvin/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/fahrenheit-to-kelvin/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/fahrenheit-to-kelvin/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/liter-till-gallon/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/liter-till-gallon/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/liters-to-gallons/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/liters-to-gallons/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/liters-to-gallons/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/liter-till-gallon/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/liters-to-gallons/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/liters-to-gallons/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/gallon-till-liter/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/gallon-till-liter/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/gallons-to-liters/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/gallons-to-liters/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/gallons-to-liters/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/gallon-till-liter/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/gallons-to-liters/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/gallons-to-liters/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/ml-till-liter/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/ml-till-liter/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/ml-to-liters/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/ml-to-liters/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/ml-to-liters/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/ml-till-liter/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/ml-to-liters/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/ml-to-liters/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/liter-till-ml/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/liter-till-ml/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/liters-to-ml/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/liters-to-ml/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/liters-to-ml/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/liter-till-ml/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/liters-to-ml/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/liters-to-ml/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/uk-gallon-till-liter/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/uk-gallon-till-liter/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/uk-gallons-to-liters/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/uk-gallons-to-liters/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/uk-gallons-to-liters/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/uk-gallon-till-liter/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/uk-gallons-to-liters/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/uk-gallons-to-liters/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/m3-till-liter/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/m3-till-liter/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/m3-to-liters/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/m3-to-liters/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/m3-to-liters/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/m3-till-liter/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/m3-to-liters/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/m3-to-liters/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/floz-till-ml/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/floz-till-ml/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/fluid-ounces-to-ml/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/fluid-ounces-to-ml/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/fluid-ounces-to-ml/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/floz-till-ml/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/fluid-ounces-to-ml/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/fluid-ounces-to-ml/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/kubikfot-till-liter/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/kubikfot-till-liter/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/cubic-feet-to-liters/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/cubic-feet-to-liters/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/cubic-feet-to-liters/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/kubikfot-till-liter/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/cubic-feet-to-liters/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/cubic-feet-to-liters/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/m2-till-ft2/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/m2-till-ft2/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/m2-to-ft2/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/m2-to-ft2/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/m2-to-ft2/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/m2-till-ft2/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/m2-to-ft2/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/m2-to-ft2/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/ft2-till-m2/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/ft2-till-m2/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/ft2-to-m2/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/ft2-to-m2/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/ft2-to-m2/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/ft2-till-m2/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/ft2-to-m2/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/ft2-to-m2/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/hektar-till-acre/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/hektar-till-acre/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/hectares-to-acres/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/hectares-to-acres/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/hectares-to-acres/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/hektar-till-acre/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/hectares-to-acres/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/hectares-to-acres/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/acre-till-hektar/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/acre-till-hektar/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/acres-to-hectares/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/acres-to-hectares/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/acres-to-hectares/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/acre-till-hektar/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/acres-to-hectares/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/acres-to-hectares/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/km2-till-mi2/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/km2-till-mi2/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/km2-to-mi2/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/km2-to-mi2/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/km2-to-mi2/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/km2-till-mi2/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/km2-to-mi2/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/km2-to-mi2/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/m2-till-hektar/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/m2-till-hektar/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/m2-to-hectares/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/m2-to-hectares/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/m2-to-hectares/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/m2-till-hektar/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/m2-to-hectares/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/m2-to-hectares/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/mps-till-kmh/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/mps-till-kmh/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/mps-to-kmh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/mps-to-kmh/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/mps-to-kmh/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/mps-till-kmh/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/mps-to-kmh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/mps-to-kmh/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/kmh-till-mph/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/kmh-till-mph/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/kmh-to-mph/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/kmh-to-mph/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/kmh-to-mph/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/kmh-till-mph/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/kmh-to-mph/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/kmh-to-mph/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/mph-till-kmh/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/mph-till-kmh/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/mph-to-kmh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/mph-to-kmh/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/mph-to-kmh/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/mph-till-kmh/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/mph-to-kmh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/mph-to-kmh/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/knop-till-kmh/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/knop-till-kmh/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/knots-to-kmh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/knots-to-kmh/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/knots-to-kmh/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/knop-till-kmh/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/knots-to-kmh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/knots-to-kmh/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/kmh-till-mps/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/kmh-till-mps/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/kmh-to-mps/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/kmh-to-mps/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/kmh-to-mps/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/kmh-till-mps/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/kmh-to-mps/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/kmh-to-mps/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/timmar-till-minuter/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/timmar-till-minuter/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/hours-to-minutes/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/hours-to-minutes/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/hours-to-minutes/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/timmar-till-minuter/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/hours-to-minutes/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/hours-to-minutes/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/minuter-till-sekunder/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/minuter-till-sekunder/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/minutes-to-seconds/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/minutes-to-seconds/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/minutes-to-seconds/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/minuter-till-sekunder/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/minutes-to-seconds/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/minutes-to-seconds/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/dygn-till-timmar/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/dygn-till-timmar/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/days-to-hours/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/days-to-hours/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/days-to-hours/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/dygn-till-timmar/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/days-to-hours/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/days-to-hours/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/veckor-till-dygn/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/veckor-till-dygn/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/weeks-to-days/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/weeks-to-days/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/weeks-to-days/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/veckor-till-dygn/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/weeks-to-days/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/weeks-to-days/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/timmar-till-sekunder/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/timmar-till-sekunder/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/hours-to-seconds/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/hours-to-seconds/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/hours-to-seconds/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/timmar-till-sekunder/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/hours-to-seconds/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/hours-to-seconds/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/mb-till-gb/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/mb-till-gb/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/mb-to-gb/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/mb-to-gb/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/mb-to-gb/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/mb-till-gb/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/mb-to-gb/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/mb-to-gb/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/gb-till-mb/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/gb-till-mb/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/gb-to-mb/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/gb-to-mb/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/gb-to-mb/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/gb-till-mb/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/gb-to-mb/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/gb-to-mb/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/kb-till-mb/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/kb-till-mb/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/kb-to-mb/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/kb-to-mb/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/kb-to-mb/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/kb-till-mb/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/kb-to-mb/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/kb-to-mb/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/mib-till-mb/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/mib-till-mb/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/mib-to-mb/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/mib-to-mb/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/mib-to-mb/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/mib-till-mb/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/mib-to-mb/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/mib-to-mb/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/mbit-till-mb/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/mbit-till-mb/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/mbit-to-mb/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/mbit-to-mb/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/mbit-to-mb/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/mbit-till-mb/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/mbit-to-mb/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/mbit-to-mb/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/gb-till-gib/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/gb-till-gib/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/gb-to-gib/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/gb-to-gib/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/gb-to-gib/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/gb-till-gib/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/gb-to-gib/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/gb-to-gib/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/tb-till-gb/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/tb-till-gb/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/tb-to-gb/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/tb-to-gb/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/tb-to-gb/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/tb-till-gb/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/tb-to-gb/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/tb-to-gb/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/kwh-till-mj/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/kwh-till-mj/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/kwh-to-mj/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/kwh-to-mj/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/kwh-to-mj/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/kwh-till-mj/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/kwh-to-mj/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/kwh-to-mj/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/kwh-till-kcal/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/kwh-till-kcal/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/kwh-to-kcal/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/kwh-to-kcal/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/kwh-to-kcal/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/kwh-till-kcal/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/kwh-to-kcal/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/kwh-to-kcal/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/cal-till-j/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/cal-till-j/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/cal-to-j/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/cal-to-j/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/cal-to-j/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/cal-till-j/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/cal-to-j/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/cal-to-j/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/j-till-kj/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/j-till-kj/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/j-to-kj/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/j-to-kj/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/j-to-kj/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/j-till-kj/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/j-to-kj/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/j-to-kj/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/btu-till-j/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/btu-till-j/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/btu-to-j/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/btu-to-j/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/btu-to-j/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/btu-till-j/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/btu-to-j/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/btu-to-j/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/wh-till-kj/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/wh-till-kj/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/wh-to-kj/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/wh-to-kj/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/wh-to-kj/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/wh-till-kj/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/wh-to-kj/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/wh-to-kj/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/bar-till-psi/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/bar-till-psi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/bar-to-psi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/bar-to-psi/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/bar-to-psi/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/bar-till-psi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/bar-to-psi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/bar-to-psi/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/psi-till-bar/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/psi-till-bar/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/psi-to-bar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/psi-to-bar/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/psi-to-bar/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/psi-till-bar/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/psi-to-bar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/psi-to-bar/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/atmosfar-till-bar/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/atmosfar-till-bar/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/atmospheres-to-bar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/atmospheres-to-bar/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/atmospheres-to-bar/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/atmosfar-till-bar/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/atmospheres-to-bar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/atmospheres-to-bar/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/bar-till-kpa/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/bar-till-kpa/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/bar-to-kpa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/bar-to-kpa/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/bar-to-kpa/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/bar-till-kpa/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/bar-to-kpa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/bar-to-kpa/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/mmhg-till-kpa/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/mmhg-till-kpa/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/mmhg-to-kpa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/mmhg-to-kpa/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/mmhg-to-kpa/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/mmhg-till-kpa/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/mmhg-to-kpa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/mmhg-to-kpa/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/pa-till-bar/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/pa-till-bar/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/pa-to-bar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/pa-to-bar/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/pa-to-bar/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/pa-till-bar/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/pa-to-bar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/pa-to-bar/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/hk-till-kw/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/hk-till-kw/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/metric-hp-to-kw/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/metric-hp-to-kw/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/metric-hp-to-kw/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/hk-till-kw/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/metric-hp-to-kw/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/metric-hp-to-kw/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/mekanisk-hk-till-kw/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/mekanisk-hk-till-kw/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/hp-to-kw/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/hp-to-kw/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/hp-to-kw/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/mekanisk-hk-till-kw/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/hp-to-kw/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/hp-to-kw/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/kw-till-hk/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/kw-till-hk/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/kw-to-metric-hp/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/kw-to-metric-hp/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/kw-to-metric-hp/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/kw-till-hk/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/kw-to-metric-hp/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/kw-to-metric-hp/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/w-till-kw/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/w-till-kw/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/w-to-kw/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/w-to-kw/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/w-to-kw/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/w-till-kw/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/w-to-kw/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/w-to-kw/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/btu-h-till-w/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/btu-h-till-w/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/btu-h-to-w/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/btu-h-to-w/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/btu-h-to-w/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/btu-h-till-w/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/btu-h-to-w/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/btu-h-to-w/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/grader-till-radianer/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/grader-till-radianer/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/degrees-to-radians/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/degrees-to-radians/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/degrees-to-radians/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/grader-till-radianer/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/degrees-to-radians/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/degrees-to-radians/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/radianer-till-grader/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/radianer-till-grader/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/radians-to-degrees/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/radians-to-degrees/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/radians-to-degrees/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/radianer-till-grader/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/radians-to-degrees/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/radians-to-degrees/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/gon-till-grader/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/gon-till-grader/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/gradians-to-degrees/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/gradians-to-degrees/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/gradians-to-degrees/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/gon-till-grader/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/gradians-to-degrees/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/gradians-to-degrees/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/hz-till-khz/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/hz-till-khz/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/hz-to-khz/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/hz-to-khz/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/hz-to-khz/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/hz-till-khz/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/hz-to-khz/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/hz-to-khz/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/rpm-till-hz/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/rpm-till-hz/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/rpm-to-hz/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/rpm-to-hz/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/rpm-to-hz/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/rpm-till-hz/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/rpm-to-hz/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/rpm-to-hz/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/mhz-till-khz/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/mhz-till-khz/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/mhz-to-khz/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/mhz-to-khz/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/mhz-to-khz/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/mhz-till-khz/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/mhz-to-khz/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/mhz-to-khz/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/l-100km-till-mpg/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/l-100km-till-mpg/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/l-100km-to-mpg/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/l-100km-to-mpg/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/l-100km-to-mpg/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/l-100km-till-mpg/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/l-100km-to-mpg/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/l-100km-to-mpg/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/mpg-till-l-100km/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/mpg-till-l-100km/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/mpg-to-l-100km/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/mpg-to-l-100km/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/mpg-to-l-100km/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/mpg-till-l-100km/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/mpg-to-l-100km/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/mpg-to-l-100km/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/l-100km-till-mpg-uk/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/l-100km-till-mpg-uk/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/l-100km-to-mpg-uk/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/l-100km-to-mpg-uk/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/l-100km-to-mpg-uk/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/l-100km-till-mpg-uk/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/l-100km-to-mpg-uk/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/l-100km-to-mpg-uk/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/km-l-till-l-100km/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/km-l-till-l-100km/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/km-l-to-l-100km/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/km-l-to-l-100km/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/km-l-to-l-100km/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/km-l-till-l-100km/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/km-l-to-l-100km/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/km-l-to-l-100km/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/n-till-pundkraft/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/n-till-pundkraft/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/n-to-lbf/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/n-to-lbf/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/n-to-lbf/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/n-till-pundkraft/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/n-to-lbf/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/n-to-lbf/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/kilopond-till-n/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/kilopond-till-n/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/kgf-to-n/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/kgf-to-n/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/kgf-to-n/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/kilopond-till-n/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/kgf-to-n/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/kgf-to-n/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/pundkraft-till-n/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/pundkraft-till-n/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/lbf-to-n/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/lbf-to-n/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/lbf-to-n/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/pundkraft-till-n/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/lbf-to-n/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/lbf-to-n/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/kn-force-till-n/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/kn-force-till-n/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/kn-force-to-n/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/kn-force-to-n/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/kn-force-to-n/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/kn-force-till-n/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/kn-force-to-n/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/kn-force-to-n/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/cup-till-ml/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/cup-till-ml/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/cups-to-ml/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/cups-to-ml/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/cups-to-ml/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/cup-till-ml/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/cups-to-ml/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/cups-to-ml/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/matsked-till-ml/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/matsked-till-ml/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/tablespoons-to-ml/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/tablespoons-to-ml/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/tablespoons-to-ml/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/matsked-till-ml/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/tablespoons-to-ml/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/tablespoons-to-ml/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/tesked-till-ml/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/tesked-till-ml/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/teaspoons-to-ml/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/teaspoons-to-ml/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/teaspoons-to-ml/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/tesked-till-ml/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/teaspoons-to-ml/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/teaspoons-to-ml/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/kopp-250-till-ml/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/kopp-250-till-ml/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/metric-cups-to-ml/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/metric-cups-to-ml/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/metric-cups-to-ml/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/kopp-250-till-ml/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/metric-cups-to-ml/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/metric-cups-to-ml/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/matsked-15-till-ml/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/matsked-15-till-ml/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/metric-tablespoons-to-ml/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/metric-tablespoons-to-ml/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/metric-tablespoons-to-ml/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/matsked-15-till-ml/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/metric-tablespoons-to-ml/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/metric-tablespoons-to-ml/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/floz-till-cup/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/floz-till-cup/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/fluid-ounces-to-cups/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/fluid-ounces-to-cups/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/fluid-ounces-to-cups/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/floz-till-cup/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/fluid-ounces-to-cups/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/fluid-ounces-to-cups/"/>
+  </url>
+</urlset>

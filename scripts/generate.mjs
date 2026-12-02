@@ -1,0 +1,651 @@
+import { createHash } from "node:crypto";
+import { mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { dirname, join } from "node:path";
+import { fileURLToPath } from "node:url";
+import { convert, describeConversion, formatNumber } from "../assets/convert.js";
+import { ICONS, LOGO } from "../src/icons.mjs";
+import { UI } from "../src/i18n.mjs";
+import { ACTIVE_LANGS, LANGS as ALL_LANGS, SITE } from "../src/meta.mjs";
+
+const LANGS = ACTIVE_LANGS;
+for (const lang of LANGS) {
+  if (!ALL_LANGS.includes(lang)) throw new Error(`ACTIVE_LANGS contains unknown language ${lang}`);
+}
+import { PAIRS } from "../src/pairs.mjs";
+import { CATEGORIES, CATEGORY_BY_ID, UNIT_BY_ID } from "../src/units.mjs";
+
+const root = join(dirname(fileURLToPath(import.meta.url)), "..");
+const pages = [];
+
+function abs(path) {
+  return path ? `${SITE}/${path}` : `${SITE}/`;
+}
+function depthOf(path) {
+  return path ? path.split("/").filter(Boolean).length : 0;
+}
+function rel(from, target) {
+  const prefix = "../".repeat(depthOf(from));
+  return prefix + target;
+}
+function esc(value) {
+  return String(value).replace(/[&<>"']/g, (char) => ({
+    "&": "&amp;",
+    "<": "&lt;",
+    ">": "&gt;",
+    '"': "&quot;",
+    "'": "&#39;"
+  }[char]));
+}
+function fill(template, map) {
+  return template.replace(/\{(\w+)\}/g, (_, key) => map[key] ?? "");
+}
+function write(file, contents) {
+  const target = join(root, file);
+  mkdirSync(dirname(target), { recursive: true });
+  writeFileSync(target, contents);
+}
+function pairSlug(pair, lang) {
+  return `${UNIT_BY_ID[pair.from].slug[lang]}-${UI[lang].connector}-${UNIT_BY_ID[pair.to].slug[lang]}`;
+}
+function pairTitle(pair, lang) {
+  const ui = UI[lang];
+  return `${UNIT_BY_ID[pair.from].name[lang]} ${ui.toWord} ${UNIT_BY_ID[pair.to].name[lang]}`;
+}
+function unitPayload(unit, lang) {
+  return {
+    id: unit.id,
+    symbol: unit.symbol,
+    name: unit.name[lang],
+    type: unit.type,
+    factor: unit.factor,
+    scale: unit.scale,
+    offset: unit.offset,
+    k: unit.k,
+    samples: unit.samples || [1, 2, 5, 10, 20, 50, 100]
+  };
+}
+function cluster(entries, xDefaultHref) {
+  const links = entries.map((entry) => ({ hreflang: entry.hreflang, href: abs(entry.path) }));
+  links.push({ hreflang: "x-default", href: xDefaultHref });
+  return links;
+}
+function alternateTags(links) {
+  return links.map((link) => `<link rel="alternate" hreflang="${esc(link.hreflang)}" href="${esc(link.href)}">`).join("\n");
+}
+function jsonScript(data) {
+  return `<script type="application/ld+json">${JSON.stringify(data).replace(/</g, "\\u003c")}</script>`;
+}
+
+const homeEntries = LANGS.map((lang) => ({ hreflang: UI[lang].html, path: `${lang}/`, lang }));
+const homeLinks = cluster(homeEntries, abs(""));
+
+const reserved = new Map();
+function claim(lang, slug, owner) {
+  const key = `${lang}:${slug}`;
+  if (reserved.has(key)) throw new Error(`URL collision ${key}: ${reserved.get(key)} and ${owner}`);
+  reserved.set(key, owner);
+}
+
+for (const lang of LANGS) {
+  claim(lang, UI[lang].aboutSlug, "about");
+  claim(lang, UI[lang].privacySlug, "privacy");
+  for (const category of CATEGORIES) claim(lang, UI[lang].categories[category.id].slug, `category:${category.id}`);
+}
+for (const pair of PAIRS) {
+  const ids = CATEGORY_BY_ID[pair.category].units;
+  if (!ids.includes(pair.from) || !ids.includes(pair.to)) {
+    throw new Error(`pair ${pair.from}->${pair.to} is outside ${pair.category}`);
+  }
+  for (const lang of LANGS) claim(lang, pairSlug(pair, lang), `${pair.from}-${pair.to}`);
+}
+
+let version = "0";
+function asset(from, file) {
+  return rel(from, `assets/${file}?v=${version}`);
+}
+function ad(label, slot, className) {
+  return `<aside class="ad-slot ${className}" data-ad-slot="${slot}" hidden><p class="ad-label">${esc(label)}</p><div class="ad-frame" data-ad-frame="${slot}"></div></aside>`;
+}
+function crumbs(path, ui, items) {
+  const html = items.map((item, index) => {
+    if (index === items.length - 1) return `<li aria-current="page">${esc(item.label)}</li>`;
+    return `<li><a href="${esc(rel(path, item.path))}">${esc(item.label)}</a></li>`;
+  }).join("");
+  return `<nav class="crumbs" aria-label="${esc(ui.breadcrumbLabel)}"><ol>${html}</ol></nav>`;
+}
+function langLinks(path, links, current) {
+  return LANGS.map((lang) => {
+    const entry = links.find((link) => link.hreflang === UI[lang].html);
+    const href = rel(path, entry.href.replace(`${SITE}/`, ""));
+    const currentAttr = lang === current ? ' aria-current="page"' : "";
+    return `<li><a href="${esc(href)}" hreflang="${esc(UI[lang].html)}" lang="${esc(UI[lang].html)}" data-lang="${lang}"${currentAttr}><img class="flag" src="${esc(rel(path, `assets/flags/${lang}.svg`))}" alt="" width="20" height="14">${esc(UI[lang].name)}</a></li>`;
+  }).join("");
+}
+function header(path, ui, links, current, withSearch) {
+  const home = rel(path, `${current}/`);
+  const search = withSearch ? `<form class="search" role="search" action="${esc(home)}" method="get">
+        <label class="sr-only" for="q">${esc(ui.searchLabel)}</label>
+        <input id="q" name="q" type="search" autocomplete="off" placeholder="${esc(ui.searchPlaceholder)}" aria-autocomplete="list" aria-controls="search-results" aria-expanded="false" data-empty="${esc(ui.noResults)}">
+        <ul id="search-results" class="search-results" role="listbox" hidden></ul>
+      </form>` : "";
+  return `<header class="top">
+      <a class="brand" href="${esc(home)}">${LOGO}<span>ConvSpark</span></a>
+      ${search}
+      <nav class="lang" aria-label="${esc(ui.langLabel)}">
+        <button type="button" class="lang-btn" data-lang-button aria-expanded="false" aria-controls="lang-menu">
+          <img class="flag" src="${esc(rel(path, `assets/flags/${current}.svg`))}" alt="" width="20" height="14">
+          <span>${esc(ui.name)}</span>
+        </button>
+        <ul id="lang-menu" class="menu" hidden>${langLinks(path, links, current)}</ul>
+      </nav>
+    </header>`;
+}
+function footer(path, lang) {
+  const ui = UI[lang];
+  return `<footer class="footer">
+      <nav aria-label="ConvSpark">
+        <a href="${esc(rel(path, `${lang}/${ui.aboutSlug}/`))}">${esc(ui.aboutName)}</a>
+        <a href="${esc(rel(path, `${lang}/${ui.privacySlug}/`))}">${esc(ui.privacyName)}</a>
+        <button type="button" class="text-link" id="cookie-settings">${esc(ui.cookieSettings)}</button>
+      </nav>
+      <p>${esc(ui.footerNote)}</p>
+    </footer>`;
+}
+function notices(ui) {
+  return `<aside id="suggest" class="banner" hidden>
+      <p id="suggest-text"></p>
+      <div class="banner-actions">
+        <button type="button" class="btn primary" id="suggest-yes"></button>
+        <button type="button" class="btn ghost" id="suggest-no"></button>
+      </div>
+    </aside>
+    <section id="consent" class="banner" aria-labelledby="consent-title">
+      <h2 id="consent-title">${esc(ui.consentTitle)}</h2>
+      <p>${esc(ui.consentText)}</p>
+      <div class="banner-actions">
+        <button type="button" class="btn primary" id="consent-accept">${esc(ui.consentAccept)}</button>
+        <button type="button" class="btn ghost" id="consent-necessary">${esc(ui.consentNecessary)}</button>
+        <button type="button" class="btn ghost" id="consent-settings" aria-expanded="false" aria-controls="consent-panel">${esc(ui.consentSettings)}</button>
+      </div>
+      <div id="consent-panel" hidden>
+        <div class="checks">
+          <label><input type="checkbox" checked disabled> <span><strong>${esc(ui.consentNecessaryLabel)}</strong><br><span class="hint">${esc(ui.consentNecessaryHelp)}</span></span></label>
+          <label><input type="checkbox" id="consent-ads"> <span><strong>${esc(ui.consentAdsLabel)}</strong><br><span class="hint">${esc(ui.consentAdsHelp)}</span></span></label>
+          <label><input type="checkbox" id="consent-analytics"> <span><strong>${esc(ui.consentAnalyticsLabel)}</strong><br><span class="hint">${esc(ui.consentAnalyticsHelp)}</span></span></label>
+        </div>
+        <p><button type="button" class="btn primary" id="consent-save">${esc(ui.consentSave)}</button></p>
+      </div>
+    </section>`;
+}
+function documentHtml({ path, lang, title, description, links, jsonld, main, search }) {
+  const ui = UI[lang];
+  const depth = depthOf(path);
+  const robots = path === "" ? "index,follow" : "index,follow";
+  const dataRoot = depth >= 2 ? "../" : "";
+  const dataSearch = search ? (depth >= 2 ? "../search.json" : "search.json") : "";
+  return `<!DOCTYPE html>
+<html lang="${esc(ui.html)}" data-lang="${esc(lang)}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${esc(title)}</title>
+<meta name="description" content="${esc(description)}">
+<meta name="robots" content="${robots}">
+<link rel="canonical" href="${esc(abs(path))}">
+${alternateTags(links)}
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ConvSpark">
+<meta property="og:title" content="${esc(title)}">
+<meta property="og:description" content="${esc(description)}">
+<meta property="og:url" content="${esc(abs(path))}">
+<meta property="og:locale" content="${esc(ui.og)}">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="${esc(title)}">
+<meta name="twitter:description" content="${esc(description)}">
+<meta name="theme-color" content="#f3efe6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#141311" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="${esc(asset(path, "favicon.svg"))}" type="image/svg+xml">
+<link rel="manifest" href="${esc(rel(path, "manifest.webmanifest"))}">
+<link rel="stylesheet" href="${esc(asset(path, "style.css"))}">
+<script>try{if(localStorage.getItem("convspark.consent"))document.documentElement.classList.add("consent-known");}catch(e){}</script>
+${jsonScript(jsonld)}
+</head>
+<body data-lang="${esc(lang)}" data-root="${esc(dataRoot)}"${dataSearch ? ` data-search="${esc(dataSearch)}"` : ""}>
+<a class="skip" href="#content">${esc(ui.skip)}</a>
+<div class="wrap">
+${notices(ui)}
+${header(path, ui, links, lang, search)}
+${ad(ui.adLabel, "top", "ad-top")}
+<main id="content">
+${main}
+</main>
+${footer(path, lang)}
+</div>
+<script src="${esc(asset(path, "config.js"))}"></script>
+<script src="${esc(asset(path, "consent.js"))}"></script>
+<script src="${esc(asset(path, "suggest.js"))}"></script>
+<script type="module" src="${esc(asset(path, "app.js"))}"></script>
+</body>
+</html>
+`;
+}
+function breadcrumbLd(items) {
+  return {
+    "@type": "BreadcrumbList",
+    itemListElement: items.map((item, index) => ({
+      "@type": "ListItem",
+      position: index + 1,
+      name: item.label,
+      item: abs(item.path)
+    }))
+  };
+}
+function websiteLd(path, lang) {
+  const ui = UI[lang];
+  return {
+    "@type": "WebSite",
+    name: "ConvSpark",
+    url: abs(path),
+    inLanguage: ui.html,
+    potentialAction: {
+      "@type": "SearchAction",
+      target: `${abs(path)}?q={search_term_string}`,
+      "query-input": "required name=search_term_string"
+    }
+  };
+}
+function appLd(path, lang) {
+  return {
+    "@type": "WebApplication",
+    name: "ConvSpark",
+    applicationCategory: "UtilitiesApplication",
+    operatingSystem: "Any",
+    url: abs(path),
+    inLanguage: UI[lang].html,
+    offers: { "@type": "Offer", price: "0", priceCurrency: "USD" }
+  };
+}
+function graph(nodes) {
+  return { "@context": "https://schema.org", "@graph": nodes };
+}
+
+function tableHtml(fromId, toId, lang, ui) {
+  const from = UNIT_BY_ID[fromId];
+  const to = UNIT_BY_ID[toId];
+  const samples = from.samples || [1, 2, 5, 10, 20, 50, 100];
+  const rows = samples.map((sample) => {
+    const value = convert(sample, from, to);
+    const right = Number.isFinite(value) ? formatNumber(value, ui.html, "sig", 10) : "—";
+    return `<tr><td>${esc(formatNumber(sample, ui.html, "sig", 10))}</td><td>${esc(right)}</td></tr>`;
+  }).join("");
+  return `<div class="table-wrap"><table>
+      <caption>${esc(ui.tableHeading)}</caption>
+      <thead><tr><th id="table-from" scope="col">${esc(from.name[lang])}</th><th id="table-to" scope="col">${esc(to.name[lang])}</th></tr></thead>
+      <tbody id="value-body">${rows}</tbody>
+    </table></div>`;
+}
+function converterHtml(categoryId, fromId, toId, lang) {
+  const ui = UI[lang];
+  const units = CATEGORY_BY_ID[categoryId].units.map((id) => unitPayload(UNIT_BY_ID[id], lang));
+  const options = (selected) => units.map((unit) => `<option value="${esc(unit.id)}"${unit.id === selected ? " selected" : ""}>${esc(unit.name)} (${esc(unit.symbol)})</option>`).join("");
+  const payload = JSON.stringify({ units, from: fromId, to: toId }).replace(/</g, "\\u003c");
+  return `<form id="converter" class="panel" action="#content" data-line="${esc(ui.resultLine)}" data-invalid="${esc(ui.invalidNumber)}" data-copied="${esc(ui.copiedLabel)}" data-copyfail="${esc(ui.copyFail)}">
+      <div class="field"><label for="amount">${esc(ui.amountLabel)}</label><input id="amount" name="amount" type="text" inputmode="decimal" autocomplete="off" value="1"></div>
+      <div class="unit-row">
+        <div class="field"><label for="from">${esc(ui.fromLabel)}</label><select id="from">${options(fromId)}</select></div>
+        <button type="button" class="btn ghost swap" id="swap">${esc(ui.swapLabel)}</button>
+        <div class="field"><label for="to">${esc(ui.toLabel)}</label><select id="to">${options(toId)}</select></div>
+      </div>
+      <p id="result" class="result" aria-live="polite"></p>
+      <fieldset class="precision"><legend>${esc(ui.precisionLegend)}</legend>
+        <label><input type="radio" name="precision" value="sig" checked> ${esc(ui.significantLabel)}</label>
+        <label><input type="radio" name="precision" value="dec"> ${esc(ui.decimalsLabel)}</label>
+        <label for="digits">${esc(ui.digitsLabel)}</label>
+        <input id="digits" type="number" min="1" max="12" value="10">
+      </fieldset>
+      <div class="actions"><button type="button" class="btn primary" id="copy">${esc(ui.copyLabel)}</button></div>
+      <p id="copy-status" class="sr-only" aria-live="polite"></p>
+    </form>
+    <script type="application/json" id="conv-data">${payload}</script>`;
+}
+function relatedHtml(categoryId, lang, skipSlug) {
+  const ui = UI[lang];
+  const links = PAIRS.filter((pair) => pair.category === categoryId && pairSlug(pair, lang) !== skipSlug)
+    .slice(0, 8)
+    .map((pair) => `<a href="${esc(`../${pairSlug(pair, lang)}/`)}">${esc(pairTitle(pair, lang))}</a>`)
+    .join("");
+  if (!links) return "";
+  return `<section class="sidebar-block"><h2>${esc(ui.relatedHeading)}</h2><div class="pills">${links}</div></section>`;
+}
+
+function renderPage(spec) {
+  pages.push(spec);
+}
+
+for (const lang of ALL_LANGS) rmSync(join(root, lang), { recursive: true, force: true });
+
+const suggest = {};
+for (const lang of LANGS) {
+  suggest[lang] = { text: UI[lang].suggest.text, yes: UI[lang].suggest.yes, no: UI[lang].suggest.no };
+}
+write("assets/suggest.js", `window.CONVSPARK_SUGGEST = ${JSON.stringify(suggest)};\n`);
+const sourceApp = readFileSync(join(root, "src/client/app.js"), "utf8");
+if (!sourceApp.includes("__V__") || !sourceApp.includes("__ACTIVE_LANGS__")) {
+  throw new Error("app.js is missing __V__ or __ACTIVE_LANGS__");
+}
+const hash = createHash("sha256");
+for (const file of ["assets/style.css", "assets/convert.js", "assets/consent.js", "assets/config.js", "assets/suggest.js"]) {
+  hash.update(readFileSync(join(root, file)));
+}
+hash.update(JSON.stringify(LANGS));
+hash.update(sourceApp);
+version = hash.digest("hex").slice(0, 10);
+write("assets/app.js", sourceApp.replaceAll("__V__", version).replaceAll("__ACTIVE_LANGS__", JSON.stringify(LANGS)));
+
+renderPage({
+  file: "index.html",
+  path: "",
+  lang: "en",
+  title: "ConvSpark — choose a language",
+  description: "Choose a language for the ConvSpark unit converter.",
+  links: homeLinks,
+  search: false,
+  jsonld: graph([websiteLd("", "en")]),
+  main: `<h1>ConvSpark</h1>
+    <p class="lead">Choose Swedish or English. If JavaScript is available, this page opens English, or asks when your browser is set to Swedish.</p>
+    <ul class="lang-list">${LANGS.map((lang) => `<li><a href="${lang}/" hreflang="${esc(UI[lang].html)}" lang="${esc(UI[lang].html)}" data-lang="${lang}"><img class="flag" alt="" width="20" height="14" src="assets/flags/${lang}.svg">${esc(UI[lang].name)}</a></li>`).join("")}</ul>
+    <script>
+    (function () {
+      var langs = ${JSON.stringify(LANGS)};
+      function map(tag) {
+        if (!tag) return null;
+        var value = String(tag).toLowerCase();
+        var code = value.split("-")[0];
+        if (value.indexOf("zh") === 0) code = "zh";
+        if (value === "nb" || value === "nn" || value.indexOf("no") === 0) code = "no";
+        return langs.indexOf(code) >= 0 ? code : null;
+      }
+      var choice = null;
+      try { choice = JSON.parse(localStorage.getItem("convspark.langChoice") || "null"); } catch (e) {}
+      if (choice && langs.indexOf(choice.lang) >= 0) { location.replace(choice.lang + "/"); return; }
+      var list = navigator.languages || [navigator.language || ""];
+      var detected = null;
+      for (var i = 0; i < list.length; i++) { var mapped = map(list[i]); if (mapped) { detected = mapped; break; } }
+      if (!detected || detected === "en") location.replace("en/");
+    })();
+    </script>`
+});
+
+for (const lang of LANGS) {
+  const ui = UI[lang];
+  const path = `${lang}/`;
+  const cards = CATEGORIES.map((category) => {
+    const row = ui.categories[category.id];
+    return `<a class="card" href="${esc(row.slug)}/"><span class="icon">${ICONS[category.id]}</span><strong>${esc(row.name)}</strong><span>${esc(row.blurb)}</span></a>`;
+  }).join("");
+  const popular = PAIRS.filter((pair) => pair.home).map((pair) => `<a href="${esc(pairSlug(pair, lang))}/">${esc(pairTitle(pair, lang))}</a>`).join("");
+  const main = `<h1>${esc(ui.homeH1)}</h1><p class="lead">${esc(ui.tagline)}</p>
+    <div class="layout"><div class="primary">
+      ${ad(ui.adLabel, "mid", "ad-mid")}
+      <section><h2>${esc(ui.categoriesHeading)}</h2><div class="cards">${cards}</div></section>
+      <section><h2>${esc(ui.popularHeading)}</h2><div class="pills">${popular}</div></section>
+      ${ad(ui.adLabel, "bottom", "ad-bottom")}
+    </div><aside class="sidebar">${ad(ui.adLabel, "side", "ad-side")}</aside></div>`;
+  renderPage({
+    file: `${lang}/index.html`,
+    path,
+    lang,
+    title: ui.homeTitle,
+    description: ui.homeDescription,
+    links: homeLinks,
+    search: true,
+    jsonld: graph([websiteLd(path, lang), appLd(path, lang)]),
+    main
+  });
+
+  const aboutPath = `${lang}/${ui.aboutSlug}/`;
+  const aboutLinks = cluster(LANGS.map((code) => ({ hreflang: UI[code].html, path: `${code}/${UI[code].aboutSlug}/` })), abs(`en/${UI.en.aboutSlug}/`));
+  renderPage({
+    file: `${lang}/${ui.aboutSlug}/index.html`,
+    path: aboutPath,
+    lang,
+    title: `${ui.aboutTitle} – ConvSpark`,
+    description: ui.aboutParas[0],
+    links: aboutLinks,
+    search: true,
+    jsonld: graph([breadcrumbLd([
+      { label: ui.homeName, path },
+      { label: ui.aboutName, path: aboutPath }
+    ])]),
+    main: `${crumbs(aboutPath, ui, [{ label: ui.homeName, path }, { label: ui.aboutName, path: aboutPath }])}
+      <h1>${esc(ui.aboutTitle)}</h1>
+      ${ui.aboutParas.map((para) => `<p>${esc(para)}</p>`).join("")}
+      ${ad(ui.adLabel, "bottom", "ad-bottom")}`
+  });
+
+  const privacyPath = `${lang}/${ui.privacySlug}/`;
+  const privacyLinks = cluster(LANGS.map((code) => ({ hreflang: UI[code].html, path: `${code}/${UI[code].privacySlug}/` })), abs(`en/${UI.en.privacySlug}/`));
+  renderPage({
+    file: `${lang}/${ui.privacySlug}/index.html`,
+    path: privacyPath,
+    lang,
+    title: `${ui.privacyTitle} – ConvSpark`,
+    description: ui.privacyParas[0],
+    links: privacyLinks,
+    search: true,
+    jsonld: graph([breadcrumbLd([
+      { label: ui.homeName, path },
+      { label: ui.privacyName, path: privacyPath }
+    ])]),
+    main: `${crumbs(privacyPath, ui, [{ label: ui.homeName, path }, { label: ui.privacyName, path: privacyPath }])}
+      <h1>${esc(ui.privacyTitle)}</h1>
+      ${ui.privacyParas.map((para) => `<p>${esc(para)}</p>`).join("")}
+      ${ad(ui.adLabel, "bottom", "ad-bottom")}`
+  });
+
+  for (const category of CATEGORIES) {
+    const row = ui.categories[category.id];
+    const catPath = `${lang}/${row.slug}/`;
+    const catLinks = cluster(LANGS.map((code) => ({
+      hreflang: UI[code].html,
+      path: `${code}/${UI[code].categories[category.id].slug}/`
+    })), abs(`en/${UI.en.categories[category.id].slug}/`));
+    const fallback = PAIRS.find((pair) => pair.category === category.id && pair.home) || PAIRS.find((pair) => pair.category === category.id);
+    const main = `${crumbs(catPath, ui, [{ label: ui.homeName, path }, { label: row.name, path: catPath }])}
+      <div class="layout"><div class="primary">
+        <h1>${esc(row.name)}</h1>
+        <p class="lead">${esc(row.blurb)}</p>
+        <noscript><p>${esc(ui.noscript)}</p></noscript>
+        ${converterHtml(category.id, fallback.from, fallback.to, lang)}
+        <p id="formula" class="formula">${esc(describeConversion(UNIT_BY_ID[fallback.from], UNIT_BY_ID[fallback.to], ui.html))}</p>
+        ${ad(ui.adLabel, "mid", "ad-mid")}
+        ${tableHtml(fallback.from, fallback.to, lang, ui)}
+        ${ad(ui.adLabel, "bottom", "ad-bottom")}
+      </div><aside class="sidebar">${ad(ui.adLabel, "side", "ad-side")}${relatedHtml(category.id, lang, "")}</aside></div>`;
+    renderPage({
+      file: `${lang}/${row.slug}/index.html`,
+      path: catPath,
+      lang,
+      title: `${row.name} – ConvSpark`,
+      description: fill(ui.metaCategory, { name: row.name }),
+      links: catLinks,
+      search: true,
+      jsonld: graph([
+        breadcrumbLd([{ label: ui.homeName, path }, { label: row.name, path: catPath }]),
+        appLd(catPath, lang)
+      ]),
+      main
+    });
+  }
+}
+
+for (const pair of PAIRS) {
+  const links = cluster(LANGS.map((lang) => ({
+    hreflang: UI[lang].html,
+    path: `${lang}/${pairSlug(pair, lang)}/`
+  })), abs(`en/${pairSlug(pair, "en")}/`));
+  for (const lang of LANGS) {
+    const ui = UI[lang];
+    const slug = pairSlug(pair, lang);
+    const path = `${lang}/${slug}/`;
+    const home = `${lang}/`;
+    const category = ui.categories[pair.category];
+    const catPath = `${lang}/${category.slug}/`;
+    const title = pairTitle(pair, lang);
+    const value = formatNumber(convert(1, UNIT_BY_ID[pair.from], UNIT_BY_ID[pair.to]), ui.html, "sig", 10);
+    const map = {
+      from: UNIT_BY_ID[pair.from].name[lang],
+      to: UNIT_BY_ID[pair.to].name[lang],
+      value,
+      formula: describeConversion(UNIT_BY_ID[pair.from], UNIT_BY_ID[pair.to], ui.html)
+    };
+    const question1 = fill(ui.faqHowMany, map);
+    const answer1 = fill(ui.faqHowManyAnswer, map);
+    const question2 = fill(ui.faqHow, map);
+    const answer2 = fill(ui.faqHowAnswer, map);
+    const main = `${crumbs(path, ui, [{ label: ui.homeName, path: home }, { label: category.name, path: catPath }, { label: title, path }])}
+      <div class="layout"><div class="primary">
+        <h1>${esc(title)}</h1>
+        <p>${esc(fill(ui.intro, map))}</p>
+        <noscript><p>${esc(ui.noscript)}</p></noscript>
+        ${converterHtml(pair.category, pair.from, pair.to, lang)}
+        <p id="formula" class="formula">${esc(map.formula)}</p>
+        ${ad(ui.adLabel, "mid", "ad-mid")}
+        ${tableHtml(pair.from, pair.to, lang, ui)}
+        <section class="faq" aria-labelledby="faq-title"><h2 id="faq-title">${esc(ui.formulaHeading)}</h2>
+          <article><h3>${esc(question1)}</h3><p>${esc(answer1)}</p></article>
+          <article><h3>${esc(question2)}</h3><p>${esc(answer2)}</p></article>
+        </section>
+        ${ad(ui.adLabel, "bottom", "ad-bottom")}
+      </div><aside class="sidebar">${ad(ui.adLabel, "side", "ad-side")}${relatedHtml(pair.category, lang, slug)}</aside></div>`;
+    renderPage({
+      file: `${lang}/${slug}/index.html`,
+      path,
+      lang,
+      title: `${title} – ConvSpark`,
+      description: fill(ui.metaPair, map),
+      links,
+      search: true,
+      jsonld: graph([
+        breadcrumbLd([
+          { label: ui.homeName, path: home },
+          { label: category.name, path: catPath },
+          { label: title, path }
+        ]),
+        {
+          "@type": "FAQPage",
+          mainEntity: [
+            { "@type": "Question", name: question1, acceptedAnswer: { "@type": "Answer", text: answer1 } },
+            { "@type": "Question", name: question2, acceptedAnswer: { "@type": "Answer", text: answer2 } }
+          ]
+        }
+      ]),
+      main
+    });
+  }
+}
+
+for (const spec of pages) {
+  write(spec.file, documentHtml(spec));
+}
+
+for (const lang of LANGS) {
+  const ui = UI[lang];
+  const items = [];
+  for (const category of CATEGORIES) {
+    const row = ui.categories[category.id];
+    items.push({ t: `${row.name} ${row.blurb}`, s: `${row.slug}/`, k: "category" });
+  }
+  for (const pair of PAIRS) {
+    const from = UNIT_BY_ID[pair.from];
+    const to = UNIT_BY_ID[pair.to];
+    items.push({
+      t: `${pairTitle(pair, lang)} ${from.symbol} ${to.symbol} ${from.name[lang]} ${to.name[lang]}`,
+      s: `${pairSlug(pair, lang)}/`,
+      k: "pair"
+    });
+  }
+  for (const category of CATEGORIES) {
+    for (const id of category.units) {
+      const unit = UNIT_BY_ID[id];
+      if (unit.category !== category.id) continue;
+      items.push({
+        t: `${unit.name[lang]} ${unit.symbol}`,
+        s: `${ui.categories[category.id].slug}/?from=${unit.id}`,
+        k: "unit"
+      });
+    }
+  }
+  write(`${lang}/search.json`, JSON.stringify({ items }));
+}
+
+const sitemap = [`<?xml version="1.0" encoding="UTF-8"?>`, `<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">`];
+for (const spec of pages) {
+  const links = spec.links.map((link) => `    <xhtml:link rel="alternate" hreflang="${esc(link.hreflang)}" href="${esc(link.href)}"/>`).join("\n");
+  sitemap.push(`  <url>\n    <loc>${esc(abs(spec.path))}</loc>\n${links}\n  </url>`);
+}
+sitemap.push(`</urlset>\n`);
+write("sitemap.xml", sitemap.join("\n"));
+write("robots.txt", `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`);
+write("manifest.webmanifest", JSON.stringify({
+  name: "ConvSpark",
+  short_name: "ConvSpark",
+  lang: "en",
+  start_url: "./",
+  scope: "./",
+  display: "browser",
+  background_color: "#f3efe6",
+  theme_color: "#0f5f5c",
+  icons: [{ src: "assets/favicon.svg", sizes: "any", type: "image/svg+xml", purpose: "any" }]
+}, null, 2));
+
+const langList = LANGS.map((lang) => ({ id: lang, name: UI[lang].name }));
+write("404.html", `<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${esc(UI.en.notFoundTitle)} – ConvSpark</title>
+<meta name="robots" content="noindex">
+<script>
+(function () {
+  var path = location.pathname;
+  var marker = "/convspark/";
+  var index = path.indexOf(marker);
+  var root = index !== -1 ? path.slice(0, index + marker.length) : "/";
+  document.write('<link rel="icon" href="' + root + 'assets/favicon.svg">');
+  document.write('<link rel="stylesheet" href="' + root + 'assets/style.css?v=${version}">');
+  window.__ROOT = root;
+})();
+</script>
+</head>
+<body>
+<main class="wrap" id="content">
+  <h1>${esc(UI.en.notFoundTitle)}</h1>
+  <p>${esc(UI.en.notFoundBody)}</p>
+  <ul class="lang-list" id="missing-langs"></ul>
+  <noscript>
+    <p><a href="${SITE}/">convspark.com</a></p>
+    <p><a href="https://7407874-ui.github.io/convspark/">7407874-ui.github.io/convspark</a></p>
+  </noscript>
+</main>
+<script>
+(function () {
+  var root = window.__ROOT || "/";
+  var langs = ${JSON.stringify(langList)};
+  var list = document.getElementById("missing-langs");
+  langs.forEach(function (lang) {
+    var item = document.createElement("li");
+    var link = document.createElement("a");
+    link.href = root + lang.id + "/";
+    link.textContent = lang.name;
+    item.appendChild(link);
+    list.appendChild(item);
+  });
+})();
+</script>
+</body>
+</html>
+`);
+
+console.log(`Generated ${pages.length} HTML pages, ${PAIRS.length} pairs, ${LANGS.length} languages, asset v=${version}`);

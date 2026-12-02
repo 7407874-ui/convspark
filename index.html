@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ConvSpark — choose a language</title>
+<meta name="description" content="Choose a language for the ConvSpark unit converter.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://convspark.com/">
+<link rel="alternate" hreflang="sv" href="https://convspark.com/sv/">
+<link rel="alternate" hreflang="en" href="https://convspark.com/en/">
+<link rel="alternate" hreflang="x-default" href="https://convspark.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ConvSpark">
+<meta property="og:title" content="ConvSpark — choose a language">
+<meta property="og:description" content="Choose a language for the ConvSpark unit converter.">
+<meta property="og:url" content="https://convspark.com/">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="ConvSpark — choose a language">
+<meta name="twitter:description" content="Choose a language for the ConvSpark unit converter.">
+<meta name="theme-color" content="#f3efe6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#141311" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="assets/favicon.svg?v=528e03509a" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="assets/style.css?v=528e03509a">
+<script>try{if(localStorage.getItem("convspark.consent"))document.documentElement.classList.add("consent-known");}catch(e){}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"ConvSpark","url":"https://convspark.com/","inLanguage":"en","potentialAction":{"@type":"SearchAction","target":"https://convspark.com/?q={search_term_string}","query-input":"required name=search_term_string"}}]}</script>
+</head>
+<body data-lang="en" data-root="">
+<a class="skip" href="#content">Skip to content</a>
+<div class="wrap">
+<aside id="suggest" class="banner" hidden>
+      <p id="suggest-text"></p>
+      <div class="banner-actions">
+        <button type="button" class="btn primary" id="suggest-yes"></button>
+        <button type="button" class="btn ghost" id="suggest-no"></button>
+      </div>
+    </aside>
+    <section id="consent" class="banner" aria-labelledby="consent-title">
+      <h2 id="consent-title">Cookies and storage</h2>
+      <p>ConvSpark sets no cookies and does not load ads, analytics or other third-party content. Your language choice and this choice are stored in localStorage on this device. If ads or analytics are added later, they load only after you allow them.</p>
+      <div class="banner-actions">
+        <button type="button" class="btn primary" id="consent-accept">Accept all</button>
+        <button type="button" class="btn ghost" id="consent-necessary">Necessary only</button>
+        <button type="button" class="btn ghost" id="consent-settings" aria-expanded="false" aria-controls="consent-panel">Settings</button>
+      </div>
+      <div id="consent-panel" hidden>
+        <div class="checks">
+          <label><input type="checkbox" checked disabled> <span><strong>Necessary</strong><br><span class="hint">Stores this choice and your language in localStorage on this device. Always on.</span></span></label>
+          <label><input type="checkbox" id="consent-ads"> <span><strong>Ads</strong><br><span class="hint">Reserved for a future ad network. Nothing is loaded today.</span></span></label>
+          <label><input type="checkbox" id="consent-analytics"> <span><strong>Analytics</strong><br><span class="hint">Reserved for future measurement. Nothing is loaded today.</span></span></label>
+        </div>
+        <p><button type="button" class="btn primary" id="consent-save">Save choices</button></p>
+      </div>
+    </section>
+<header class="top">
+      <a class="brand" href="en/"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+  <rect x="1" y="1" width="30" height="30" rx="8" fill="currentColor"/>
+  <path d="M7 18h5.2l1.6-4 2.7 7 1.7-4H25" fill="none" stroke="#fff7ef" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="23.5" cy="9" r="1.6" fill="#ffb089"/>
+</svg><span>ConvSpark</span></a>
+      
+      <nav class="lang" aria-label="Language">
+        <button type="button" class="lang-btn" data-lang-button aria-expanded="false" aria-controls="lang-menu">
+          <img class="flag" src="assets/flags/en.svg" alt="" width="20" height="14">
+          <span>English</span>
+        </button>
+        <ul id="lang-menu" class="menu" hidden><li><a href="sv/" hreflang="sv" lang="sv" data-lang="sv"><img class="flag" src="assets/flags/sv.svg" alt="" width="20" height="14">Svenska</a></li><li><a href="en/" hreflang="en" lang="en" data-lang="en" aria-current="page"><img class="flag" src="assets/flags/en.svg" alt="" width="20" height="14">English</a></li></ul>
+      </nav>
+    </header>
+<aside class="ad-slot ad-top" data-ad-slot="top" hidden><p class="ad-label">Ad</p><div class="ad-frame" data-ad-frame="top"></div></aside>
+<main id="content">
+<h1>ConvSpark</h1>
+    <p class="lead">Choose Swedish or English. If JavaScript is available, this page opens English, or asks when your browser is set to Swedish.</p>
+    <ul class="lang-list"><li><a href="sv/" hreflang="sv" lang="sv" data-lang="sv"><img class="flag" alt="" width="20" height="14" src="assets/flags/sv.svg">Svenska</a></li><li><a href="en/" hreflang="en" lang="en" data-lang="en"><img class="flag" alt="" width="20" height="14" src="assets/flags/en.svg">English</a></li></ul>
+    <script>
+    (function () {
+      var langs = ["sv","en"];
+      function map(tag) {
+        if (!tag) return null;
+        var value = String(tag).toLowerCase();
+        var code = value.split("-")[0];
+        if (value.indexOf("zh") === 0) code = "zh";
+        if (value === "nb" || value === "nn" || value.indexOf("no") === 0) code = "no";
+        return langs.indexOf(code) >= 0 ? code : null;
+      }
+      var choice = null;
+      try { choice = JSON.parse(localStorage.getItem("convspark.langChoice") || "null"); } catch (e) {}
+      if (choice && langs.indexOf(choice.lang) >= 0) { location.replace(choice.lang + "/"); return; }
+      var list = navigator.languages || [navigator.language || ""];
+      var detected = null;
+      for (var i = 0; i < list.length; i++) { var mapped = map(list[i]); if (mapped) { detected = mapped; break; } }
+      if (!detected || detected === "en") location.replace("en/");
+    })();
+    </script>
+</main>
+<footer class="footer">
+      <nav aria-label="ConvSpark">
+        <a href="en/about/">About</a>
+        <a href="en/privacy/">Privacy</a>
+        <button type="button" class="text-link" id="cookie-settings">Cookie settings</button>
+      </nav>
+      <p>ConvSpark runs entirely in your browser.</p>
+    </footer>
+</div>
+<script src="assets/config.js?v=528e03509a"></script>
+<script src="assets/consent.js?v=528e03509a"></script>
+<script src="assets/suggest.js?v=528e03509a"></script>
+<script type="module" src="assets/app.js?v=528e03509a"></script>
+</body>
+</html>
