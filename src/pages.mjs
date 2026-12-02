@@ -1,5 +1,7 @@
-/** Extra Swedish and English copy for the home, about and category pages. */
-export const PAGE_COPY = {
+import { ES_PAGES } from "./pages-es.mjs";
+
+/** Extra copy for the home, about and category pages. */
+const PAGE_COPY_BASE = {
   "sv:home": [
     "ConvSpark räknar om enheter i webbläsaren. Skriv ett tal, välj från och till, och resultatet uppdateras medan du skriver. Ingenting av det du räknar skickas till en server.",
     "Korten nedan är de sexton områdena: längd, vikt, temperatur, volym, area, fart, tid, data, energi, tryck, effekt, vinkel, frekvens, bränsle, kraft och matlagning. Under korten ligger de omvandlingar som används oftast, till exempel centimeter mot tum och kilogram mot pund.",
@@ -187,3 +189,5 @@ export const PAGE_COPY = {
     "A level spoon unless the recipe says otherwise. A heaped spoon is not a defined unit. A fluid ounce is liquid. An ounce of cheese is weight and belongs under weight, not here."
   ]
 };
+
+export const PAGE_COPY = { ...PAGE_COPY_BASE, ...ES_PAGES };

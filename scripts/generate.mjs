@@ -195,7 +195,8 @@ function header(path, ui, links, current, withSearch) {
     </header>`;
 }
 function privacyTarget(lang) {
-  return lang === "sv" ? "sv/integritet/" : "en/privacy/";
+  if (PRIVACY_LANGS.includes(lang)) return `${lang}/${UI[lang].privacySlug}/`;
+  return `en/${UI.en.privacySlug}/`;
 }
 function footer(path, lang) {
   const ui = UI[lang];

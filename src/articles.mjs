@@ -14,6 +14,14 @@ import { FREQUENCY } from "./articles-frequency.mjs";
 import { FUEL } from "./articles-fuel.mjs";
 import { FORCE } from "./articles-force.mjs";
 import { COOKING } from "./articles-cooking.mjs";
+import { ES_1 } from "./articles-es-1.mjs";
+import { ES_2 } from "./articles-es-2.mjs";
+import { ES_3 } from "./articles-es-3.mjs";
+import { ES_4 } from "./articles-es-4.mjs";
 
 /** Keyed by lang:from:to. Missing keys keep the short template. */
-export const ARTICLES = { ...LENGTH, ...MASS, ...TEMPERATURE, ...VOLUME, ...AREA, ...SPEED, ...TIME, ...DATA, ...ENERGY, ...PRESSURE, ...POWER, ...ANGLE, ...FREQUENCY, ...FUEL, ...FORCE, ...COOKING };
+export const ARTICLES = {
+  ...LENGTH, ...MASS, ...TEMPERATURE, ...VOLUME, ...AREA, ...SPEED, ...TIME,
+  ...DATA, ...ENERGY, ...PRESSURE, ...POWER, ...ANGLE, ...FREQUENCY, ...FUEL, ...FORCE, ...COOKING,
+  ...ES_1, ...ES_2, ...ES_3, ...ES_4
+};

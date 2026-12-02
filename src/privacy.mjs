@@ -1,5 +1,5 @@
 /** Full privacy policy for Swedish and English. Other languages link to the English page. */
-export const PRIVACY_LANGS = ["sv", "en"];
+export const PRIVACY_LANGS = ["sv", "en", "es"];
 
 export const PRIVACY = {
   sv: {
@@ -134,6 +134,74 @@ export const PRIVACY = {
         h: "Change your consent",
         paras: [
           "The Cookie settings link in the footer opens the same choices again. There you can turn analytics off or on and, when ads exist, ads. Storing the choice itself is necessary and cannot be switched off, because otherwise the site cannot remember what you answered."
+        ]
+      }
+    ]
+  },
+  es: {
+    title: "Privacidad",
+    description: "El responsable es Fredrik Nilsson. Esta página explica qué se guarda en el navegador, cuándo puede cargarse el análisis y qué pasa cuando se activen los anuncios.",
+    sections: [
+      {
+        h: "Responsable",
+        paras: [
+          "El responsable del tratamiento de convspark.com es Fredrik Nilsson. El contacto es privacy@convspark.com. No hay una sociedad ni un número de organización detrás del sitio."
+        ]
+      },
+      {
+        h: "Qué hace el sitio",
+        paras: [
+          "ConvSpark convierte unidades en tu navegador. No creas una cuenta. Los números que escribes no se envían a un servidor nuestro, y no guardamos una base de datos de visitantes."
+        ]
+      },
+      {
+        h: "Qué se guarda en el dispositivo",
+        paras: [
+          "El sitio no instala cookies propias. En localStorage de tu navegador pueden quedar tres cosas:"
+        ],
+        list: [
+          "convspark.langChoice, el idioma que elegiste.",
+          "convspark.theme, el modo de color automático, claro u oscuro.",
+          "convspark.consent, tu elección sobre el almacenamiento necesario, los anuncios y el análisis."
+        ]
+      },
+      {
+        h: "Análisis",
+        paras: [
+          "Cloudflare Web Analytics puede medir cómo se usa el sitio. El script solo se carga después de que aceptes el análisis, y solo cuando la dirección es convspark.com o www.convspark.com. No instala una cookie y no usa localStorage.",
+          "Cloudflare indica que la medición no guarda tu dirección IP como identificador. Una visita puede incluir la página, la página de procedencia, un país aproximado, el navegador y el tipo de dispositivo. No se usa Google Analytics (GA4)."
+        ]
+      },
+      {
+        h: "Anuncios",
+        paras: [
+          "Los anuncios están apagados. No se carga ningún script de anuncios y no se publica un ads.txt.",
+          "Cuando se activen, Google AdSense y sus proveedores de tecnología publicitaria podrán mostrar anuncios. Entonces se usará una plataforma de consentimiento certificada por Google (CMP) según el TCF y Google Consent Mode v2, de modo que las etiquetas de anuncios solo puedan leer y almacenar datos tras un consentimiento válido. Hasta ese momento no ocurre nada de eso."
+        ]
+      },
+      {
+        h: "Transferencias fuera de la UE",
+        paras: [
+          "Cloudflare puede tratar datos de análisis fuera de la UE y del EEE, también en Estados Unidos. Cuando haya anuncios, Google y sus proveedores también podrán tratar datos fuera de la UE y del EEE. Esos proveedores describen las garantías que usan, por ejemplo las cláusulas contractuales tipo de la UE."
+        ]
+      },
+      {
+        h: "Conservación",
+        paras: [
+          "El idioma, el tema y el consentimiento permanecen en tu navegador hasta que cambies la elección o borres los datos del sitio. Nosotros no guardamos un registro propio de visitantes. Cuánto tiempo conserva Cloudflare la estadística agregada lo marca ese servicio. Cuando haya anuncios, Google y sus socios fijan sus propios plazos para las cookies que instalen después del consentimiento."
+        ]
+      },
+      {
+        h: "Tus derechos",
+        paras: [
+          "Según el RGPD puedes pedir acceso, rectificación, supresión, limitación y oposición, y en algunos casos la portabilidad. Puedes retirar un consentimiento en cualquier momento. La retirada no deshace un tratamiento ya realizado.",
+          "No hay cuenta, así que casi todo está solo en tu navegador. El análisis no está hecho para señalar a una persona. Escribe a privacy@convspark.com para ejercer un derecho. Puedes reclamar ante la Agencia Española de Protección de Datos y ante la autoridad sueca IMY (imy.se), que es la del responsable."
+        ]
+      },
+      {
+        h: "Cambiar el consentimiento",
+        paras: [
+          "El enlace de ajustes de cookies del pie vuelve a abrir la misma elección. Ahí puedes apagar o encender el análisis y, cuando existan, los anuncios. Guardar la propia elección es necesario y no se puede desactivar: si no, el sitio no puede recordar lo que respondiste."
         ]
       }
     ]

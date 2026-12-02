@@ -44,7 +44,7 @@ export const ACTIVE_LANGS = LANG_ORDER.filter((code) => READY.has(code));
  * generated. The others get noindex,follow and stay out of sitemap.xml.
  * robots.txt stays Allow: / so crawlers can read the noindex tag.
  */
-export const INDEXED_LANGS = ["sv", "en"];
+export const INDEXED_LANGS = ["sv", "en", "es"];
 
 export const HTML_LANG = {
   en: "en", "en-GB": "en-GB", sv: "sv", de: "de", fr: "fr", es: "es", pt: "pt", it: "it",
