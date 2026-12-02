@@ -1,5 +1,5 @@
 /** Full privacy policy for Swedish and English. Other languages link to the English page. */
-export const PRIVACY_LANGS = ["sv", "en", "es"];
+export const PRIVACY_LANGS = ["sv", "en", "es", "zh"];
 
 export const PRIVACY = {
   sv: {
@@ -202,6 +202,74 @@ export const PRIVACY = {
         h: "Cambiar el consentimiento",
         paras: [
           "El enlace de ajustes de cookies del pie vuelve a abrir la misma elección. Ahí puedes apagar o encender el análisis y, cuando existan, los anuncios. Guardar la propia elección es necesario y no se puede desactivar: si no, el sitio no puede recordar lo que respondiste."
+        ]
+      }
+    ]
+  },
+  zh: {
+    title: "隐私",
+    description: "负责人是 Fredrik Nilsson。本页说明浏览器里保存什么、分析何时可以加载，以及将来开启广告时适用什么。",
+    sections: [
+      {
+        h: "负责人",
+        paras: [
+          "convspark.com 的处理负责人是 Fredrik Nilsson。联系方式是 privacy@convspark.com。网站背后没有公司，也没有组织编号。"
+        ]
+      },
+      {
+        h: "网站做什么",
+        paras: [
+          "ConvSpark 在你的浏览器里换算单位。你不需要注册账号。输入的数字不会发到我们的服务器，我们也没有访客数据库。"
+        ]
+      },
+      {
+        h: "保存在设备上的内容",
+        paras: [
+          "网站不设置自己的 cookie。你的浏览器 localStorage 里可能有三件事："
+        ],
+        list: [
+          "convspark.langChoice，你选择的语言。",
+          "convspark.theme，颜色模式：自动、浅色或深色。",
+          "convspark.consent，你对必要存储、广告和分析的选择。"
+        ]
+      },
+      {
+        h: "分析",
+        paras: [
+          "Cloudflare Web Analytics 可以统计网站如何被使用。脚本只在你同意分析之后加载，并且只在地址是 convspark.com 或 www.convspark.com 时加载。它不设置 cookie，也不使用 localStorage。",
+          "Cloudflare 说明这项测量不会把你的 IP 地址存成标识。一次访问可以包括页面、来源页、大致国家、浏览器和设备类型。不使用 Google Analytics（GA4）。"
+        ]
+      },
+      {
+        h: "广告",
+        paras: [
+          "广告是关闭的。没有加载广告脚本，也没有发布 ads.txt。",
+          "将来开启时，Google AdSense 及其广告技术供应商可以展示广告。届时会使用经 Google 认证的同意管理平台（CMP），遵循 TCF 和 Google Consent Mode v2，使广告标签只有在有效同意之后才能读取和存储信息。在那之前，这些都不会发生。"
+        ]
+      },
+      {
+        h: "向欧盟以外传输",
+        paras: [
+          "Cloudflare 可能在欧盟和欧洲经济区以外处理分析信息，包括在美国。开启广告后，Google 及其广告技术供应商也可能在欧盟和欧洲经济区以外处理信息。这些供应商会说明他们使用的保障措施，例如欧盟标准合同条款。"
+        ]
+      },
+      {
+        h: "保存期限",
+        paras: [
+          "语言、主题和同意选择留在你的浏览器里，直到你更改选择或清除网站数据。我们没有自己的访客服务器日志。Cloudflare 保留汇总统计多久，由该服务决定。开启广告后，Google 及其合作方为自己在同意之后设置的 cookie 规定各自的期限。"
+        ]
+      },
+      {
+        h: "你的权利",
+        paras: [
+          "根据 GDPR，你可以要求访问、更正、删除、限制和反对，在某些情况下还可以要求可携带。你可以随时撤回同意。撤回不影响已经发生的处理。",
+          "没有账号，所以大部分信息只在你的浏览器里。分析不是为了指出某一个人。要行使权利，请写到 privacy@convspark.com。你可以向瑞典隐私保护机关 IMY（imy.se）投诉，那是负责人所在地的机关；你也可以向自己所在地的监管机关投诉。"
+        ]
+      },
+      {
+        h: "更改同意",
+        paras: [
+          "页脚的 Cookie 设置会再次打开同一组选择。你可以在那里关闭或打开分析，以及在广告存在时关闭或打开广告。保存选择本身是必要的，不能关闭，否则网站无法记住你的回答。"
         ]
       }
     ]

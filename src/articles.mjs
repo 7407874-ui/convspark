@@ -18,10 +18,15 @@ import { ES_1 } from "./articles-es-1.mjs";
 import { ES_2 } from "./articles-es-2.mjs";
 import { ES_3 } from "./articles-es-3.mjs";
 import { ES_4 } from "./articles-es-4.mjs";
+import { ZH_1 } from "./articles-zh-1.mjs";
+import { ZH_2 } from "./articles-zh-2.mjs";
+import { ZH_3 } from "./articles-zh-3.mjs";
+import { ZH_4 } from "./articles-zh-4.mjs";
 
 /** Keyed by lang:from:to. Missing keys keep the short template. */
 export const ARTICLES = {
   ...LENGTH, ...MASS, ...TEMPERATURE, ...VOLUME, ...AREA, ...SPEED, ...TIME,
   ...DATA, ...ENERGY, ...PRESSURE, ...POWER, ...ANGLE, ...FREQUENCY, ...FUEL, ...FORCE, ...COOKING,
-  ...ES_1, ...ES_2, ...ES_3, ...ES_4
+  ...ES_1, ...ES_2, ...ES_3, ...ES_4,
+  ...ZH_1, ...ZH_2, ...ZH_3, ...ZH_4
 };
