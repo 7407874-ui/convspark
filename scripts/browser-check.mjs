@@ -510,6 +510,26 @@ await check("footer alignment and homepage spacing", async () => {
   }
 });
 
+await check("English flag is the US flag", async () => {
+  for (const width of [375, 1280]) {
+    await setSize(width, width === 375 ? 812 : 800);
+    for (const path of ["/en/", "/sv/cm-till-tum/"]) {
+      await go(`http://127.0.0.1:${port}${path}`);
+      const info = await evaluate(`(async () => {
+        const img = document.querySelector('img.flag[src*="flags/en.svg"]');
+        const svg = await fetch(img.src).then((response) => response.text());
+        const hreflang = document.querySelector('a[data-lang="en"]').getAttribute("hreflang");
+        return { src: img.getAttribute("src"), svg, hreflang, scroll: document.documentElement.scrollWidth <= document.documentElement.clientWidth + 1 };
+      })()`);
+      assert(info.src.includes("flags/en.svg?v="), info.src);
+      assert(info.hreflang === "en", info.hreflang);
+      assert(!info.svg.includes("#012169") && !info.svg.includes("#C8102E"), "UK flag still served");
+      assert(info.svg.includes("#3C3B6E") && info.svg.includes("#B22234"), "US flag missing");
+      assert(info.scroll, `scroll ${path} ${width}`);
+    }
+  }
+});
+
 await check("root routes to English", async () => {
   await go(`http://127.0.0.1:${port}/`);
   await delay(300);

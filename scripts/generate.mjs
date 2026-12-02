@@ -118,7 +118,7 @@ function langLinks(path, links, current) {
     const entry = links.find((link) => link.hreflang === UI[lang].html);
     const href = rel(path, entry.href.replace(`${SITE}/`, ""));
     const currentAttr = lang === current ? ' aria-current="page"' : "";
-    return `<li><a href="${esc(href)}" hreflang="${esc(UI[lang].html)}" lang="${esc(UI[lang].html)}" data-lang="${lang}"${currentAttr}><img class="flag" src="${esc(rel(path, `assets/flags/${lang}.svg`))}" alt="" width="20" height="14">${esc(UI[lang].name)}</a></li>`;
+    return `<li><a href="${esc(href)}" hreflang="${esc(UI[lang].html)}" lang="${esc(UI[lang].html)}" data-lang="${lang}"${currentAttr}><img class="flag" src="${esc(rel(path, `assets/flags/${lang}.svg?v=${version}`))}" alt="" width="20" height="14">${esc(UI[lang].name)}</a></li>`;
   }).join("");
 }
 const themeBoot = `<meta id="theme-color" name="theme-color" content="#f3efe6">
@@ -170,7 +170,7 @@ function header(path, ui, links, current, withSearch) {
       ${themeControl(ui)}
       <nav class="lang" aria-label="${esc(ui.langLabel)}">
         <button type="button" class="lang-btn" data-lang-button aria-expanded="false" aria-controls="lang-menu">
-          <img class="flag" src="${esc(rel(path, `assets/flags/${current}.svg`))}" alt="" width="20" height="14">
+          <img class="flag" src="${esc(rel(path, `assets/flags/${current}.svg?v=${version}`))}" alt="" width="20" height="14">
           <span>${esc(ui.name)}</span>
         </button>
         <ul id="lang-menu" class="menu" hidden>${langLinks(path, links, current)}</ul>
@@ -371,7 +371,7 @@ if (!sourceApp.includes("__V__") || !sourceApp.includes("__ACTIVE_LANGS__")) {
   throw new Error("app.js is missing __V__ or __ACTIVE_LANGS__");
 }
 const hash = createHash("sha256");
-for (const file of ["assets/style.css", "assets/convert.js", "assets/search.js", "assets/consent.js", "assets/config.js", "assets/suggest.js"]) {
+for (const file of ["assets/style.css", "assets/convert.js", "assets/search.js", "assets/consent.js", "assets/config.js", "assets/suggest.js", "assets/flags/en.svg"]) {
   hash.update(readFileSync(join(root, file)));
 }
 hash.update(JSON.stringify(LANGS));
@@ -390,7 +390,7 @@ renderPage({
   jsonld: graph([websiteLd("", "en")]),
   main: `<h1>ConvSpark</h1>
     <p class="lead">Choose Swedish or English. If JavaScript is available, this page opens English, or asks when your browser is set to Swedish.</p>
-    <ul class="lang-list">${LANGS.map((lang) => `<li><a href="${lang}/" hreflang="${esc(UI[lang].html)}" lang="${esc(UI[lang].html)}" data-lang="${lang}"><img class="flag" alt="" width="20" height="14" src="assets/flags/${lang}.svg">${esc(UI[lang].name)}</a></li>`).join("")}</ul>
+    <ul class="lang-list">${LANGS.map((lang) => `<li><a href="${lang}/" hreflang="${esc(UI[lang].html)}" lang="${esc(UI[lang].html)}" data-lang="${lang}"><img class="flag" alt="" width="20" height="14" src="assets/flags/${lang}.svg?v=${version}">${esc(UI[lang].name)}</a></li>`).join("")}</ul>
     <script>
     (function () {
       var langs = ${JSON.stringify(LANGS)};
