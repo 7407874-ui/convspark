@@ -363,6 +363,49 @@ await check("theme auto, light and dark", async () => {
   await send("Emulation.setEmulatedMedia", { features: [{ name: "prefers-color-scheme", value: "light" }] }, sessionId);
 });
 
+await check("menus stay inside the viewport", async () => {
+  for (const width of [320, 375, 430, 1280]) {
+    await setSize(width, width < 500 ? 720 : 800);
+    for (const base of ["", "/convspark"]) {
+      for (const lang of ["sv", "en"]) {
+        await go(`http://127.0.0.1:${port}${base}/${lang}/`);
+        const theme = await evaluate(`(() => {
+          document.getElementById("theme-button").click();
+          const r = document.getElementById("theme-menu").getBoundingClientRect();
+          const vw = document.documentElement.clientWidth;
+          return { left: r.left, right: r.right, top: r.top, bottom: r.bottom, vw, scroll: document.documentElement.scrollWidth <= vw + 1, text: document.getElementById("theme-menu").innerText };
+        })()`);
+        assert(theme.left >= -1 && theme.right <= theme.vw + 1 && theme.top >= -1, `theme ${base}/${lang} ${width}px ${JSON.stringify(theme)}`);
+        assert(theme.scroll, `theme scroll ${base}/${lang} ${width}`);
+        assert(theme.text.includes("Auto"), theme.text);
+        assert(lang === "sv" ? theme.text.includes("Ljust") && theme.text.includes("Mörkt") : theme.text.includes("Light") && theme.text.includes("Dark"), theme.text);
+        const language = await evaluate(`(() => {
+          document.querySelector("[data-lang-button]").click();
+          const r = document.getElementById("lang-menu").getBoundingClientRect();
+          const vw = document.documentElement.clientWidth;
+          return { left: r.left, right: r.right, vw, scroll: document.documentElement.scrollWidth <= vw + 1 };
+        })()`);
+        assert(language.left >= -1 && language.right <= language.vw + 1, `lang menu ${base}/${lang} ${width} ${JSON.stringify(language)}`);
+        assert(language.scroll, `lang scroll ${width}`);
+        const query = lang === "sv" ? "tum" : "inch";
+        const search = await evaluate(`(() => new Promise((resolve) => {
+          const field = document.getElementById("q");
+          field.value = ${JSON.stringify(query)};
+          field.dispatchEvent(new Event("input", { bubbles: true }));
+          setTimeout(() => {
+            const el = document.getElementById("search-results");
+            const r = el.getBoundingClientRect();
+            const vw = document.documentElement.clientWidth;
+            resolve({ left: r.left, right: r.right, vw, hidden: el.hidden, scroll: document.documentElement.scrollWidth <= vw + 1 });
+          }, 300);
+        }))()`);
+        assert(search.hidden === false && search.left >= -1 && search.right <= search.vw + 1, `search ${base}/${lang} ${width} ${JSON.stringify(search)}`);
+        assert(search.scroll, `search scroll ${width}`);
+      }
+    }
+  }
+});
+
 await check("desktop pages", async () => {
   await setSize(1280, 800);
   for (const path of ["/en/", "/en/cm-to-inches/", "/sv/", "/sv/cm-till-tum/", "/sv/langd/"]) {

@@ -38,6 +38,38 @@ function saveLangChoice(lang, pick) {
   localStorage.setItem("convspark.langChoice", JSON.stringify({ lang, pick }));
 }
 
+function placePopover(button, menu) {
+  const margin = 8;
+  const vw = document.documentElement.clientWidth;
+  const width = Math.min(288, Math.max(0, vw - margin * 2));
+  menu.style.position = "fixed";
+  menu.style.right = "auto";
+  menu.style.margin = "0";
+  menu.style.width = width + "px";
+  menu.style.maxWidth = width + "px";
+  menu.hidden = false;
+  const btn = button.getBoundingClientRect();
+  const rect = menu.getBoundingClientRect();
+  let left = btn.left;
+  if (left + width > vw - margin) left = vw - margin - width;
+  if (left < margin) left = margin;
+  let top = btn.bottom + 6;
+  if (top + rect.height > window.innerHeight - margin && btn.top > rect.height + margin) {
+    top = btn.top - rect.height - 6;
+  }
+  if (top < margin) top = margin;
+  menu.style.left = left + "px";
+  menu.style.top = top + "px";
+}
+
+function watchPopover(button, menu) {
+  const update = () => {
+    if (!menu.hidden) placePopover(button, menu);
+  };
+  window.addEventListener("resize", update);
+  if (window.visualViewport) window.visualViewport.addEventListener("resize", update);
+}
+
 function initLangMenu() {
   const button = document.querySelector("[data-lang-button]");
   const menu = document.getElementById("lang-menu");
@@ -51,7 +83,7 @@ function initLangMenu() {
     if (themeMenu) themeMenu.hidden = true;
     const themeButton = document.getElementById("theme-button");
     if (themeButton) themeButton.setAttribute("aria-expanded", "false");
-    menu.hidden = false;
+    placePopover(button, menu);
     button.setAttribute("aria-expanded", "true");
   }
   button.addEventListener("click", () => {
@@ -67,6 +99,7 @@ function initLangMenu() {
   menu.querySelectorAll("a[data-lang]").forEach((link) => {
     link.addEventListener("click", () => saveLangChoice(link.dataset.lang, "manual"));
   });
+  watchPopover(button, menu);
 }
 
 function initSuggest() {
@@ -450,7 +483,7 @@ function initTheme() {
     const langButton = document.querySelector("[data-lang-button]");
     if (langMenu) langMenu.hidden = true;
     if (langButton) langButton.setAttribute("aria-expanded", "false");
-    menu.hidden = false;
+    placePopover(button, menu);
     button.setAttribute("aria-expanded", "true");
   }
   button.addEventListener("click", () => {
@@ -476,6 +509,7 @@ function initTheme() {
   };
   if (media.addEventListener) media.addEventListener("change", onChange);
   else if (media.addListener) media.addListener(onChange);
+  watchPopover(button, menu);
 }
 
 initTheme();

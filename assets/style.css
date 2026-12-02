@@ -164,7 +164,8 @@ html.consent-known #consent { display: none; }
   letter-spacing: -0.03em;
 }
 .logo { width: 2rem; height: 2rem; color: var(--accent); display: block; }
-.search { position: relative; flex: 1 1 100%; }
+.search { position: relative; flex: 1 1 100%; min-width: 0; max-width: 100%; }
+.top { max-width: 100%; }
 .lang, .theme { position: relative; }
 .theme-btn {
   width: 44px;
@@ -224,7 +225,16 @@ html[data-theme="dark"] .theme-icon-dark { display: block; }
   max-height: min(24rem, 70vh);
   overflow: auto;
 }
-.menu { right: 0; width: min(18rem, calc(100vw - 1.5rem)); }
+.menu {
+  position: fixed;
+  z-index: 30;
+  right: auto;
+  left: 0.5rem;
+  top: 0.5rem;
+  width: min(18rem, calc(100vw - 1rem));
+  max-width: calc(100vw - 1rem);
+  margin: 0;
+}
 .menu a, .menu button, .search-results a {
   display: flex;
   align-items: center;
@@ -246,7 +256,7 @@ html[data-theme="dark"] .theme-icon-dark { display: block; }
 }
 input::placeholder { color: var(--muted); opacity: 1; }
 .search input[type="search"] { width: 100%; }
-.search-results { left: 0; right: 0; top: 100%; }
+.search-results { left: 0; right: 0; top: 100%; width: auto; max-width: 100%; }
 .search-empty { padding: 0.6rem 0.7rem; color: var(--muted); }
 
 input, select {
