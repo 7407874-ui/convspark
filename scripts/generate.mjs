@@ -7,6 +7,7 @@ import { ICONS, LOGO } from "../src/icons.mjs";
 import { UI } from "../src/i18n.mjs";
 import { ACTIVE_LANGS, LANGS as ALL_LANGS, RTL_LANGS, SITE } from "../src/meta.mjs";
 import { ARTICLES } from "../src/articles.mjs";
+import { PAGE_COPY } from "../src/pages.mjs";
 import { PRIVACY, PRIVACY_LANGS } from "../src/privacy.mjs";
 import { SWITCH_LANGS } from "../src/switch-order.mjs";
 
@@ -199,6 +200,11 @@ function footer(path, lang) {
       </nav>
       <p>${esc(ui.footerNote)}</p>
     </footer>`;
+}
+function copyHtml(lang, id) {
+  const block = PAGE_COPY[`${lang}:${id}`];
+  if (!block) return "";
+  return block.map((para) => `<p>${esc(para)}</p>`).join("");
 }
 function policyHtml(doc) {
   const linked = (text) => esc(text)
@@ -399,6 +405,7 @@ hash.update(JSON.stringify(LANGS));
 hash.update(JSON.stringify(SWITCH_LANGS));
 hash.update(JSON.stringify(PRIVACY));
 hash.update(JSON.stringify(ARTICLES));
+hash.update(JSON.stringify(PAGE_COPY));
 hash.update(sourceApp);
 version = hash.digest("hex").slice(0, 10);
 write("assets/app.js", sourceApp.replaceAll("__V__", version).replaceAll("__ACTIVE_LANGS__", JSON.stringify(LANGS)));
@@ -452,6 +459,7 @@ for (const lang of LANGS) {
       ${ad(ui.adLabel, "mid", "ad-mid")}
       <section class="home-categories"><h2>${esc(ui.categoriesHeading)}</h2><div class="cards">${cards}</div></section>
       <section class="home-popular"><h2>${esc(ui.popularHeading)}</h2><div class="pills">${popular}</div></section>
+      ${copyHtml(lang, "home")}
       ${ad(ui.adLabel, "bottom", "ad-bottom")}
     </div></div>`;
   renderPage({
@@ -482,7 +490,7 @@ for (const lang of LANGS) {
     ])]),
     main: `${crumbs(aboutPath, ui, [{ label: ui.homeName, path }, { label: ui.aboutName, path: aboutPath }])}
       <h1>${esc(ui.aboutTitle)}</h1>
-      ${ui.aboutParas.map((para) => `<p>${esc(para)}</p>`).join("")}`
+      ${copyHtml(lang, "about") || ui.aboutParas.map((para) => `<p>${esc(para)}</p>`).join("")}`
   });
 
   if (PRIVACY_LANGS.includes(lang)) {
@@ -525,6 +533,7 @@ for (const lang of LANGS) {
         ${converterHtml(category.id, fallback.from, fallback.to, lang)}
         <p id="formula" class="formula">${esc(describeConversion(UNIT_BY_ID[fallback.from], UNIT_BY_ID[fallback.to], ui.html))}</p>
         ${ad(ui.adLabel, "mid", "ad-mid")}
+        ${copyHtml(lang, category.id)}
         ${tableHtml(fallback.from, fallback.to, lang, ui)}
         ${ad(ui.adLabel, "bottom", "ad-bottom")}
       </div><aside class="sidebar">${relatedHtml(category.id, lang, "")}</aside></div>`;
