@@ -334,7 +334,7 @@ if (!sourceApp.includes("__V__") || !sourceApp.includes("__ACTIVE_LANGS__")) {
   throw new Error("app.js is missing __V__ or __ACTIVE_LANGS__");
 }
 const hash = createHash("sha256");
-for (const file of ["assets/style.css", "assets/convert.js", "assets/consent.js", "assets/config.js", "assets/suggest.js"]) {
+for (const file of ["assets/style.css", "assets/convert.js", "assets/search.js", "assets/consent.js", "assets/config.js", "assets/suggest.js"]) {
   hash.update(readFileSync(join(root, file)));
 }
 hash.update(JSON.stringify(LANGS));
@@ -554,13 +554,20 @@ for (const lang of LANGS) {
   const items = [];
   for (const category of CATEGORIES) {
     const row = ui.categories[category.id];
-    items.push({ t: `${row.name} ${row.blurb}`, s: `${row.slug}/`, k: "category" });
+    items.push({
+      t: row.name,
+      q: `${row.name} ${row.blurb} ${row.slug}`,
+      s: `${row.slug}/`,
+      k: "category"
+    });
   }
   for (const pair of PAIRS) {
     const from = UNIT_BY_ID[pair.from];
     const to = UNIT_BY_ID[pair.to];
+    const title = pairTitle(pair, lang);
     items.push({
-      t: `${pairTitle(pair, lang)} ${from.symbol} ${to.symbol} ${from.name[lang]} ${to.name[lang]}`,
+      t: title,
+      q: [title, from.symbol, to.symbol, from.name[lang], to.name[lang], from.slug[lang], to.slug[lang], pairSlug(pair, lang)].join(" "),
       s: `${pairSlug(pair, lang)}/`,
       k: "pair"
     });
@@ -570,7 +577,8 @@ for (const lang of LANGS) {
       const unit = UNIT_BY_ID[id];
       if (unit.category !== category.id) continue;
       items.push({
-        t: `${unit.name[lang]} ${unit.symbol}`,
+        t: `${unit.name[lang]} (${unit.symbol})`,
+        q: `${unit.name[lang]} ${unit.symbol} ${unit.slug[lang]}`,
         s: `${ui.categories[category.id].slug}/?from=${unit.id}`,
         k: "unit"
       });

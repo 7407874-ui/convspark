@@ -1,4 +1,5 @@
 import { convert, describeConversion, formatNumber, tidy } from "./convert.js?v=__V__";
+import { rankItems } from "./search.js?v=__V__";
 
 const root = document.body.dataset.root || "";
 const pageLang = document.documentElement.dataset.lang || "";
@@ -287,30 +288,35 @@ function initConverter() {
   render();
 }
 
-function norm(text) {
-  return text.toLocaleLowerCase(locale).normalize("NFD").replace(/\p{M}/gu, "");
-}
-
 function initSearch() {
   const input = document.getElementById("q");
   const list = document.getElementById("search-results");
   const endpoint = document.body.dataset.search;
   if (!input || !list || !endpoint) return;
+  const indexUrl = new URL(endpoint, document.baseURI).href;
   let items = null;
   let loading = null;
   let active = -1;
+  let ticket = 0;
 
   function close() {
     list.hidden = true;
     list.replaceChildren();
     input.setAttribute("aria-expanded", "false");
+    input.removeAttribute("aria-activedescendant");
     active = -1;
   }
   function ensure() {
     if (items) return Promise.resolve(items);
     if (!loading) {
-      loading = fetch(endpoint).then((response) => response.json()).then((payload) => {
+      loading = fetch(indexUrl).then((response) => {
+        if (!response.ok) throw new Error(String(response.status));
+        return response.json();
+      }).then((payload) => {
         items = payload.items || [];
+        return items;
+      }).catch(() => {
+        items = [];
         return items;
       });
     }
@@ -322,16 +328,18 @@ function initSearch() {
     if (!matches.length) {
       const empty = document.createElement("li");
       empty.className = "search-empty";
+      empty.setAttribute("role", "presentation");
       empty.textContent = input.dataset.empty || "";
       list.append(empty);
     } else {
       matches.slice(0, 8).forEach((item, index) => {
         const li = document.createElement("li");
         const link = document.createElement("a");
-        link.href = root + item.s;
+        link.href = new URL(root + item.s, document.baseURI).href;
         link.id = `search-opt-${index}`;
         link.setAttribute("role", "option");
-        link.textContent = item.t;
+        const label = item.t || "";
+        link.textContent = label ? label.charAt(0).toLocaleUpperCase(locale) + label.slice(1) : label;
         li.append(link);
         list.append(li);
       });
@@ -340,14 +348,15 @@ function initSearch() {
     input.setAttribute("aria-expanded", "true");
   }
   async function update() {
-    const query = norm(input.value.trim());
-    if (!query) {
+    const current = ++ticket;
+    const typed = input.value.trim();
+    if (!typed) {
       close();
       return;
     }
     const all = await ensure();
-    const matches = all.filter((item) => norm(item.t).includes(query));
-    show(matches);
+    if (current !== ticket) return;
+    show(rankItems(all, typed, locale));
   }
   input.addEventListener("input", () => {
     update();

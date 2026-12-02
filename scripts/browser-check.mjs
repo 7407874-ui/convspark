@@ -20,6 +20,8 @@ const types = {
 const server = createServer((req, res) => {
   const url = new URL(req.url, `http://127.0.0.1:${port}`);
   let pathname = decodeURIComponent(url.pathname);
+  if (pathname === "/convspark") pathname = "/";
+  if (pathname.startsWith("/convspark/")) pathname = pathname.slice("/convspark".length);
   if (pathname.endsWith("/")) pathname += "index.html";
   const file = normalize(join(root, pathname));
   if (!file.startsWith(root) || !existsSync(file) || !statSync(file).isFile()) {
@@ -174,6 +176,87 @@ await check("Swedish comma conversion", async () => {
     return document.getElementById("result").textContent;
   })()`);
   assert(/1/.test(result) && /tum/i.test(result), result);
+});
+
+await check("search under subdirectory and domain root", async () => {
+  const cases = [
+    { lang: "sv", query: "cm till tum", expect: "cm-till-tum/" },
+    { lang: "sv", query: "cm tum", expect: "cm-till-tum/" },
+    { lang: "sv", query: "tum", expect: "tum" },
+    { lang: "sv", query: "kg pund", expect: "kg-till-pund/" },
+    { lang: "sv", query: "celsius", expect: "celsius" },
+    { lang: "en", query: "cm to inches", expect: "cm-to-inches/" },
+    { lang: "en", query: "celsius", expect: "celsius" }
+  ];
+  for (const base of ["", "/convspark"]) {
+    for (const width of [375, 1280]) {
+      await setSize(width, width === 375 ? 812 : 800);
+      for (const item of cases) {
+        await go(`http://127.0.0.1:${port}${base}/${item.lang}/`);
+        const found = await evaluate(`(() => new Promise((resolve) => {
+          const field = document.getElementById("q");
+          field.value = ${JSON.stringify("QUERY")};
+          field.dispatchEvent(new Event("input", { bubbles: true }));
+          setTimeout(() => {
+            const link = document.querySelector("#search-results a");
+            const empty = document.querySelector(".search-empty");
+            resolve({
+              href: link ? link.getAttribute("href") : "",
+              empty: empty ? empty.textContent : "",
+              scroll: document.documentElement.scrollWidth <= document.documentElement.clientWidth + 1
+            });
+          }, 350);
+        }))()`.replace("QUERY", item.query));
+        assert(found.scroll === true, `horizontal scroll ${base} ${width} ${item.query}`);
+        assert(found.href.includes(item.expect), `${base} ${width} ${item.lang} "${item.query}" -> ${found.href} empty=${found.empty}`);
+      }
+    }
+  }
+  await setSize(375, 812);
+  await go(`http://127.0.0.1:${port}/convspark/sv/`);
+  await evaluate(`(() => new Promise((resolve) => {
+    const field = document.getElementById("q");
+    field.focus();
+    field.value = "cm till tum";
+    field.dispatchEvent(new Event("input", { bubbles: true }));
+    setTimeout(() => {
+      field.dispatchEvent(new KeyboardEvent("keydown", { key: "ArrowDown", bubbles: true }));
+      field.dispatchEvent(new KeyboardEvent("keydown", { key: "Enter", bubbles: true }));
+      resolve(true);
+    }, 350);
+  }))()`);
+  await delay(250);
+  const entered = await evaluate("location.pathname");
+  assert(entered.includes("/convspark/sv/cm-till-tum"), entered);
+  await go(`http://127.0.0.1:${port}/sv/`);
+  await evaluate(`(() => new Promise((resolve) => {
+    const field = document.getElementById("q");
+    field.value = "kg pund";
+    field.dispatchEvent(new Event("input", { bubbles: true }));
+    setTimeout(() => {
+      document.querySelector("#search-results a").click();
+      resolve(true);
+    }, 350);
+  }))()`);
+  await delay(250);
+  const clicked = await evaluate("location.pathname");
+  assert(clicked.endsWith("/sv/kg-till-pund/") || clicked.endsWith("/sv/kg-till-pund/index.html"), clicked);
+  await go(`http://127.0.0.1:${port}/convspark/en/`);
+  const empty = await evaluate(`(() => new Promise((resolve) => {
+    const field = document.getElementById("q");
+    field.value = "zzzz-no-unit";
+    field.dispatchEvent(new Event("input", { bubbles: true }));
+    setTimeout(() => resolve((document.querySelector(".search-empty") || {}).textContent || ""), 350);
+  }))()`);
+  assert(empty === "No matches.", empty);
+  await go(`http://127.0.0.1:${port}/sv/cm-till-tum/`);
+  const swedishEmpty = await evaluate(`(() => new Promise((resolve) => {
+    const field = document.getElementById("q");
+    field.value = "zzzz-ingen-enhet";
+    field.dispatchEvent(new Event("input", { bubbles: true }));
+    setTimeout(() => resolve((document.querySelector(".search-empty") || {}).textContent || ""), 350);
+  }))()`);
+  assert(swedishEmpty === "Inga träffar.", swedishEmpty);
 });
 
 await check("desktop pages", async () => {
