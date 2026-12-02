@@ -260,6 +260,9 @@ function documentHtml({ path, lang, title, description, links, jsonld, main, sea
   const dataRoot = depth >= 2 ? "../" : "";
   const dataSearch = search ? (depth >= 2 ? "../search.json" : "search.json") : "";
   const dir = RTL_LANGS.has(lang) ? "rtl" : "ltr";
+  const adsense = (lang === "sv" || lang === "en") && path !== "sv/integritet/" && path !== "en/privacy/"
+    ? `<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5635643956039757" crossorigin="anonymous"></script>`
+    : "";
   return `<!DOCTYPE html>
 <html lang="${esc(ui.html)}" dir="${dir}" data-lang="${esc(lang)}">
 <head>
@@ -283,6 +286,7 @@ ${alternateTags(alternates)}
 <link rel="icon" href="${esc(asset(path, "favicon.svg"))}" type="image/svg+xml">
 <link rel="manifest" href="${esc(rel(path, "manifest.webmanifest"))}">
 <link rel="stylesheet" href="${esc(asset(path, "style.css"))}">
+${adsense}
 <script>try{if(localStorage.getItem("convspark.consent"))document.documentElement.classList.add("consent-known");}catch(e){}</script>
 ${jsonScript(jsonld)}
 </head>

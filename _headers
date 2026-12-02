@@ -3,8 +3,11 @@
   Referrer-Policy: strict-origin-when-cross-origin
   X-Frame-Options: DENY
   Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=()
-  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; connect-src 'self' https://cloudflareinsights.com https://static.cloudflareinsights.com; img-src 'self' data:; style-src 'self'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; object-src 'none'
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com https://pagead2.googlesyndication.com https://*.googlesyndication.com https://*.doubleclick.net https://googleads.g.doubleclick.net https://*.google.com https://*.googleadservices.com https://fundingchoicesmessages.google.com https://*.gstatic.com; connect-src 'self' https://cloudflareinsights.com https://static.cloudflareinsights.com https://pagead2.googlesyndication.com https://*.googlesyndication.com https://*.doubleclick.net https://googleads.g.doubleclick.net https://*.google.com https://google.com https://*.googleadservices.com https://fundingchoicesmessages.google.com https://*.gstatic.com; img-src 'self' data: https://pagead2.googlesyndication.com https://*.googlesyndication.com https://tpc.googlesyndication.com https://*.doubleclick.net https://googleads.g.doubleclick.net https://*.google.com https://*.googleadservices.com https://*.gstatic.com; frame-src https://pagead2.googlesyndication.com https://*.googlesyndication.com https://tpc.googlesyndication.com https://*.doubleclick.net https://googleads.g.doubleclick.net https://*.google.com https://google.com https://fundingchoicesmessages.google.com; style-src 'self'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; object-src 'none'
   Cache-Control: public, max-age=600
+
+/ads.txt
+  Content-Type: text/plain; charset=utf-8
 
 /assets/*
   ! Cache-Control

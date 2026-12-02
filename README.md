@@ -27,17 +27,11 @@ Kända faktorer som testerna låser: 1 tum = 2,54 cm, 0 °C = 32 °F, 1 mile = 1
 
 ## Annonser senare
 
-Annonsytorna är avstängda. Flaggan i `assets/config.js` ska vara `ADS_ENABLED: false` tills ett riktigt AdSense-utgivar-id finns. Det finns ingen `ads.txt` och ingen annonstagg i repot. Lägg inte in en platshållare.
+Annonsytorna är avstängda. `ADS_ENABLED` i `assets/config.js` ska vara `false`. `ads.txt` i roten har utgivar-id `pub-5635643956039757`. Googles AdSense-skript ligger i `<head>` på svenska och engelska sidor, inte på integritetssidorna och inte på andra språk. Ingen egen CMP-snippet finns i sajten.
 
 Två ytor kan visas, båda i flödet, aldrig klistrade över innehållet: `mid` under omvandlaren och `bottom` efter frågorna. Integritetssidan har ingen yta. Etiketten är ”Annons” eller ”Ad”. Ytorna förblir dolda tills både flaggan är sann och besökaren har godkänt annonser i `window.convsparkConsent`.
 
-När det riktiga id:t finns, i den här ordningen:
-
-1. Skapa `ads.txt` i roten med en rad, där `pub-XXXX` byts mot det riktiga id:t: `google.com, pub-XXXX, DIRECT, f08c47fec0942fa0`
-2. Ladda AdSense-skriptet bara efter `convsparkConsent.has("ads")`, och bara om flaggan är sann. Ingen Google-certifierad CMP-snippet ska läggas in förrän den koden har lämnats över.
-3. Kör generatorn så att cache-nyckeln byts.
-
-Gör inte steg 1 eller 2 med ett påhittat id.
+`ads.txt` är redan publicerad: `google.com, pub-5635643956039757, DIRECT, f08c47fec0942fa0`. AdSense-skriptet sitter i `<head>` på sv och en, inte bakom `convsparkConsent`. Egna ytor visas först när `ADS_ENABLED` sätts till `true` och besökaren har godkänt annonser. Lägg inte in en egen CMP-snippet.
 
 ## Cloudflare Worker
 

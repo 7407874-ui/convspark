@@ -37,13 +37,23 @@ test("internal links resolve and scripts stay local", () => {
   for (const file of htmlFiles) {
     if (file.endsWith(`${join(root, "404.html")}`)) continue;
     const html = readFileSync(file, "utf8");
-    if (/adsbygoogle|googlesyndication|google-analytics|gtag\(|cloudflareinsights|beacon\.min\.js/.test(html)) {
-      externalScripts.push(rel(file));
+    const path = rel(file);
+    const adsense = "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5635643956039757";
+    const pageLang = path === "index.html" ? "en" : path.split("/")[0];
+    const privacy = path === "sv/integritet/index.html" || path === "en/privacy/index.html";
+    const wantAdsense = (pageLang === "sv" || pageLang === "en") && !privacy;
+    if (html.includes("adsbygoogle") !== wantAdsense) externalScripts.push(`${path} adsense`);
+    if (wantAdsense && !html.includes(`<script async src="${adsense}" crossorigin="anonymous"></script>`)) {
+      externalScripts.push(`${path} adsense markup`);
+    }
+    if (/google-analytics|gtag\(|cloudflareinsights|beacon\.min\.js/.test(html)) {
+      externalScripts.push(path);
     }
     for (const match of html.matchAll(/\s(?:href|src)="([^"]+)"/g)) {
       const href = match[1];
       if (href.startsWith("mailto:") || href.startsWith("http://") || href.startsWith("https://") || href.startsWith("#") || href.startsWith("data:")) {
         if ((href.startsWith("http://") || href.startsWith("https://")) && /<script[^>]+src=/.test(match[0]) === false) {
+          if (href.startsWith("https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js")) continue;
           const script = new RegExp(`<script[^>]+src="${href.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}"`);
           if (script.test(html)) externalScripts.push(`${rel(file)} ${href}`);
         }
@@ -133,7 +143,10 @@ test("hreflang, canonical and sitemap stay consistent", () => {
   assert.equal(enPolicy.includes("third-party scripts"), false);
   assert.equal(existsSync(join(root, "de", "datenschutz", "index.html")), false);
   assert.match(readFileSync(join(root, "de", "index.html"), "utf8"), /href="\.\.\/en\/privacy\/"/);
-  assert.equal(existsSync(join(root, "ads.txt")), false);
+  assert.equal(readFileSync(join(root, "ads.txt"), "utf8"), "google.com, pub-5635643956039757, DIRECT, f08c47fec0942fa0\n");
+  assert.equal(readFileSync(join(root, "es", "index.html"), "utf8").includes("adsbygoogle"), false);
+  assert.equal(readFileSync(join(root, "zh", "index.html"), "utf8").includes("adsbygoogle"), false);
+  assert.equal(readFileSync(join(root, "hi", "index.html"), "utf8").includes("adsbygoogle"), false);
   assert.equal(svPolicy.includes("data-ad-slot"), false);
   assert.equal(enPolicy.includes("data-ad-slot"), false);
   assert.equal(readFileSync(join(root, "en", "cm-to-inches", "index.html"), "utf8").includes("ad-side"), false);

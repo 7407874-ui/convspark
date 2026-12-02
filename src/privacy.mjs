@@ -39,7 +39,7 @@ export const PRIVACY = {
       {
         h: "Annonser",
         paras: [
-          "Annonser är avstängda. Inget annonsskript laddas, och ingen ads.txt publiceras.",
+          "Egna annonsytor är avstängda. ads.txt publiceras med utgivar-id pub-5635643956039757. Googles AdSense-skript laddas på svenska och engelska sidor, utom den här sidan. Övriga språk laddar det inte. Sajten har ingen egen CMP-snippet. Google sätter upp sin CMP i AdSense.",
           "När annonser aktiveras kan Google AdSense och dess annonsteknikleverantörer visa annonser. Då används en Google-certifierad samtyckesplattform (CMP) enligt TCF och Google Consent Mode v2, så att annonstaggar bara får läsa och lagra uppgifter efter ett giltigt samtycke. Fram till dess händer inget av det."
         ]
       },
@@ -107,7 +107,7 @@ export const PRIVACY = {
       {
         h: "Advertising",
         paras: [
-          "Ads are off. No ad script is loaded, and no ads.txt is published.",
+          "Our own ad slots are off. ads.txt is published with publisher id pub-5635643956039757. Google's AdSense script loads on Swedish and English pages, except this page. Other languages do not load it. The site has no CMP snippet of its own. Google sets up its CMP in AdSense.",
           "When ads are switched on, Google AdSense and its ad technology vendors may show ads. A Google-certified consent management platform (CMP) under the TCF and Google Consent Mode v2 will then be used, so ad tags may read and store information only after valid consent. Until then, none of that happens."
         ]
       },
@@ -175,7 +175,7 @@ export const PRIVACY = {
       {
         h: "Anuncios",
         paras: [
-          "Los anuncios están apagados. No se carga ningún script de anuncios y no se publica un ads.txt.",
+          "Nuestros espacios de anuncios están apagados. ads.txt se publica con el id pub-5635643956039757. El script de Google AdSense se carga en las páginas en sueco y en inglés, salvo la de privacidad. Los demás idiomas no lo cargan. El sitio no incluye su propio fragmento de CMP. Google configura su CMP en AdSense.",
           "Cuando se activen, Google AdSense y sus proveedores de tecnología publicitaria podrán mostrar anuncios. Entonces se usará una plataforma de consentimiento certificada por Google (CMP) según el TCF y Google Consent Mode v2, de modo que las etiquetas de anuncios solo puedan leer y almacenar datos tras un consentimiento válido. Hasta ese momento no ocurre nada de eso."
         ]
       },
@@ -243,7 +243,7 @@ export const PRIVACY = {
       {
         h: "广告",
         paras: [
-          "广告是关闭的。没有加载广告脚本，也没有发布 ads.txt。",
+          "我们自己的广告位是关闭的。ads.txt 已发布，发布商 id 为 pub-5635643956039757。Google AdSense 脚本只在瑞典语和英语页面加载，隐私页除外。其他语言不加载它。网站没有自己的 CMP 代码。Google 的 CMP 在 AdSense 里设置。",
           "将来开启时，Google AdSense 及其广告技术供应商可以展示广告。届时会使用经 Google 认证的同意管理平台（CMP），遵循 TCF 和 Google Consent Mode v2，使广告标签只有在有效同意之后才能读取和存储信息。在那之前，这些都不会发生。"
         ]
       },
@@ -311,7 +311,7 @@ export const PRIVACY = {
       {
         h: "विज्ञापन",
         paras: [
-          "विज्ञापन बंद हैं। कोई विज्ञापन स्क्रिप्ट लोड नहीं होती और ads.txt प्रकाशित नहीं होता।",
+          "हमारे अपने विज्ञापन स्थान बंद हैं। ads.txt प्रकाशित है, प्रकाशक id pub-5635643956039757। Google AdSense स्क्रिप्ट केवल स्वीडिश और अंग्रेज़ी पृष्ठों पर लोड होती है, गोपनीयता पृष्ठ को छोड़कर। अन्य भाषाएँ इसे लोड नहीं करतीं। साइट में अपना CMP स्निपेट नहीं है। Google अपना CMP AdSense में सेट करता है।",
           "जब विज्ञापन चालू होंगे, Google AdSense और उसके विज्ञापन-तकनीक प्रदाता विज्ञापन दिखा सकते हैं। तब Google-प्रमाणित सहमति मंच (CMP) TCF और Google Consent Mode v2 के अनुसार इस्तेमाल होगा, ताकि विज्ञापन टैग जानकारी केवल वैध सहमति के बाद पढ़ और सहेज सकें। तब तक इनमें से कुछ नहीं होता।"
         ]
       },
