@@ -4,6 +4,7 @@ import { dirname, join, normalize } from "node:path";
 import test from "node:test";
 import { UI } from "../src/i18n.mjs";
 import { ACTIVE_LANGS, LANGS } from "../src/meta.mjs";
+import { SWITCH_LANGS } from "../src/switch-order.mjs";
 
 const root = join(import.meta.dirname, "..");
 const htmlFiles = [];
@@ -70,6 +71,9 @@ test("hreflang, canonical and sitemap stay consistent", () => {
   assert.equal(robots.includes("github.io"), false);
   assert.equal(sitemap.includes("github.io/convspark"), false);
   assert.equal(sitemap.includes("https://convspark.com/convspark/"), false);
+  const firstUrl = sitemap.slice(sitemap.indexOf("<url>"), sitemap.indexOf("</url>"));
+  const sitemapOrder = [...firstUrl.matchAll(/hreflang="([^"]+)"/g)].map((match) => match[1]);
+  assert.deepEqual(sitemapOrder, [...ACTIVE_LANGS.map((lang) => UI[lang].html), "x-default"]);
   for (const file of htmlFiles) {
     if (file.endsWith("404.html")) {
       assert.match(readFileSync(file, "utf8"), /noindex/);
@@ -90,6 +94,12 @@ test("hreflang, canonical and sitemap stay consistent", () => {
   assert.equal(existsSync(join(root, "sv", "search.json")), true);
   const enMenu = readFileSync(join(root, "en", "index.html"), "utf8");
   for (const lang of ACTIVE_LANGS) assert.match(enMenu, new RegExp(`data-lang="${lang}"`));
+  const menuBlock = [...enMenu.matchAll(/id="lang-menu"[\s\S]*?<\/ul>/g)][0][0];
+  const menuOrder = [...menuBlock.matchAll(/data-lang="([^"]+)"/g)].map((match) => match[1]);
+  assert.deepEqual(menuOrder, SWITCH_LANGS);
+  const head = enMenu.slice(0, enMenu.indexOf("</head>"));
+  const alternateOrder = [...head.matchAll(/<link rel="alternate" hreflang="([^"]+)"/g)].map((match) => match[1]);
+  assert.deepEqual(alternateOrder, [...ACTIVE_LANGS.map((lang) => UI[lang].html), "x-default"]);
   assert.match(readFileSync(join(root, "en-GB", "index.html"), "utf8"), /English \(UK\)/);
   assert.match(readFileSync(join(root, "en-GB", "litres-to-gallons", "index.html"), "utf8"), /litre/);
 });

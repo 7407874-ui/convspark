@@ -6,6 +6,7 @@ import { convert, describeConversion, formatNumber } from "../assets/convert.js"
 import { ICONS, LOGO } from "../src/icons.mjs";
 import { UI } from "../src/i18n.mjs";
 import { ACTIVE_LANGS, LANGS as ALL_LANGS, RTL_LANGS, SITE } from "../src/meta.mjs";
+import { SWITCH_LANGS } from "../src/switch-order.mjs";
 
 const LANGS = ACTIVE_LANGS;
 for (const lang of LANGS) {
@@ -114,7 +115,7 @@ function crumbs(path, ui, items) {
   return `<nav class="crumbs" aria-label="${esc(ui.breadcrumbLabel)}"><ol>${html}</ol></nav>`;
 }
 function langLinks(path, links, current) {
-  return LANGS.map((lang) => {
+  return SWITCH_LANGS.map((lang) => {
     const entry = links.find((link) => link.hreflang === UI[lang].html);
     const href = rel(path, entry.href.replace(`${SITE}/`, ""));
     const currentAttr = lang === current ? ' aria-current="page"' : "";
@@ -380,6 +381,7 @@ for (const file of ["assets/style.css", "assets/convert.js", "assets/search.js",
   hash.update(readFileSync(join(root, file)));
 }
 hash.update(JSON.stringify(LANGS));
+hash.update(JSON.stringify(SWITCH_LANGS));
 hash.update(sourceApp);
 version = hash.digest("hex").slice(0, 10);
 write("assets/app.js", sourceApp.replaceAll("__V__", version).replaceAll("__ACTIVE_LANGS__", JSON.stringify(LANGS)));
@@ -395,7 +397,7 @@ renderPage({
   jsonld: graph([websiteLd("", "en")]),
   main: `<h1>ConvSpark</h1>
     <p class="lead">Choose a language. If JavaScript is available, this page opens your language, or asks when your browser is set to Swedish.</p>
-    <ul class="lang-list">${LANGS.map((lang) => `<li><a href="${lang}/" hreflang="${esc(UI[lang].html)}" lang="${esc(UI[lang].html)}" data-lang="${lang}"><img class="flag" alt="" width="20" height="14" src="assets/flags/${lang}.svg?v=${version}">${esc(UI[lang].name)}</a></li>`).join("")}</ul>
+    <ul class="lang-list">${SWITCH_LANGS.map((lang) => `<li><a href="${lang}/" hreflang="${esc(UI[lang].html)}" lang="${esc(UI[lang].html)}" data-lang="${lang}"><img class="flag" alt="" width="20" height="14" src="assets/flags/${lang}.svg?v=${version}">${esc(UI[lang].name)}</a></li>`).join("")}</ul>
     <script>
     (function () {
       var langs = ${JSON.stringify(LANGS)};
@@ -651,7 +653,7 @@ write("manifest.webmanifest", JSON.stringify({
   icons: [{ src: "assets/favicon.svg", sizes: "any", type: "image/svg+xml", purpose: "any" }]
 }, null, 2));
 
-const langList = LANGS.map((lang) => ({ id: lang, name: UI[lang].name }));
+const langList = SWITCH_LANGS.map((lang) => ({ id: lang, name: UI[lang].name }));
 write("404.html", `<!DOCTYPE html>
 <html lang="en" data-lang="en">
 <head>

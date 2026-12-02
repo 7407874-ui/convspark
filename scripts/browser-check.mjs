@@ -558,12 +558,14 @@ await check("Arabic page is right to left", async () => {
       const root = document.documentElement;
       const hreflang = [...document.querySelectorAll('link[rel="alternate"]')].map((node) => node.getAttribute("hreflang"));
       const scroll = root.scrollWidth <= root.clientWidth + 1;
-      return { lang: root.lang, dir: root.dir, hreflang, scroll, title: document.title };
+      const menu = [...document.querySelectorAll("#lang-menu a")].map((link) => link.dataset.lang);
+      return { lang: root.lang, dir: root.dir, hreflang, scroll, title: document.title, menu };
     })()`);
     assert(info.lang === "ar" && info.dir === "rtl", `${info.lang} ${info.dir}`);
     assert(info.hreflang.includes("ar") && info.hreflang.includes("en-GB") && info.hreflang.includes("x-default"), info.hreflang.join(","));
     assert(info.scroll, `scroll ${width}`);
     assert(info.title.includes("محوّل"), info.title);
+    assert(info.menu.slice(0, 7).join(",") === "en,en-GB,es,zh,sv,no,da", info.menu.slice(0, 7).join(","));
     const hits = await evaluate(`(() => {
       const field = document.getElementById("q");
       field.value = "cm إلى بوصة";
@@ -574,6 +576,18 @@ await check("Arabic page is right to left", async () => {
       }, 400));
     })()`);
     assert(hits.includes("cm-ila-"), hits || "no arabic search hit");
+  }
+  for (const lang of ["ur", "fa", "pnb"]) {
+    for (const width of [320, 430]) {
+      await setSize(width, 900);
+      await go(`http://127.0.0.1:${port}/${lang}/`);
+      const info = await evaluate(`(() => {
+        const root = document.documentElement;
+        return { dir: root.dir, lang: root.lang, scroll: root.scrollWidth <= root.clientWidth + 1 };
+      })()`);
+      assert(info.dir === "rtl" && info.lang === lang, `${lang} ${info.dir} ${info.lang}`);
+      assert(info.scroll, `scroll ${lang} ${width}`);
+    }
   }
 });
 

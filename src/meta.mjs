@@ -4,7 +4,7 @@ export const CORE_LANGS = [
   "pl", "cs", "hu", "ru", "uk", "et", "lt", "lv", "sw", "zh", "hi"
 ];
 
-/** Tomato25 switcher order. Published languages keep this order. */
+/** Hreflang and sitemap order. The language menu uses SWITCH_LANGS instead. */
 export const LANG_ORDER = [
   "en", "en-GB", "de", "fr", "es", "no", "fi", "pt", "zh", "hi",
   "ru", "sv", "uk", "hu", "cs", "it", "sw", "pl", "et", "lt",
@@ -27,8 +27,8 @@ export const LANGS = [
 export const RTL_LANGS = new Set(["ar", "ur", "fa", "pnb"]);
 
 /**
- * Languages the generator publishes. Order is the language switcher.
- * Grow this set in batches and regenerate before each push.
+ * Languages the generator publishes, in hreflang and sitemap order.
+ * The visible menu order is SWITCH_LANGS.
  */
 const READY = new Set([
   "en", "en-GB", "de", "fr", "es", "no", "fi", "pt", "zh", "hi",
