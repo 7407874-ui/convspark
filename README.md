@@ -38,29 +38,32 @@ När det riktiga id:t finns, i den här ordningen:
 
 Gör inte steg 1 eller 2 med ett påhittat id.
 
-## Cloudflare Pages
+## Cloudflare Workers
 
-Repot är redan den färdiga statiska sajten. GitHub Pages läser samma filer tills DNS flyttas. `CNAME` med raden `convspark.com` ska ligga kvar så länge GitHub Pages fortfarande betjänar domänen. `_headers` och `_redirects` ignoreras av GitHub Pages. Canonical-adresser pekar redan på `https://convspark.com` och ändras inte.
+Repot är redan den färdiga statiska sajten. `wrangler.jsonc` pekar på roten och `.assetsignore` håller skript, källkod och GitHub-filer borta från uppladdningen. GitHub Pages läser samma filer tills DNS flyttas. `CNAME` med raden `convspark.com` ska ligga kvar så länge GitHub Pages fortfarande betjänar domänen. GitHub Pages ignorerar `_headers` och `_redirects`. Canonical-adresser pekar redan på `https://convspark.com` och ändras inte.
+
+Workers static assets kan inte omdirigera på värdnamn. Raden `https://www.convspark.com/*` är därför borttagen. www till apex sätts som en omdirigering på custom domain när DNS byts, inte i `_redirects`.
 
 ### Projektet
 
-1. Cloudflare → Workers & Pages → Create → Pages → Connect to Git → `7407874-ui/convspark`.
-2. Production branch: `main`.
-3. Framework preset: None.
-4. Build command: lämna tomt.
-5. Build output directory: `/`.
-6. Spara och vänta tills första deployen är grön. Öppna `https://<projekt>.pages.dev` och kontrollera att en omvandling och `/sv/integritet/` svarar. Gör ingen DNS-ändring före det.
+Formuläret Create an app (Workers med static assets, Workers Builds) för `7407874-ui/convspark`:
+
+1. Build command: lämna tomt.
+2. Deploy command: `npx wrangler deploy`.
+3. Preview command: `npx wrangler preview`.
+4. Ingen output-katalog och ingen Worker-kod. `wrangler.jsonc` har `assets.directory` satt till `./`.
+5. Vänta tills första deployen är grön. Öppna workers.dev-adressen och kontrollera en omvandling och `/sv/integritet/`. Gör ingen DNS-ändring före det.
 
 ### DNS, i den här ordningen
 
-Zonen ligger redan på `jake.ns.cloudflare.com` och `ullis.ns.cloudflare.com`. Ändra bara posterna nedan. Apex ska fortsätta peka på GitHub tills www har verifierats.
+Zonen ligger redan på `jake.ns.cloudflare.com` och `ullis.ns.cloudflare.com`. Ändra bara posterna nedan, och gör det inte förrän workers.dev-adressen är kontrollerad. Apex ska fortsätta peka på GitHub tills www har verifierats.
 
-1. I Pages-projektet: Custom domains → lägg till `www.convspark.com`. Cloudflare visar målet, normalt `<projekt>.pages.dev`.
-2. DNS → ändra bara www: byt CNAME `www` från `7407874-ui.github.io` till `<projekt>.pages.dev`. Sätt proxyn till orange moln (Proxied). Låt de fyra A-posterna på `@` (`185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`) vara orörda, grått moln.
-3. Vänta tills `https://www.convspark.com` visar Pages-deployen och certifikatet är aktivt. `https://convspark.com` ska under tiden fortfarande gå till GitHub Pages.
-4. Lägg till custom domain `convspark.com` i samma Pages-projekt.
-5. I ett svep: ta bort de fyra A-posterna på `@` och skapa den post Pages anger för apex, normalt CNAME `@` → `<projekt>.pages.dev` med orange moln (CNAME flattening). Apex ska inte stå utan post.
-6. Kontrollera `https://convspark.com` och att `https://www.convspark.com` svarar 301 till apex (`_redirects`). Först därefter kan GitHub Pages-domänen tas bort. Filen `CNAME` kan ligga kvar tills det är gjort.
+1. I Worker-projektet: Custom domains → lägg till `www.convspark.com`. Lägg inte in domänen i `wrangler.jsonc`.
+2. DNS → ändra bara www: byt CNAME `www` från `7407874-ui.github.io` till det mål Cloudflare visar för Workern. Sätt proxyn till orange moln (Proxied). Låt de fyra A-posterna på `@` (`185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`) vara orörda, grått moln.
+3. Vänta tills `https://www.convspark.com` visar Worker-deployen och certifikatet är aktivt. `https://convspark.com` ska under tiden fortfarande gå till GitHub Pages.
+4. Lägg till custom domain `convspark.com` i samma Worker.
+5. I ett svep: ta bort de fyra A-posterna på `@` och skapa den post Cloudflare anger för apex. Apex ska inte stå utan post.
+6. Lägg en omdirigering i zonen, från `www.convspark.com` till `https://convspark.com`, status 301, med sökväg och query bevarade. `_redirects` gör inte det. Kontrollera båda värdnamnen. Först därefter kan GitHub Pages-domänen tas bort. Filen `CNAME` kan ligga kvar tills det är gjort.
 
 ## Domänen convspark.com
 

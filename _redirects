@@ -1,1 +1,2 @@
-https://www.convspark.com/* https://convspark.com/:splat 301
+# Workers static assets ignore a source that is an absolute URL.
+# www.convspark.com to convspark.com is a custom-domain redirect, not a file rule.
