@@ -464,6 +464,52 @@ await check("report link mailto", async () => {
   }
 });
 
+await check("footer alignment and homepage spacing", async () => {
+  const pages = ["/en/", "/sv/", "/en/length/", "/sv/langd/", "/en/cm-to-inches/", "/sv/cm-till-tum/"];
+  for (const width of [320, 375, 768, 1280]) {
+    await setSize(width, width < 500 ? 720 : 900);
+    for (const path of pages) {
+      await go(`http://127.0.0.1:${port}${path}`);
+      const info = await evaluate(`(() => {
+        const nodes = [...document.querySelectorAll("footer nav a, footer nav button")];
+        const boxes = nodes.map((el) => {
+          const r = el.getBoundingClientRect();
+          return { top: r.top, bottom: r.bottom, height: r.height };
+        });
+        const rows = [];
+        for (const box of boxes) {
+          const row = rows.find((item) => Math.abs(item.top - box.top) < 8);
+          if (row) row.items.push(box);
+          else rows.push({ top: box.top, items: [box] });
+        }
+        let aligned = true;
+        for (const row of rows) {
+          const top = row.items[0].top;
+          const height = row.items[0].height;
+          if (row.items.some((item) => Math.abs(item.top - top) > 1 || Math.abs(item.height - height) > 1)) aligned = false;
+        }
+        const cards = document.querySelector(".cards");
+        const popular = document.querySelector(".home-popular h2");
+        const pills = document.querySelector(".home-popular .pills");
+        const footer = document.querySelector("footer");
+        return {
+          count: boxes.length,
+          aligned,
+          rows: rows.map((row) => row.items.length),
+          categoryGap: cards && popular ? popular.getBoundingClientRect().top - cards.getBoundingClientRect().bottom : null,
+          footerGap: pills && footer ? footer.getBoundingClientRect().top - pills.getBoundingClientRect().bottom : null,
+          scroll: document.documentElement.scrollWidth <= document.documentElement.clientWidth + 1
+        };
+      })()`);
+      assert(info.count === 4, `${path} ${width} footer items ${info.count}`);
+      assert(info.aligned, `${path} ${width} misaligned ${JSON.stringify(info.rows)}`);
+      assert(info.scroll, `${path} ${width} horizontal scroll`);
+      if (info.categoryGap != null) assert(info.categoryGap >= 24 && info.categoryGap <= 48, `${path} category gap ${info.categoryGap}`);
+      if (info.footerGap != null) assert(info.footerGap >= 24 && info.footerGap <= 64, `${path} footer gap ${info.footerGap}`);
+    }
+  }
+});
+
 await check("root routes to English", async () => {
   await go(`http://127.0.0.1:${port}/`);
   await delay(300);

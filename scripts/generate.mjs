@@ -424,8 +424,8 @@ for (const lang of LANGS) {
   const main = `<h1>${esc(ui.homeH1)}</h1><p class="lead">${esc(ui.tagline)}</p>
     <div class="layout"><div class="primary">
       ${ad(ui.adLabel, "mid", "ad-mid")}
-      <section><h2>${esc(ui.categoriesHeading)}</h2><div class="cards">${cards}</div></section>
-      <section><h2>${esc(ui.popularHeading)}</h2><div class="pills">${popular}</div></section>
+      <section class="home-categories"><h2>${esc(ui.categoriesHeading)}</h2><div class="cards">${cards}</div></section>
+      <section class="home-popular"><h2>${esc(ui.popularHeading)}</h2><div class="pills">${popular}</div></section>
       ${ad(ui.adLabel, "bottom", "ad-bottom")}
     </div><aside class="sidebar">${ad(ui.adLabel, "side", "ad-side")}</aside></div>`;
   renderPage({
