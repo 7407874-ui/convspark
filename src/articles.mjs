@@ -22,11 +22,16 @@ import { ZH_1 } from "./articles-zh-1.mjs";
 import { ZH_2 } from "./articles-zh-2.mjs";
 import { ZH_3 } from "./articles-zh-3.mjs";
 import { ZH_4 } from "./articles-zh-4.mjs";
+import { HI_1 } from "./articles-hi-1.mjs";
+import { HI_2 } from "./articles-hi-2.mjs";
+import { HI_3 } from "./articles-hi-3.mjs";
+import { HI_4 } from "./articles-hi-4.mjs";
 
 /** Keyed by lang:from:to. Missing keys keep the short template. */
 export const ARTICLES = {
   ...LENGTH, ...MASS, ...TEMPERATURE, ...VOLUME, ...AREA, ...SPEED, ...TIME,
   ...DATA, ...ENERGY, ...PRESSURE, ...POWER, ...ANGLE, ...FREQUENCY, ...FUEL, ...FORCE, ...COOKING,
   ...ES_1, ...ES_2, ...ES_3, ...ES_4,
-  ...ZH_1, ...ZH_2, ...ZH_3, ...ZH_4
+  ...ZH_1, ...ZH_2, ...ZH_3, ...ZH_4,
+  ...HI_1, ...HI_2, ...HI_3, ...HI_4
 };
