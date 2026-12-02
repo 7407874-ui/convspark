@@ -219,8 +219,11 @@ function copyHtml(lang, id) {
 function policyHtml(doc) {
   const linked = (text) => esc(text)
     .replaceAll("privacy@convspark.com", `<a href="mailto:privacy@convspark.com">privacy@convspark.com</a>`)
+    .replaceAll("https://policies.google.com/technologies/partner-sites", `<a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a>`)
+    .replaceAll("https://adssettings.google.com", `<a href="https://adssettings.google.com">https://adssettings.google.com</a>`)
     .replaceAll("imy.se", `<a href="https://www.imy.se/">imy.se</a>`);
-  return doc.sections.map((section) => {
+  const updated = doc.updated ? `<p>${esc(doc.updatedLabel)} ${esc(doc.updated)}</p>` : "";
+  return updated + doc.sections.map((section) => {
     const paras = (section.paras || []).map((para) => `<p>${linked(para)}</p>`).join("");
     const list = section.list ? `<ul>${section.list.map((item) => `<li>${linked(item)}</li>`).join("")}</ul>` : "";
     return `<h2>${esc(section.h)}</h2>${paras}${list}`;

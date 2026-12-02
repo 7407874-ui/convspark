@@ -141,6 +141,21 @@ test("hreflang, canonical and sitemap stay consistent", () => {
   assert.match(svPolicy, /mailto:privacy@convspark.com/);
   assert.equal(svPolicy.includes("tredje part"), false);
   assert.equal(enPolicy.includes("third-party scripts"), false);
+  assert.equal(svPolicy.includes("adsbygoogle"), false);
+  assert.equal(enPolicy.includes("adsbygoogle"), false);
+  for (const file of [
+    "sv/integritet/index.html",
+    "en/privacy/index.html",
+    "es/privacidad/index.html",
+    "zh/yinsi/index.html",
+    "hi/gopniyata/index.html"
+  ]) {
+    const policy = readFileSync(join(root, file), "utf8");
+    assert.match(policy, /2026-12-02/, file);
+    assert.match(policy, /href="https:\/\/policies\.google\.com\/technologies\/partner-sites"/, file);
+    assert.match(policy, /href="https:\/\/adssettings\.google\.com"/, file);
+    assert.equal(policy.includes("adsbygoogle"), false, file);
+  }
   assert.equal(existsSync(join(root, "de", "datenschutz", "index.html")), false);
   assert.match(readFileSync(join(root, "de", "index.html"), "utf8"), /href="\.\.\/en\/privacy\/"/);
   assert.equal(readFileSync(join(root, "ads.txt"), "utf8"), "google.com, pub-5635643956039757, DIRECT, f08c47fec0942fa0\n");

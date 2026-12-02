@@ -5,6 +5,8 @@ export const PRIVACY = {
   sv: {
     title: "Integritet",
     description: "Personuppgiftsansvarig är Fredrik Nilsson. Här står vad som sparas lokalt, när analys får laddas och vad som gäller när annonser aktiveras.",
+    updatedLabel: "Senast uppdaterad",
+    updated: "2026-12-02",
     sections: [
       {
         h: "Personuppgiftsansvarig",
@@ -39,8 +41,9 @@ export const PRIVACY = {
       {
         h: "Annonser",
         paras: [
-          "Egna annonsytor är avstängda. ads.txt publiceras med utgivar-id pub-5635643956039757. Googles AdSense-skript laddas på svenska och engelska sidor, utom den här sidan. Övriga språk laddar det inte. Sajten har ingen egen CMP-snippet. Google sätter upp sin CMP i AdSense.",
-          "När annonser aktiveras kan Google AdSense och dess annonsteknikleverantörer visa annonser. Då används en Google-certifierad samtyckesplattform (CMP) enligt TCF och Google Consent Mode v2, så att annonstaggar bara får läsa och lagra uppgifter efter ett giltigt samtycke. Fram till dess händer inget av det."
+          "Google och dess partners kan använda kakor och liknande tekniker för att visa och mäta annonser. Det omfattar personanpassade annonser när samtycke finns. Samtycke hanteras via Googles samtyckesmeddelande (CMP).",
+          "Google beskriver hur data används på partnersajter: https://policies.google.com/technologies/partner-sites. Annonsinställningar finns på https://adssettings.google.com.",
+          "Annonser visas först när AdSense har godkänt sajten. Egna annonsytor är avstängda."
         ]
       },
       {
@@ -73,6 +76,8 @@ export const PRIVACY = {
   en: {
     title: "Privacy",
     description: "The controller is Fredrik Nilsson. This page explains local storage, when analytics may load, and what applies when ads are switched on.",
+    updatedLabel: "Last updated",
+    updated: "2026-12-02",
     sections: [
       {
         h: "Controller",
@@ -107,8 +112,9 @@ export const PRIVACY = {
       {
         h: "Advertising",
         paras: [
-          "Our own ad slots are off. ads.txt is published with publisher id pub-5635643956039757. Google's AdSense script loads on Swedish and English pages, except this page. Other languages do not load it. The site has no CMP snippet of its own. Google sets up its CMP in AdSense.",
-          "When ads are switched on, Google AdSense and its ad technology vendors may show ads. A Google-certified consent management platform (CMP) under the TCF and Google Consent Mode v2 will then be used, so ad tags may read and store information only after valid consent. Until then, none of that happens."
+          "Google and its partners may use cookies and similar technologies to show and measure ads, including personalised ads where consent has been given. Consent is handled through Google's consent message (CMP).",
+          "Google explains how data is used on partner sites: https://policies.google.com/technologies/partner-sites. Ad settings are at https://adssettings.google.com.",
+          "Ads are shown only after AdSense has approved the site. Our own ad slots stay off."
         ]
       },
       {
@@ -141,6 +147,8 @@ export const PRIVACY = {
   es: {
     title: "Privacidad",
     description: "El responsable es Fredrik Nilsson. Esta página explica qué se guarda en el navegador, cuándo puede cargarse el análisis y qué pasa cuando se activen los anuncios.",
+    updatedLabel: "Última actualización",
+    updated: "2026-12-02",
     sections: [
       {
         h: "Responsable",
@@ -175,8 +183,9 @@ export const PRIVACY = {
       {
         h: "Anuncios",
         paras: [
-          "Nuestros espacios de anuncios están apagados. ads.txt se publica con el id pub-5635643956039757. El script de Google AdSense se carga en las páginas en sueco y en inglés, salvo la de privacidad. Los demás idiomas no lo cargan. El sitio no incluye su propio fragmento de CMP. Google configura su CMP en AdSense.",
-          "Cuando se activen, Google AdSense y sus proveedores de tecnología publicitaria podrán mostrar anuncios. Entonces se usará una plataforma de consentimiento certificada por Google (CMP) según el TCF y Google Consent Mode v2, de modo que las etiquetas de anuncios solo puedan leer y almacenar datos tras un consentimiento válido. Hasta ese momento no ocurre nada de eso."
+          "Google y sus socios pueden usar cookies y tecnologías similares para mostrar y medir anuncios, incluidos los anuncios personalizados cuando hay consentimiento. El consentimiento se gestiona con el mensaje de consentimiento de Google (CMP).",
+          "Google explica cómo se usan los datos en sitios de socios: https://policies.google.com/technologies/partner-sites. La configuración de anuncios está en https://adssettings.google.com.",
+          "Los anuncios se muestran solo cuando AdSense haya aprobado el sitio. Nuestros propios espacios de anuncios siguen apagados."
         ]
       },
       {
@@ -209,6 +218,8 @@ export const PRIVACY = {
   zh: {
     title: "隐私",
     description: "负责人是 Fredrik Nilsson。本页说明浏览器里保存什么、分析何时可以加载，以及将来开启广告时适用什么。",
+    updatedLabel: "最近更新",
+    updated: "2026-12-02",
     sections: [
       {
         h: "负责人",
@@ -243,8 +254,9 @@ export const PRIVACY = {
       {
         h: "广告",
         paras: [
-          "我们自己的广告位是关闭的。ads.txt 已发布，发布商 id 为 pub-5635643956039757。Google AdSense 脚本只在瑞典语和英语页面加载，隐私页除外。其他语言不加载它。网站没有自己的 CMP 代码。Google 的 CMP 在 AdSense 里设置。",
-          "将来开启时，Google AdSense 及其广告技术供应商可以展示广告。届时会使用经 Google 认证的同意管理平台（CMP），遵循 TCF 和 Google Consent Mode v2，使广告标签只有在有效同意之后才能读取和存储信息。在那之前，这些都不会发生。"
+          "Google 及其合作伙伴可以使用 cookie 和类似技术来展示和衡量广告，在已有同意时也包括个性化广告。同意通过 Google 的同意提示（CMP）处理。",
+          "Google 说明数据在合作网站上如何被使用：https://policies.google.com/technologies/partner-sites。广告设置在 https://adssettings.google.com。",
+          "广告只在 AdSense 批准本网站之后展示。我们自己的广告位仍然关闭。"
         ]
       },
       {
@@ -277,6 +289,8 @@ export const PRIVACY = {
   hi: {
     title: "गोपनीयता",
     description: "ज़िम्मेदार Fredrik Nilsson हैं। यह पृष्ठ बताता है कि ब्राउज़र में क्या रहता है, विश्लेषण कब लोड हो सकता है, और विज्ञापन चालू होने पर क्या लागू होगा।",
+    updatedLabel: "अंतिम अपडेट",
+    updated: "2026-12-02",
     sections: [
       {
         h: "ज़िम्मेदार",
@@ -311,8 +325,9 @@ export const PRIVACY = {
       {
         h: "विज्ञापन",
         paras: [
-          "हमारे अपने विज्ञापन स्थान बंद हैं। ads.txt प्रकाशित है, प्रकाशक id pub-5635643956039757। Google AdSense स्क्रिप्ट केवल स्वीडिश और अंग्रेज़ी पृष्ठों पर लोड होती है, गोपनीयता पृष्ठ को छोड़कर। अन्य भाषाएँ इसे लोड नहीं करतीं। साइट में अपना CMP स्निपेट नहीं है। Google अपना CMP AdSense में सेट करता है।",
-          "जब विज्ञापन चालू होंगे, Google AdSense और उसके विज्ञापन-तकनीक प्रदाता विज्ञापन दिखा सकते हैं। तब Google-प्रमाणित सहमति मंच (CMP) TCF और Google Consent Mode v2 के अनुसार इस्तेमाल होगा, ताकि विज्ञापन टैग जानकारी केवल वैध सहमति के बाद पढ़ और सहेज सकें। तब तक इनमें से कुछ नहीं होता।"
+          "Google और उसके साझेदार विज्ञापन दिखाने और मापने के लिए कुकी और समान तकनीकें इस्तेमाल कर सकते हैं, सहमति होने पर वैयक्तिकृत विज्ञापन सहित। सहमति Google के सहमति संदेश (CMP) से संभाली जाती है।",
+          "Google बताता है कि साझेदार साइटों पर डेटा कैसे इस्तेमाल होता है: https://policies.google.com/technologies/partner-sites। विज्ञापन सेटिंग यहाँ हैं: https://adssettings.google.com।",
+          "विज्ञापन तभी दिखते हैं जब AdSense साइट को मंज़ूरी दे चुका हो। हमारे अपने विज्ञापन स्थान बंद रहते हैं।"
         ]
       },
       {
