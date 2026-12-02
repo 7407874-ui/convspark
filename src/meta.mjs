@@ -27,7 +27,7 @@ export const RTL_LANGS = new Set(["ar", "ur", "fa", "pnb"]);
  */
 const READY = new Set([
   "en", "en-GB", "de", "fr", "es", "no", "fi", "pt", "zh", "hi",
-  "ru", "sv", "uk", "hu", "cs", "it", "sw"
+  "ru", "sv", "uk", "hu", "cs", "it", "sw", "pl", "et", "lt", "lv", "da"
 ]);
 
 export const ACTIVE_LANGS = LANG_ORDER.filter((code) => READY.has(code));

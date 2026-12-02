@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="lt" dir="ltr" data-lang="lt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta id="theme-color" name="theme-color" content="#f3efe6">
+<meta id="color-scheme" name="color-scheme" content="light dark">
+<script>
+(function () {
+  var mode = "auto";
+  try {
+    var stored = localStorage.getItem("convspark.theme");
+    if (stored === "light" || stored === "dark" || stored === "auto") mode = stored;
+  } catch (e) {}
+  var root = document.documentElement;
+  root.setAttribute("data-theme", mode);
+  var dark = mode === "dark" || (mode !== "light" && window.matchMedia("(prefers-color-scheme: dark)").matches);
+  root.style.colorScheme = dark ? "dark" : "light";
+  var theme = document.getElementById("theme-color");
+  if (theme) theme.setAttribute("content", dark ? "#141311" : "#f3efe6");
+  var scheme = document.getElementById("color-scheme");
+  if (scheme) scheme.setAttribute("content", mode === "auto" ? "light dark" : (dark ? "dark" : "light"));
+})();
+</script>
+<title>Apie ConvSpark – ConvSpark</title>
+<meta name="description" content="ConvSpark keičia kasdienius vienetus naršyklėje. Paskyros nėra ir nieko diegti nereikia.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://convspark.com/lt/apie/">
+<link rel="alternate" hreflang="en" href="https://convspark.com/en/about/">
+<link rel="alternate" hreflang="en-GB" href="https://convspark.com/en-GB/about/">
+<link rel="alternate" hreflang="de" href="https://convspark.com/de/ueber/">
+<link rel="alternate" hreflang="fr" href="https://convspark.com/fr/a-propos/">
+<link rel="alternate" hreflang="es" href="https://convspark.com/es/acerca/">
+<link rel="alternate" hreflang="nb" href="https://convspark.com/no/om/">
+<link rel="alternate" hreflang="fi" href="https://convspark.com/fi/tietoa/">
+<link rel="alternate" hreflang="pt" href="https://convspark.com/pt/sobre/">
+<link rel="alternate" hreflang="zh-Hans" href="https://convspark.com/zh/guanyu/">
+<link rel="alternate" hreflang="hi" href="https://convspark.com/hi/hamare-bare/">
+<link rel="alternate" hreflang="ru" href="https://convspark.com/ru/o-sayte/">
+<link rel="alternate" hreflang="sv" href="https://convspark.com/sv/om/">
+<link rel="alternate" hreflang="uk" href="https://convspark.com/uk/pro-sait/">
+<link rel="alternate" hreflang="hu" href="https://convspark.com/hu/rolunk/">
+<link rel="alternate" hreflang="cs" href="https://convspark.com/cs/o-webu/">
+<link rel="alternate" hreflang="it" href="https://convspark.com/it/informazioni/">
+<link rel="alternate" hreflang="sw" href="https://convspark.com/sw/kuhusu/">
+<link rel="alternate" hreflang="pl" href="https://convspark.com/pl/o-stronie/">
+<link rel="alternate" hreflang="et" href="https://convspark.com/et/meist/">
+<link rel="alternate" hreflang="lt" href="https://convspark.com/lt/apie/">
+<link rel="alternate" hreflang="lv" href="https://convspark.com/lv/par-mums/">
+<link rel="alternate" hreflang="da" href="https://convspark.com/da/om/">
+<link rel="alternate" hreflang="x-default" href="https://convspark.com/en/about/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ConvSpark">
+<meta property="og:title" content="Apie ConvSpark – ConvSpark">
+<meta property="og:description" content="ConvSpark keičia kasdienius vienetus naršyklėje. Paskyros nėra ir nieko diegti nereikia.">
+<meta property="og:url" content="https://convspark.com/lt/apie/">
+<meta property="og:locale" content="lt_LT">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Apie ConvSpark – ConvSpark">
+<meta name="twitter:description" content="ConvSpark keičia kasdienius vienetus naršyklėje. Paskyros nėra ir nieko diegti nereikia.">
+<link rel="icon" href="../../assets/favicon.svg?v=4476dbb0a5" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="stylesheet" href="../../assets/style.css?v=4476dbb0a5">
+<script>try{if(localStorage.getItem("convspark.consent"))document.documentElement.classList.add("consent-known");}catch(e){}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Pradžia","item":"https://convspark.com/lt/"},{"@type":"ListItem","position":2,"name":"Apie","item":"https://convspark.com/lt/apie/"}]}]}</script>
+</head>
+<body data-lang="lt" data-root="../" data-search="../search.json">
+<a class="skip" href="#content">Pereiti prie turinio</a>
+<div class="wrap">
+<aside id="suggest" class="banner" hidden>
+      <p id="suggest-text"></p>
+      <div class="banner-actions">
+        <button type="button" class="btn primary" id="suggest-yes"></button>
+        <button type="button" class="btn ghost" id="suggest-no"></button>
+      </div>
+    </aside>
+    <section id="consent" class="banner" aria-labelledby="consent-title">
+      <h2 id="consent-title">Slapukai ir saugykla</h2>
+      <p>ConvSpark nededa slapukų ir neįkelia skelbimų, analitikos ar kito trečiųjų šalių turinio. Kalbos pasirinkimas ir šis pasirinkimas saugomi localStorage šiame įrenginyje. Būsimi skelbimai ar analitika įkeliami tik po jūsų sutikimo.</p>
+      <div class="banner-actions">
+        <button type="button" class="btn primary" id="consent-accept">Priimti viską</button>
+        <button type="button" class="btn ghost" id="consent-necessary">Tik būtinus</button>
+        <button type="button" class="btn ghost" id="consent-settings" aria-expanded="false" aria-controls="consent-panel">Nustatymai</button>
+      </div>
+      <div id="consent-panel" hidden>
+        <div class="checks">
+          <label><input type="checkbox" checked disabled> <span><strong>Būtini</strong><br><span class="hint">Įrašo šį pasirinkimą ir kalbą į įrenginio localStorage. Visada įjungta.</span></span></label>
+          <label><input type="checkbox" id="consent-ads"> <span><strong>Skelbimai</strong><br><span class="hint">Skirta būsimam skelbimų tinklui. Šiandien niekas neįkeliama.</span></span></label>
+          <label><input type="checkbox" id="consent-analytics"> <span><strong>Analitika</strong><br><span class="hint">Skirta būsimam matavimui. Šiandien niekas neįkeliama.</span></span></label>
+        </div>
+        <p><button type="button" class="btn primary" id="consent-save">Įrašyti</button></p>
+      </div>
+    </section>
+<header class="top">
+      <a class="brand" href="../../lt/"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+  <rect x="1" y="1" width="30" height="30" rx="8" fill="currentColor"/>
+  <path d="M7 18h5.2l1.6-4 2.7 7 1.7-4H25" fill="none" stroke="#fff7ef" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="23.5" cy="9" r="1.6" fill="#ffb089"/>
+</svg><span>ConvSpark</span></a>
+      <form class="search" role="search" action="../../lt/" method="get">
+        <label class="sr-only" for="q">Ieškoti vienetų ir keitimų</label>
+        <input id="q" name="q" type="search" autocomplete="off" placeholder="Ieškokite, pavyzdžiui cm į colius" aria-autocomplete="list" aria-controls="search-results" aria-expanded="false" data-empty="Nėra rezultatų.">
+        <ul id="search-results" class="search-results" role="listbox" hidden></ul>
+      </form>
+      <div class="theme">
+        <button type="button" class="theme-btn" id="theme-button" aria-haspopup="menu" aria-expanded="false" aria-controls="theme-menu" aria-label="undefined: undefined" data-label-group="undefined" data-label-auto="undefined" data-label-light="undefined" data-label-dark="undefined">
+          <svg class="theme-icon theme-icon-auto" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 0 0 16z" fill="currentColor" stroke="none"/></svg>
+          <svg class="theme-icon theme-icon-light" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4 12H2M22 12h-2M5 5l1.5 1.5M17.5 17.5L19 19M19 5l-1.5 1.5M6.5 17.5L5 19"/></svg>
+          <svg class="theme-icon theme-icon-dark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 14.5A8.5 8.5 0 0 1 9.5 3 7 7 0 1 0 21 14.5z"/></svg>
+        </button>
+        <ul id="theme-menu" class="menu" role="menu" hidden>
+          <li role="none"><button type="button" role="menuitemradio" data-theme-choice="auto" aria-checked="true">undefined</button></li>
+          <li role="none"><button type="button" role="menuitemradio" data-theme-choice="light" aria-checked="false">undefined</button></li>
+          <li role="none"><button type="button" role="menuitemradio" data-theme-choice="dark" aria-checked="false">undefined</button></li>
+        </ul>
+      </div>
+      <nav class="lang" aria-label="Kalba">
+        <button type="button" class="lang-btn" data-lang-button aria-expanded="false" aria-controls="lang-menu">
+          <img class="flag" src="../../assets/flags/lt.svg?v=4476dbb0a5" alt="" width="20" height="14">
+          <span>Lietuvių</span>
+        </button>
+        <ul id="lang-menu" class="menu" hidden><li><a href="../../en/about/" hreflang="en" lang="en" data-lang="en"><img class="flag" src="../../assets/flags/en.svg?v=4476dbb0a5" alt="" width="20" height="14">English</a></li><li><a href="../../en-GB/about/" hreflang="en-GB" lang="en-GB" data-lang="en-GB"><img class="flag" src="../../assets/flags/en-GB.svg?v=4476dbb0a5" alt="" width="20" height="14">English (UK)</a></li><li><a href="../../de/ueber/" hreflang="de" lang="de" data-lang="de"><img class="flag" src="../../assets/flags/de.svg?v=4476dbb0a5" alt="" width="20" height="14">Deutsch</a></li><li><a href="../../fr/a-propos/" hreflang="fr" lang="fr" data-lang="fr"><img class="flag" src="../../assets/flags/fr.svg?v=4476dbb0a5" alt="" width="20" height="14">Français</a></li><li><a href="../../es/acerca/" hreflang="es" lang="es" data-lang="es"><img class="flag" src="../../assets/flags/es.svg?v=4476dbb0a5" alt="" width="20" height="14">Español</a></li><li><a href="../../no/om/" hreflang="nb" lang="nb" data-lang="no"><img class="flag" src="../../assets/flags/no.svg?v=4476dbb0a5" alt="" width="20" height="14">Norsk</a></li><li><a href="../../fi/tietoa/" hreflang="fi" lang="fi" data-lang="fi"><img class="flag" src="../../assets/flags/fi.svg?v=4476dbb0a5" alt="" width="20" height="14">Suomi</a></li><li><a href="../../pt/sobre/" hreflang="pt" lang="pt" data-lang="pt"><img class="flag" src="../../assets/flags/pt.svg?v=4476dbb0a5" alt="" width="20" height="14">Português</a></li><li><a href="../../zh/guanyu/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh"><img class="flag" src="../../assets/flags/zh.svg?v=4476dbb0a5" alt="" width="20" height="14">中文</a></li><li><a href="../../hi/hamare-bare/" hreflang="hi" lang="hi" data-lang="hi"><img class="flag" src="../../assets/flags/hi.svg?v=4476dbb0a5" alt="" width="20" height="14">हिन्दी</a></li><li><a href="../../ru/o-sayte/" hreflang="ru" lang="ru" data-lang="ru"><img class="flag" src="../../assets/flags/ru.svg?v=4476dbb0a5" alt="" width="20" height="14">Русский</a></li><li><a href="../../sv/om/" hreflang="sv" lang="sv" data-lang="sv"><img class="flag" src="../../assets/flags/sv.svg?v=4476dbb0a5" alt="" width="20" height="14">Svenska</a></li><li><a href="../../uk/pro-sait/" hreflang="uk" lang="uk" data-lang="uk"><img class="flag" src="../../assets/flags/uk.svg?v=4476dbb0a5" alt="" width="20" height="14">Українська</a></li><li><a href="../../hu/rolunk/" hreflang="hu" lang="hu" data-lang="hu"><img class="flag" src="../../assets/flags/hu.svg?v=4476dbb0a5" alt="" width="20" height="14">Magyar</a></li><li><a href="../../cs/o-webu/" hreflang="cs" lang="cs" data-lang="cs"><img class="flag" src="../../assets/flags/cs.svg?v=4476dbb0a5" alt="" width="20" height="14">Čeština</a></li><li><a href="../../it/informazioni/" hreflang="it" lang="it" data-lang="it"><img class="flag" src="../../assets/flags/it.svg?v=4476dbb0a5" alt="" width="20" height="14">Italiano</a></li><li><a href="../../sw/kuhusu/" hreflang="sw" lang="sw" data-lang="sw"><img class="flag" src="../../assets/flags/sw.svg?v=4476dbb0a5" alt="" width="20" height="14">Kiswahili</a></li><li><a href="../../pl/o-stronie/" hreflang="pl" lang="pl" data-lang="pl"><img class="flag" src="../../assets/flags/pl.svg?v=4476dbb0a5" alt="" width="20" height="14">Polski</a></li><li><a href="../../et/meist/" hreflang="et" lang="et" data-lang="et"><img class="flag" src="../../assets/flags/et.svg?v=4476dbb0a5" alt="" width="20" height="14">Eesti</a></li><li><a href="../../lt/apie/" hreflang="lt" lang="lt" data-lang="lt" aria-current="page"><img class="flag" src="../../assets/flags/lt.svg?v=4476dbb0a5" alt="" width="20" height="14">Lietuvių</a></li><li><a href="../../lv/par-mums/" hreflang="lv" lang="lv" data-lang="lv"><img class="flag" src="../../assets/flags/lv.svg?v=4476dbb0a5" alt="" width="20" height="14">Latviešu</a></li><li><a href="../../da/om/" hreflang="da" lang="da" data-lang="da"><img class="flag" src="../../assets/flags/da.svg?v=4476dbb0a5" alt="" width="20" height="14">Dansk</a></li></ul>
+      </nav>
+    </header>
+<aside class="ad-slot ad-top" data-ad-slot="top" hidden><p class="ad-label">Skelbimas</p><div class="ad-frame" data-ad-frame="top"></div></aside>
+<main id="content">
+<nav class="crumbs" aria-label="Kelias"><ol><li><a href="../../lt/">Pradžia</a></li><li aria-current="page">Apie</li></ol></nav>
+      <h1>Apie ConvSpark</h1>
+      <p>ConvSpark keičia kasdienius vienetus naršyklėje. Paskyros nėra ir nieko diegti nereikia.</p><p>Tiesiniai vienetai naudoja tikslius tarptautinius koeficientus: 1 colis = 2,54 cm, 1 svaras = 0,45359237 kg, 1 JAV galonas = 3,785411784 l ir 1 mylia = 1,609344 km. Temperatūra naudoja įprastas formules. Degalų sąnaudos eina priešinga kryptimi: didesnis mpg yra mažesnis l/100 km.</p><p>Dešimtainiai duomenų priešdėliai (kB, MB, GB) yra 1 000 laipsniai. Dvejetainiai (KiB, MiB, GiB) yra 1 024 laipsniai. Metrinė arklio galia yra 735,49875 W. Mechaninė yra 745,6998715822702 W. Metai čia yra 365,25 paros.</p>
+      <aside class="ad-slot ad-bottom" data-ad-slot="bottom" hidden><p class="ad-label">Skelbimas</p><div class="ad-frame" data-ad-frame="bottom"></div></aside>
+</main>
+<footer class="footer">
+      <nav aria-label="ConvSpark">
+        <a href="../../lt/apie/">Apie</a>
+        <a href="../../lt/privatumas/">Privatumas</a>
+        <a id="report-problem" href="mailto:error@convspark.com" data-subject="Pranešimas apie klaidą convspark: " data-prompt="Aprašykite klaidą. Kas nutiko ir ko tikėjotės?">Pranešti apie klaidą</a>
+        <button type="button" class="text-link" id="cookie-settings">Slapukų nustatymai</button>
+      </nav>
+      <p>ConvSpark veikia tik naršyklėje.</p>
+    </footer>
+</div>
+<script src="../../assets/config.js?v=4476dbb0a5"></script>
+<script src="../../assets/consent.js?v=4476dbb0a5"></script>
+<script src="../../assets/suggest.js?v=4476dbb0a5"></script>
+<script type="module" src="../../assets/app.js?v=4476dbb0a5"></script>
+</body>
+</html>
