@@ -1,5 +1,5 @@
-import { convert, describeConversion, formatNumber, tidy } from "./convert.js?v=87f56c823b";
-import { rankItems } from "./search.js?v=87f56c823b";
+import { convert, describeConversion, formatNumber, tidy } from "./convert.js?v=f9c0513c62";
+import { rankItems } from "./search.js?v=f9c0513c62";
 
 const root = document.body.dataset.root || "";
 const pageLang = document.documentElement.dataset.lang || "";
