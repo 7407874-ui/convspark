@@ -2,6 +2,7 @@ import { LENGTH } from "./articles-length.mjs";
 import { MASS } from "./articles-mass.mjs";
 import { TEMPERATURE } from "./articles-temperature.mjs";
 import { VOLUME } from "./articles-volume.mjs";
+import { AREA } from "./articles-area.mjs";
 
 /** Keyed by lang:from:to. Missing keys keep the short template. */
-export const ARTICLES = { ...LENGTH, ...MASS, ...TEMPERATURE, ...VOLUME };
+export const ARTICLES = { ...LENGTH, ...MASS, ...TEMPERATURE, ...VOLUME, ...AREA };
