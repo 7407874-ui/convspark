@@ -39,6 +39,13 @@ const READY = new Set([
 
 export const ACTIVE_LANGS = LANG_ORDER.filter((code) => READY.has(code));
 
+/**
+ * Languages search engines may index. Every ACTIVE_LANGS code is still
+ * generated. The others get noindex,follow and stay out of sitemap.xml.
+ * robots.txt stays Allow: / so crawlers can read the noindex tag.
+ */
+export const INDEXED_LANGS = ["sv", "en"];
+
 export const HTML_LANG = {
   en: "en", "en-GB": "en-GB", sv: "sv", de: "de", fr: "fr", es: "es", pt: "pt", it: "it",
   no: "nb", da: "da", fi: "fi", pl: "pl", cs: "cs", hu: "hu", ru: "ru",

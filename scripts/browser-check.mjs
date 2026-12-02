@@ -568,7 +568,7 @@ await check("Arabic page is right to left", async () => {
       return { lang: root.lang, dir: root.dir, hreflang, scroll, title: document.title, menu };
     })()`);
     assert(info.lang === "ar" && info.dir === "rtl", `${info.lang} ${info.dir}`);
-    assert(info.hreflang.includes("ar") && info.hreflang.includes("en-GB") && info.hreflang.includes("x-default"), info.hreflang.join(","));
+    assert.deepEqual(info.hreflang, []);
     assert(info.scroll, `scroll ${width}`);
     assert(info.title.includes("محوّل"), info.title);
     assert(info.menu.slice(0, 7).join(",") === "en,en-GB,es,zh,sv,no,da", info.menu.slice(0, 7).join(","));
@@ -610,7 +610,7 @@ await check("Chinese page has no horizontal scroll", async () => {
     })()`);
     assert(info.lang === "zh-Hans", info.lang);
     assert(info.dir === "ltr", info.dir);
-    assert(info.hreflang.includes("zh-Hans") && info.hreflang.includes("en-GB") && info.hreflang.includes("x-default"), info.hreflang.join(","));
+    assert.deepEqual(info.hreflang, []);
     assert(info.scroll, `scroll ${width}`);
     assert(info.title.includes("单位") || info.title.includes("ConvSpark"), info.title);
   }

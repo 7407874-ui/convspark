@@ -18,7 +18,8 @@ Generatorn skriver färdiga sidor i repots rot. Workern bygger inget. `scripts/g
 
 ## Lägga till språk, enhet eller omvandling
 
-1. **Språk.** De 21 ursprungliga språken ligger i `src/i18n-a.mjs`, `src/i18n-b.mjs`, `src/i18n-c.mjs` och `src/units-*.mjs`. en-GB skapas från engelskan med brittisk stavning. Övriga språk ligger i `src/i18n-d.mjs`, `src/i18n-e.mjs`, `src/i18n-f.mjs` och `src/names-*.mjs`. Publicerade språk är `ACTIVE_LANGS` i `src/meta.mjs`, i Tomato25-ordning. Lägg en kod där och kör generatorn igen. Språkväljaren, hreflang och sitemap följer listan. `RTL_LANGS` sätter `dir="rtl"`.
+1. **Språk.** De 21 ursprungliga språken ligger i `src/i18n-a.mjs`, `src/i18n-b.mjs`, `src/i18n-c.mjs` och `src/units-*.mjs`. en-GB skapas från engelskan med brittisk stavning. Övriga språk ligger i `src/i18n-d.mjs`, `src/i18n-e.mjs`, `src/i18n-f.mjs` och `src/names-*.mjs`. Publicerade språk är `ACTIVE_LANGS` i `src/meta.mjs`, i Tomato25-ordning. Lägg en kod där och kör generatorn igen. Språkväljaren visar alla publicerade språk. `RTL_LANGS` sätter `dir="rtl"`.
+   `INDEXED_LANGS` i samma fil är språken sökmotorer får indexera, nu `sv` och `en`. Övriga språk genereras som vanligt och länkas i väljaren, men får `noindex,follow` och utelämnas ur `sitemap.xml`. `robots.txt` förblir `Allow: /`. hreflang och `x-default` finns bara mellan de indexerade språken, och bara på deras sidor.
 2. **Enhet.** Lägg en post i rätt `src/units-*.mjs` med faktor mot SI-enheten, symbol, namn och slugg på alla förberedda språk. Temperatur använder `affine` (kelvin). Bränsleförbrukning som går åt andra hållet använder `reciprocal`. Lägg id:t i kategorins lista i `src/units.mjs`.
 3. **Omvandlingssida.** Lägg ett par i `src/pairs.mjs`. `home: true` visar det på startsidan. Kör sedan generatorn.
 

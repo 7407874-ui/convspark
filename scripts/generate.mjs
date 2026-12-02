@@ -5,7 +5,7 @@ import { fileURLToPath } from "node:url";
 import { convert, describeConversion, formatNumber } from "../assets/convert.js";
 import { ICONS, LOGO } from "../src/icons.mjs";
 import { UI } from "../src/i18n.mjs";
-import { ACTIVE_LANGS, LANGS as ALL_LANGS, RTL_LANGS, SITE } from "../src/meta.mjs";
+import { ACTIVE_LANGS, INDEXED_LANGS, LANGS as ALL_LANGS, RTL_LANGS, SITE } from "../src/meta.mjs";
 import { ARTICLES } from "../src/articles.mjs";
 import { PAGE_COPY } from "../src/pages.mjs";
 import { PRIVACY, PRIVACY_LANGS } from "../src/privacy.mjs";
@@ -15,6 +15,10 @@ const LANGS = ACTIVE_LANGS;
 for (const lang of LANGS) {
   if (!ALL_LANGS.includes(lang)) throw new Error(`ACTIVE_LANGS contains unknown language ${lang}`);
 }
+for (const lang of INDEXED_LANGS) {
+  if (!LANGS.includes(lang)) throw new Error(`INDEXED_LANGS contains unpublished language ${lang}`);
+}
+const INDEXED = new Set(INDEXED_LANGS);
 import { PAIRS } from "../src/pairs.mjs";
 import { CATEGORIES, CATEGORY_BY_ID, UNIT_BY_ID } from "../src/units.mjs";
 
@@ -75,6 +79,11 @@ function cluster(entries, xDefaultHref) {
 }
 function alternateTags(links) {
   return links.map((link) => `<link rel="alternate" hreflang="${esc(link.hreflang)}" href="${esc(link.href)}">`).join("\n");
+}
+function seoLinks(links, lang) {
+  if (!INDEXED.has(lang)) return [];
+  const allowed = new Set(INDEXED_LANGS.map((code) => UI[code].html));
+  return links.filter((link) => link.hreflang === "x-default" || allowed.has(link.hreflang));
 }
 function jsonScript(data) {
   return `<script type="application/ld+json">${JSON.stringify(data).replace(/</g, "\\u003c")}</script>`;
@@ -245,7 +254,8 @@ function notices(ui) {
 function documentHtml({ path, lang, title, description, links, jsonld, main, search }) {
   const ui = UI[lang];
   const depth = depthOf(path);
-  const robots = path === "" ? "index,follow" : "index,follow";
+  const robots = INDEXED.has(lang) ? "index,follow" : "noindex,follow";
+  const alternates = seoLinks(links, lang);
   const dataRoot = depth >= 2 ? "../" : "";
   const dataSearch = search ? (depth >= 2 ? "../search.json" : "search.json") : "";
   const dir = RTL_LANGS.has(lang) ? "rtl" : "ltr";
@@ -259,7 +269,7 @@ ${themeBoot}
 <meta name="description" content="${esc(description)}">
 <meta name="robots" content="${robots}">
 <link rel="canonical" href="${esc(abs(path))}">
-${alternateTags(links)}
+${alternateTags(alternates)}
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ConvSpark">
 <meta property="og:title" content="${esc(title)}">
@@ -402,6 +412,7 @@ for (const file of ["assets/style.css", "assets/convert.js", "assets/search.js",
   hash.update(readFileSync(join(root, file)));
 }
 hash.update(JSON.stringify(LANGS));
+hash.update(JSON.stringify(INDEXED_LANGS));
 hash.update(JSON.stringify(SWITCH_LANGS));
 hash.update(JSON.stringify(PRIVACY));
 hash.update(JSON.stringify(ARTICLES));
@@ -669,7 +680,8 @@ for (const lang of LANGS) {
 
 const sitemap = [`<?xml version="1.0" encoding="UTF-8"?>`, `<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">`];
 for (const spec of pages) {
-  const links = spec.links.map((link) => `    <xhtml:link rel="alternate" hreflang="${esc(link.hreflang)}" href="${esc(link.href)}"/>`).join("\n");
+  if (!INDEXED.has(spec.lang)) continue;
+  const links = seoLinks(spec.links, spec.lang).map((link) => `    <xhtml:link rel="alternate" hreflang="${esc(link.hreflang)}" href="${esc(link.href)}"/>`).join("\n");
   sitemap.push(`  <url>\n    <loc>${esc(abs(spec.path))}</loc>\n${links}\n  </url>`);
 }
 sitemap.push(`</urlset>\n`);
