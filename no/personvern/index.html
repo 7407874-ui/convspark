@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="nb" dir="ltr" data-lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta id="theme-color" name="theme-color" content="#f3efe6">
+<meta id="color-scheme" name="color-scheme" content="light dark">
+<script>
+(function () {
+  var mode = "auto";
+  try {
+    var stored = localStorage.getItem("convspark.theme");
+    if (stored === "light" || stored === "dark" || stored === "auto") mode = stored;
+  } catch (e) {}
+  var root = document.documentElement;
+  root.setAttribute("data-theme", mode);
+  var dark = mode === "dark" || (mode !== "light" && window.matchMedia("(prefers-color-scheme: dark)").matches);
+  root.style.colorScheme = dark ? "dark" : "light";
+  var theme = document.getElementById("theme-color");
+  if (theme) theme.setAttribute("content", dark ? "#141311" : "#f3efe6");
+  var scheme = document.getElementById("color-scheme");
+  if (scheme) scheme.setAttribute("content", mode === "auto" ? "light dark" : (dark ? "dark" : "light"));
+})();
+</script>
+<title>Personvern – ConvSpark</title>
+<meta name="description" content="Behandlingsansvarlig er Fredrik Nilsson. Siden forklarer hva som lagres i nettleseren, når analyse kan lastes, og hva som gjelder for annonser.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://convspark.com/no/personvern/">
+<link rel="alternate" hreflang="en" href="https://convspark.com/en/privacy/">
+<link rel="alternate" hreflang="es" href="https://convspark.com/es/privacidad/">
+<link rel="alternate" hreflang="nb" href="https://convspark.com/no/personvern/">
+<link rel="alternate" hreflang="zh-Hans" href="https://convspark.com/zh/yinsi/">
+<link rel="alternate" hreflang="hi" href="https://convspark.com/hi/gopniyata/">
+<link rel="alternate" hreflang="sv" href="https://convspark.com/sv/integritet/">
+<link rel="alternate" hreflang="x-default" href="https://convspark.com/en/privacy/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ConvSpark">
+<meta property="og:title" content="Personvern – ConvSpark">
+<meta property="og:description" content="Behandlingsansvarlig er Fredrik Nilsson. Siden forklarer hva som lagres i nettleseren, når analyse kan lastes, og hva som gjelder for annonser.">
+<meta property="og:url" content="https://convspark.com/no/personvern/">
+<meta property="og:locale" content="nb_NO">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Personvern – ConvSpark">
+<meta name="twitter:description" content="Behandlingsansvarlig er Fredrik Nilsson. Siden forklarer hva som lagres i nettleseren, når analyse kan lastes, og hva som gjelder for annonser.">
+<link rel="icon" href="../../assets/favicon.svg?v=a2377dbe1c" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="stylesheet" href="../../assets/style.css?v=a2377dbe1c">
+
+<script>try{if(localStorage.getItem("convspark.consent"))document.documentElement.classList.add("consent-known");}catch(e){}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Start","item":"https://convspark.com/no/"},{"@type":"ListItem","position":2,"name":"Personvern","item":"https://convspark.com/no/personvern/"}]}]}</script>
+</head>
+<body data-lang="no" data-root="../" data-search="../search.json">
+<a class="skip" href="#content">Hopp til innhold</a>
+<div class="wrap">
+<aside id="suggest" class="banner" hidden>
+      <p id="suggest-text"></p>
+      <div class="banner-actions">
+        <button type="button" class="btn primary" id="suggest-yes"></button>
+        <button type="button" class="btn ghost" id="suggest-no"></button>
+      </div>
+    </aside>
+    <section id="consent" class="banner" aria-labelledby="consent-title">
+      <h2 id="consent-title">Informasjonskapsler og lagring</h2>
+      <p>ConvSpark setter ingen informasjonskapsler og laster ikke annonser, analyse eller annet innhold fra tredjeparter. Språkvalget og dette valget lagres i localStorage på denne enheten. Annonser eller analyse lastes senere bare etter at du har godtatt dem.</p>
+      <div class="banner-actions">
+        <button type="button" class="btn primary" id="consent-accept">Godta alle</button>
+        <button type="button" class="btn ghost" id="consent-necessary">Bare nødvendige</button>
+        <button type="button" class="btn ghost" id="consent-settings" aria-expanded="false" aria-controls="consent-panel">Innstillinger</button>
+      </div>
+      <div id="consent-panel" hidden>
+        <div class="checks">
+          <label><input type="checkbox" checked disabled> <span><strong>Nødvendige</strong><br><span class="hint">Lagrer dette valget og språket i localStorage på enheten. Alltid på.</span></span></label>
+          <label><input type="checkbox" id="consent-ads"> <span><strong>Annonser</strong><br><span class="hint">Reservert for et fremtidig annonsenettverk. Ingenting lastes i dag.</span></span></label>
+          <label><input type="checkbox" id="consent-analytics"> <span><strong>Analyse</strong><br><span class="hint">Reservert for fremtidig måling. Ingenting lastes i dag.</span></span></label>
+        </div>
+        <p><button type="button" class="btn primary" id="consent-save">Lagre valg</button></p>
+      </div>
+    </section>
+<header class="top">
+      <a class="brand" href="../../no/"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+  <rect x="1" y="1" width="30" height="30" rx="8" fill="currentColor"/>
+  <path d="M7 18h5.2l1.6-4 2.7 7 1.7-4H25" fill="none" stroke="#fff7ef" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="23.5" cy="9" r="1.6" fill="#ffb089"/>
+</svg><span>ConvSpark</span></a>
+      <form class="search" role="search" action="../../no/" method="get">
+        <label class="sr-only" for="q">Søk etter enheter og omregninger</label>
+        <input id="q" name="q" type="search" autocomplete="off" placeholder="Søk, for eksempel cm til tommer" aria-autocomplete="list" aria-controls="search-results" aria-expanded="false" data-empty="Ingen treff.">
+        <ul id="search-results" class="search-results" role="listbox" hidden></ul>
+      </form>
+      <div class="theme">
+        <button type="button" class="theme-btn" id="theme-button" aria-haspopup="menu" aria-expanded="false" aria-controls="theme-menu" aria-label="Color theme: Auto" data-label-group="Color theme" data-label-auto="Auto" data-label-light="Light" data-label-dark="Dark">
+          <svg class="theme-icon theme-icon-auto" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 0 0 16z" fill="currentColor" stroke="none"/></svg>
+          <svg class="theme-icon theme-icon-light" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4 12H2M22 12h-2M5 5l1.5 1.5M17.5 17.5L19 19M19 5l-1.5 1.5M6.5 17.5L5 19"/></svg>
+          <svg class="theme-icon theme-icon-dark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 14.5A8.5 8.5 0 0 1 9.5 3 7 7 0 1 0 21 14.5z"/></svg>
+        </button>
+        <ul id="theme-menu" class="menu" role="menu" hidden>
+          <li role="none"><button type="button" role="menuitemradio" data-theme-choice="auto" aria-checked="true">Auto</button></li>
+          <li role="none"><button type="button" role="menuitemradio" data-theme-choice="light" aria-checked="false">Light</button></li>
+          <li role="none"><button type="button" role="menuitemradio" data-theme-choice="dark" aria-checked="false">Dark</button></li>
+        </ul>
+      </div>
+      <nav class="lang" aria-label="Språk">
+        <button type="button" class="lang-btn" data-lang-button aria-expanded="false" aria-controls="lang-menu">
+          <img class="flag" src="../../assets/flags/no.svg?v=a2377dbe1c" alt="" width="20" height="14">
+          <span>Norsk</span>
+        </button>
+        <ul id="lang-menu" class="menu" hidden><li><a href="../../en/privacy/" hreflang="en" lang="en" data-lang="en"><img class="flag" src="../../assets/flags/en.svg?v=a2377dbe1c" alt="" width="20" height="14">English</a></li><li><a href="../../en/privacy/" hreflang="en-GB" lang="en-GB" data-lang="en-GB"><img class="flag" src="../../assets/flags/en-GB.svg?v=a2377dbe1c" alt="" width="20" height="14">English (UK)</a></li><li><a href="../../es/privacidad/" hreflang="es" lang="es" data-lang="es"><img class="flag" src="../../assets/flags/es.svg?v=a2377dbe1c" alt="" width="20" height="14">Español</a></li><li><a href="../../zh/yinsi/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh"><img class="flag" src="../../assets/flags/zh.svg?v=a2377dbe1c" alt="" width="20" height="14">中文</a></li><li><a href="../../sv/integritet/" hreflang="sv" lang="sv" data-lang="sv"><img class="flag" src="../../assets/flags/sv.svg?v=a2377dbe1c" alt="" width="20" height="14">Svenska</a></li><li><a href="../../no/personvern/" hreflang="nb" lang="nb" data-lang="no" aria-current="page"><img class="flag" src="../../assets/flags/no.svg?v=a2377dbe1c" alt="" width="20" height="14">Norsk</a></li><li><a href="../../en/privacy/" hreflang="da" lang="da" data-lang="da"><img class="flag" src="../../assets/flags/da.svg?v=a2377dbe1c" alt="" width="20" height="14">Dansk</a></li><li><a href="../../en/privacy/" hreflang="cs" lang="cs" data-lang="cs"><img class="flag" src="../../assets/flags/cs.svg?v=a2377dbe1c" alt="" width="20" height="14">Čeština</a></li><li><a href="../../en/privacy/" hreflang="de" lang="de" data-lang="de"><img class="flag" src="../../assets/flags/de.svg?v=a2377dbe1c" alt="" width="20" height="14">Deutsch</a></li><li><a href="../../en/privacy/" hreflang="et" lang="et" data-lang="et"><img class="flag" src="../../assets/flags/et.svg?v=a2377dbe1c" alt="" width="20" height="14">Eesti</a></li><li><a href="../../en/privacy/" hreflang="fr" lang="fr" data-lang="fr"><img class="flag" src="../../assets/flags/fr.svg?v=a2377dbe1c" alt="" width="20" height="14">Français</a></li><li><a href="../../en/privacy/" hreflang="ha" lang="ha" data-lang="ha"><img class="flag" src="../../assets/flags/ha.svg?v=a2377dbe1c" alt="" width="20" height="14">Hausa</a></li><li><a href="../../en/privacy/" hreflang="id" lang="id" data-lang="id"><img class="flag" src="../../assets/flags/id.svg?v=a2377dbe1c" alt="" width="20" height="14">Indonesia</a></li><li><a href="../../en/privacy/" hreflang="it" lang="it" data-lang="it"><img class="flag" src="../../assets/flags/it.svg?v=a2377dbe1c" alt="" width="20" height="14">Italiano</a></li><li><a href="../../en/privacy/" hreflang="sw" lang="sw" data-lang="sw"><img class="flag" src="../../assets/flags/sw.svg?v=a2377dbe1c" alt="" width="20" height="14">Kiswahili</a></li><li><a href="../../en/privacy/" hreflang="lv" lang="lv" data-lang="lv"><img class="flag" src="../../assets/flags/lv.svg?v=a2377dbe1c" alt="" width="20" height="14">Latviešu</a></li><li><a href="../../en/privacy/" hreflang="lt" lang="lt" data-lang="lt"><img class="flag" src="../../assets/flags/lt.svg?v=a2377dbe1c" alt="" width="20" height="14">Lietuvių</a></li><li><a href="../../en/privacy/" hreflang="hu" lang="hu" data-lang="hu"><img class="flag" src="../../assets/flags/hu.svg?v=a2377dbe1c" alt="" width="20" height="14">Magyar</a></li><li><a href="../../en/privacy/" hreflang="pcm" lang="pcm" data-lang="pcm"><img class="flag" src="../../assets/flags/pcm.svg?v=a2377dbe1c" alt="" width="20" height="14">Naijá</a></li><li><a href="../../en/privacy/" hreflang="pl" lang="pl" data-lang="pl"><img class="flag" src="../../assets/flags/pl.svg?v=a2377dbe1c" alt="" width="20" height="14">Polski</a></li><li><a href="../../en/privacy/" hreflang="pt" lang="pt" data-lang="pt"><img class="flag" src="../../assets/flags/pt.svg?v=a2377dbe1c" alt="" width="20" height="14">Português</a></li><li><a href="../../en/privacy/" hreflang="fi" lang="fi" data-lang="fi"><img class="flag" src="../../assets/flags/fi.svg?v=a2377dbe1c" alt="" width="20" height="14">Suomi</a></li><li><a href="../../en/privacy/" hreflang="tl" lang="tl" data-lang="tl"><img class="flag" src="../../assets/flags/tl.svg?v=a2377dbe1c" alt="" width="20" height="14">Tagalog</a></li><li><a href="../../en/privacy/" hreflang="vi" lang="vi" data-lang="vi"><img class="flag" src="../../assets/flags/vi.svg?v=a2377dbe1c" alt="" width="20" height="14">Tiếng Việt</a></li><li><a href="../../en/privacy/" hreflang="tr" lang="tr" data-lang="tr"><img class="flag" src="../../assets/flags/tr.svg?v=a2377dbe1c" alt="" width="20" height="14">Türkçe</a></li><li><a href="../../en/privacy/" hreflang="ru" lang="ru" data-lang="ru"><img class="flag" src="../../assets/flags/ru.svg?v=a2377dbe1c" alt="" width="20" height="14">Русский</a></li><li><a href="../../en/privacy/" hreflang="uk" lang="uk" data-lang="uk"><img class="flag" src="../../assets/flags/uk.svg?v=a2377dbe1c" alt="" width="20" height="14">Українська</a></li><li><a href="../../en/privacy/" hreflang="ur" lang="ur" data-lang="ur"><img class="flag" src="../../assets/flags/ur.svg?v=a2377dbe1c" alt="" width="20" height="14">اردو</a></li><li><a href="../../en/privacy/" hreflang="ar" lang="ar" data-lang="ar"><img class="flag" src="../../assets/flags/ar.svg?v=a2377dbe1c" alt="" width="20" height="14">العربية</a></li><li><a href="../../en/privacy/" hreflang="pnb" lang="pnb" data-lang="pnb"><img class="flag" src="../../assets/flags/pnb.svg?v=a2377dbe1c" alt="" width="20" height="14">پنجابی</a></li><li><a href="../../en/privacy/" hreflang="fa" lang="fa" data-lang="fa"><img class="flag" src="../../assets/flags/fa.svg?v=a2377dbe1c" alt="" width="20" height="14">فارسی</a></li><li><a href="../../en/privacy/" hreflang="mr" lang="mr" data-lang="mr"><img class="flag" src="../../assets/flags/mr.svg?v=a2377dbe1c" alt="" width="20" height="14">मराठी</a></li><li><a href="../../hi/gopniyata/" hreflang="hi" lang="hi" data-lang="hi"><img class="flag" src="../../assets/flags/hi.svg?v=a2377dbe1c" alt="" width="20" height="14">हिन्दी</a></li><li><a href="../../en/privacy/" hreflang="bn" lang="bn" data-lang="bn"><img class="flag" src="../../assets/flags/bn.svg?v=a2377dbe1c" alt="" width="20" height="14">বাংলা</a></li><li><a href="../../en/privacy/" hreflang="ta" lang="ta" data-lang="ta"><img class="flag" src="../../assets/flags/ta.svg?v=a2377dbe1c" alt="" width="20" height="14">தமிழ்</a></li><li><a href="../../en/privacy/" hreflang="te" lang="te" data-lang="te"><img class="flag" src="../../assets/flags/te.svg?v=a2377dbe1c" alt="" width="20" height="14">తెలుగు</a></li><li><a href="../../en/privacy/" hreflang="th" lang="th" data-lang="th"><img class="flag" src="../../assets/flags/th.svg?v=a2377dbe1c" alt="" width="20" height="14">ไทย</a></li><li><a href="../../en/privacy/" hreflang="ko" lang="ko" data-lang="ko"><img class="flag" src="../../assets/flags/ko.svg?v=a2377dbe1c" alt="" width="20" height="14">한국어</a></li><li><a href="../../en/privacy/" hreflang="ja" lang="ja" data-lang="ja"><img class="flag" src="../../assets/flags/ja.svg?v=a2377dbe1c" alt="" width="20" height="14">日本語</a></li></ul>
+      </nav>
+    </header>
+<main id="content">
+<nav class="crumbs" aria-label="Brødsmulesti"><ol><li><a href="../../no/">Start</a></li><li aria-current="page">Personvern</li></ol></nav>
+      <article class="policy"><h1>Personvern</h1><p>Sist oppdatert 2026-12-04</p><h2>Behandlingsansvarlig</h2><p>Behandlingsansvarlig for convspark.com er Fredrik Nilsson. Kontakt er <a href="mailto:privacy@convspark.com">privacy@convspark.com</a>. Det står ikke et selskap og ikke et organisasjonsnummer bak nettstedet.</p><h2>Hva nettstedet gjør</h2><p>ConvSpark regner om enheter i nettleseren din. Du oppretter ingen konto. Tallene du skriver, sendes ikke til en server hos oss, og vi har ingen database over besøkende.</p><h2>Hva som lagres på enheten</h2><p>Nettstedet setter ingen egne informasjonskapsler. I localStorage i nettleseren kan tre ting ligge:</p><ul><li>convspark.langChoice, språket du valgte.</li><li>convspark.theme, fargemodus automatisk, lys eller mørk.</li><li>convspark.consent, valget ditt for nødvendig lagring, annonser og analyse.</li></ul><h2>Analyse</h2><p>Cloudflare Web Analytics kan måle hvordan nettstedet brukes. Skriptet lastes bare etter at du har godtatt analyse, og bare når adressen er convspark.com eller www.convspark.com. Det setter ingen informasjonskapsel og bruker ikke localStorage.</p><p>Cloudflare oppgir at målingen ikke lagrer IP-adressen din som en identifikator. Et besøk kan inneholde siden, siden du kom fra, et omtrentlig land, nettleseren og typen enhet. Google Analytics (GA4) brukes ikke.</p><h2>Annonser</h2><p>Google og partnerne deres kan bruke informasjonskapsler og lignende teknikker for å vise og måle annonser, også personlig tilpassede annonser når det finnes samtykke. Samtykket håndteres i Googles samtykkemelding (CMP).</p><p>Google beskriver hvordan data brukes på partnersider: <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a>. Annonseinnstillinger finnes på <a href="https://adssettings.google.com">https://adssettings.google.com</a>.</p><p>Annonser vises først når AdSense har godkjent nettstedet. Våre egne annonseplasser er slått av.</p><h2>Overføring utenfor EU</h2><p>Cloudflare kan behandle analyseopplysninger utenfor EU og EØS, også i USA. Når det finnes annonser, kan Google og leverandørene deres også behandle opplysninger utenfor EU og EØS. De beskriver selv hvilke garantier de bruker, for eksempel EUs standardkontraktklausuler.</p><h2>Lagringstid</h2><p>Språk, tema og samtykke blir liggende i nettleseren til du endrer valget eller sletter nettsteddata. Vi har ingen egen serverlogg over besøkende. Hvor lenge Cloudflare tar vare på samlet statistikk, styrer den tjenesten. Når det finnes annonser, setter Google og partnerne egne frister for informasjonskapslene de legger etter samtykke.</p><h2>Rettighetene dine</h2><p>Etter personvernforordningen kan du be om innsyn, retting, sletting, begrensning og protest, og i noen tilfeller dataportabilitet. Du kan trekke et samtykke tilbake når som helst. Tilbaketrekkingen gjør ikke om en behandling som allerede er gjort.</p><p>Det finnes ingen konto, så det meste ligger bare i nettleseren din. Analysen er ikke laget for å peke ut en enkelt person. Skriv til <a href="mailto:privacy@convspark.com">privacy@convspark.com</a> for å bruke en rettighet. Du kan klage til Datatilsynet og til det svenske Integritetsskyddsmyndigheten (IMY), <a href="https://www.imy.se/">imy.se</a>, som er tilsynet der den behandlingsansvarlige hører hjemme.</p><h2>Endre samtykke</h2><p>Lenken Innstillinger for informasjonskapsler i bunnen åpner det samme valget igjen. Der kan du slå analyse av eller på, og annonser når de finnes. Å lagre selve valget er nødvendig og kan ikke slås av. Ellers kan ikke nettstedet huske hva du svarte.</p></article>
+</main>
+<footer class="footer">
+      <nav aria-label="ConvSpark">
+        <a href="../../no/om/">Om siden</a>
+        <a href="../../no/personvern/">Personvern</a>
+        <a href="mailto:privacy@convspark.com">privacy@convspark.com</a>
+        <a id="report-problem" href="mailto:error@convspark.com" data-subject="Feilmelding convspark: " data-prompt="Beskriv feilen. Hva skjedde, og hva forventet du?">Rapporter en feil</a>
+        <button type="button" class="text-link" id="cookie-settings">Innstillinger for informasjonskapsler</button>
+      </nav>
+      <p>ConvSpark kjører helt i nettleseren.</p>
+    </footer>
+</div>
+<script src="../../assets/config.js?v=a2377dbe1c"></script>
+<script src="../../assets/consent.js?v=a2377dbe1c"></script>
+<script src="../../assets/suggest.js?v=a2377dbe1c"></script>
+<script type="module" src="../../assets/app.js?v=a2377dbe1c"></script>
+</body>
+</html>

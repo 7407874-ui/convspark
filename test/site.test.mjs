@@ -156,12 +156,19 @@ test("hreflang, canonical and sitemap stay consistent", () => {
     assert.match(policy, /href="https:\/\/adssettings\.google\.com"/, file);
     assert.equal(policy.includes("adsbygoogle"), false, file);
   }
+  const noPolicy = readFileSync(join(root, "no", "personvern", "index.html"), "utf8");
+  assert.match(noPolicy, /2026-12-04/);
+  assert.match(noPolicy, /href="https:\/\/policies\.google\.com\/technologies\/partner-sites"/);
+  assert.match(noPolicy, /href="https:\/\/adssettings\.google\.com"/);
+  assert.equal(noPolicy.includes("adsbygoogle"), false);
+  assert.match(noPolicy, /index,follow/);
   assert.equal(existsSync(join(root, "de", "datenschutz", "index.html")), false);
   assert.match(readFileSync(join(root, "de", "index.html"), "utf8"), /href="\.\.\/en\/privacy\/"/);
   assert.equal(readFileSync(join(root, "ads.txt"), "utf8"), "google.com, pub-5635643956039757, DIRECT, f08c47fec0942fa0\n");
   assert.equal(readFileSync(join(root, "es", "index.html"), "utf8").includes("adsbygoogle"), false);
   assert.equal(readFileSync(join(root, "zh", "index.html"), "utf8").includes("adsbygoogle"), false);
   assert.equal(readFileSync(join(root, "hi", "index.html"), "utf8").includes("adsbygoogle"), false);
+  assert.equal(readFileSync(join(root, "no", "index.html"), "utf8").includes("adsbygoogle"), false);
   assert.equal(svPolicy.includes("data-ad-slot"), false);
   assert.equal(enPolicy.includes("data-ad-slot"), false);
   assert.equal(readFileSync(join(root, "en", "cm-to-inches", "index.html"), "utf8").includes("ad-side"), false);

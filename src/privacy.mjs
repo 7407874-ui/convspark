@@ -1,5 +1,5 @@
 /** Full privacy policy for Swedish and English. Other languages link to the English page. */
-export const PRIVACY_LANGS = ["sv", "en", "es", "zh", "hi"];
+export const PRIVACY_LANGS = ["sv", "en", "es", "zh", "hi", "no"];
 
 export const PRIVACY = {
   sv: {
@@ -353,6 +353,77 @@ export const PRIVACY = {
         h: "सहमति बदलना",
         paras: [
           "पाद का कुकी सेटिंग लिंक वही चुनाव फिर खोलता है। वहाँ विश्लेषण बंद या चालू कर सकते हैं, और विज्ञापन होने पर विज्ञापन भी। चुनाव को सहेजना आवश्यक है और बंद नहीं किया जा सकता, वरना साइट याद नहीं रख पाती कि आपने क्या कहा।"
+        ]
+      }
+    ]
+  },
+  no: {
+    title: "Personvern",
+    description: "Behandlingsansvarlig er Fredrik Nilsson. Siden forklarer hva som lagres i nettleseren, når analyse kan lastes, og hva som gjelder for annonser.",
+    updatedLabel: "Sist oppdatert",
+    updated: "2026-12-04",
+    sections: [
+      {
+        h: "Behandlingsansvarlig",
+        paras: [
+          "Behandlingsansvarlig for convspark.com er Fredrik Nilsson. Kontakt er privacy@convspark.com. Det står ikke et selskap og ikke et organisasjonsnummer bak nettstedet."
+        ]
+      },
+      {
+        h: "Hva nettstedet gjør",
+        paras: [
+          "ConvSpark regner om enheter i nettleseren din. Du oppretter ingen konto. Tallene du skriver, sendes ikke til en server hos oss, og vi har ingen database over besøkende."
+        ]
+      },
+      {
+        h: "Hva som lagres på enheten",
+        paras: [
+          "Nettstedet setter ingen egne informasjonskapsler. I localStorage i nettleseren kan tre ting ligge:"
+        ],
+        list: [
+          "convspark.langChoice, språket du valgte.",
+          "convspark.theme, fargemodus automatisk, lys eller mørk.",
+          "convspark.consent, valget ditt for nødvendig lagring, annonser og analyse."
+        ]
+      },
+      {
+        h: "Analyse",
+        paras: [
+          "Cloudflare Web Analytics kan måle hvordan nettstedet brukes. Skriptet lastes bare etter at du har godtatt analyse, og bare når adressen er convspark.com eller www.convspark.com. Det setter ingen informasjonskapsel og bruker ikke localStorage.",
+          "Cloudflare oppgir at målingen ikke lagrer IP-adressen din som en identifikator. Et besøk kan inneholde siden, siden du kom fra, et omtrentlig land, nettleseren og typen enhet. Google Analytics (GA4) brukes ikke."
+        ]
+      },
+      {
+        h: "Annonser",
+        paras: [
+          "Google og partnerne deres kan bruke informasjonskapsler og lignende teknikker for å vise og måle annonser, også personlig tilpassede annonser når det finnes samtykke. Samtykket håndteres i Googles samtykkemelding (CMP).",
+          "Google beskriver hvordan data brukes på partnersider: https://policies.google.com/technologies/partner-sites. Annonseinnstillinger finnes på https://adssettings.google.com.",
+          "Annonser vises først når AdSense har godkjent nettstedet. Våre egne annonseplasser er slått av."
+        ]
+      },
+      {
+        h: "Overføring utenfor EU",
+        paras: [
+          "Cloudflare kan behandle analyseopplysninger utenfor EU og EØS, også i USA. Når det finnes annonser, kan Google og leverandørene deres også behandle opplysninger utenfor EU og EØS. De beskriver selv hvilke garantier de bruker, for eksempel EUs standardkontraktklausuler."
+        ]
+      },
+      {
+        h: "Lagringstid",
+        paras: [
+          "Språk, tema og samtykke blir liggende i nettleseren til du endrer valget eller sletter nettsteddata. Vi har ingen egen serverlogg over besøkende. Hvor lenge Cloudflare tar vare på samlet statistikk, styrer den tjenesten. Når det finnes annonser, setter Google og partnerne egne frister for informasjonskapslene de legger etter samtykke."
+        ]
+      },
+      {
+        h: "Rettighetene dine",
+        paras: [
+          "Etter personvernforordningen kan du be om innsyn, retting, sletting, begrensning og protest, og i noen tilfeller dataportabilitet. Du kan trekke et samtykke tilbake når som helst. Tilbaketrekkingen gjør ikke om en behandling som allerede er gjort.",
+          "Det finnes ingen konto, så det meste ligger bare i nettleseren din. Analysen er ikke laget for å peke ut en enkelt person. Skriv til privacy@convspark.com for å bruke en rettighet. Du kan klage til Datatilsynet og til det svenske Integritetsskyddsmyndigheten (IMY), imy.se, som er tilsynet der den behandlingsansvarlige hører hjemme."
+        ]
+      },
+      {
+        h: "Endre samtykke",
+        paras: [
+          "Lenken Innstillinger for informasjonskapsler i bunnen åpner det samme valget igjen. Der kan du slå analyse av eller på, og annonser når de finnes. Å lagre selve valget er nødvendig og kan ikke slås av. Ellers kan ikke nettstedet huske hva du svarte."
         ]
       }
     ]

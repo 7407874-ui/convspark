@@ -1,6 +1,7 @@
 import { ES_PAGES } from "./pages-es.mjs";
 import { ZH_PAGES } from "./pages-zh.mjs";
 import { HI_PAGES } from "./pages-hi.mjs";
+import { NO_PAGES } from "./pages-no.mjs";
 
 /** Extra copy for the home, about and category pages. */
 const PAGE_COPY_BASE = {
@@ -192,4 +193,4 @@ const PAGE_COPY_BASE = {
   ]
 };
 
-export const PAGE_COPY = { ...PAGE_COPY_BASE, ...ES_PAGES, ...ZH_PAGES, ...HI_PAGES };
+export const PAGE_COPY = { ...PAGE_COPY_BASE, ...ES_PAGES, ...ZH_PAGES, ...HI_PAGES, ...NO_PAGES };
