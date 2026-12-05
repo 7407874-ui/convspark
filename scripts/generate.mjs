@@ -9,6 +9,7 @@ import { ACTIVE_LANGS, INDEXED_LANGS, LANGS as ALL_LANGS, RTL_LANGS, SITE } from
 import { ARTICLES } from "../src/articles.mjs";
 import { PAGE_COPY } from "../src/pages.mjs";
 import { PRIVACY, PRIVACY_LANGS } from "../src/privacy.mjs";
+import { CONTACT, CONTACT_LABEL, CONTACT_LANGS } from "../src/contact.mjs";
 import { SWITCH_LANGS } from "../src/switch-order.mjs";
 
 const LANGS = ACTIVE_LANGS;
@@ -102,6 +103,7 @@ function claim(lang, slug, owner) {
 for (const lang of LANGS) {
   claim(lang, UI[lang].aboutSlug, "about");
   claim(lang, UI[lang].privacySlug, "privacy");
+  if (CONTACT_LANGS.includes(lang)) claim(lang, CONTACT[lang].slug, "contact");
   for (const category of CATEGORIES) claim(lang, UI[lang].categories[category.id].slug, `category:${category.id}`);
 }
 for (const pair of PAIRS) {
@@ -192,18 +194,38 @@ function header(path, ui, links, current, withSearch) {
         </button>
         <ul id="lang-menu" class="menu" hidden>${langLinks(path, links, current)}</ul>
       </nav>
+      <nav class="site-nav" aria-label="ConvSpark">${siteLinks(path, current)}</nav>
     </header>`;
 }
 function privacyTarget(lang) {
   if (PRIVACY_LANGS.includes(lang)) return `${lang}/${UI[lang].privacySlug}/`;
   return `en/${UI.en.privacySlug}/`;
 }
+function contactTarget(lang) {
+  if (CONTACT_LANGS.includes(lang)) return `${lang}/${CONTACT[lang].slug}/`;
+  return `en/${CONTACT.en.slug}/`;
+}
+function contactLabel(lang) {
+  if (CONTACT[lang]) return CONTACT[lang].name;
+  return CONTACT_LABEL[lang] || CONTACT.en.name;
+}
+function siteLinks(path, lang) {
+  const ui = UI[lang];
+  const items = [
+    { href: `${lang}/${ui.aboutSlug}/`, label: ui.aboutName },
+    { href: contactTarget(lang), label: contactLabel(lang) },
+    { href: privacyTarget(lang), label: ui.privacyName }
+  ];
+  return items.map((item) => {
+    const current = item.href === path ? ' aria-current="page"' : "";
+    return `<a href="${esc(rel(path, item.href))}"${current}>${esc(item.label)}</a>`;
+  }).join("");
+}
 function footer(path, lang) {
   const ui = UI[lang];
   return `<footer class="footer">
       <nav aria-label="ConvSpark">
-        <a href="${esc(rel(path, `${lang}/${ui.aboutSlug}/`))}">${esc(ui.aboutName)}</a>
-        <a href="${esc(rel(path, privacyTarget(lang)))}">${esc(ui.privacyName)}</a>
+        ${siteLinks(path, lang)}
         <a href="mailto:privacy@convspark.com">privacy@convspark.com</a>
         <a id="report-problem" href="mailto:error@convspark.com" data-subject="${esc(ui.reportSubject)}" data-prompt="${esc(ui.reportPrompt)}">${esc(ui.reportLink)}</a>
         <button type="button" class="text-link" id="cookie-settings">${esc(ui.cookieSettings)}</button>
@@ -425,6 +447,7 @@ hash.update(JSON.stringify(SWITCH_LANGS));
 hash.update(JSON.stringify(PRIVACY));
 hash.update(JSON.stringify(ARTICLES));
 hash.update(JSON.stringify(PAGE_COPY));
+hash.update(JSON.stringify(CONTACT));
 hash.update(sourceApp);
 version = hash.digest("hex").slice(0, 10);
 write("assets/app.js", sourceApp.replaceAll("__V__", version).replaceAll("__ACTIVE_LANGS__", JSON.stringify(LANGS)));
@@ -511,6 +534,31 @@ for (const lang of LANGS) {
       <h1>${esc(ui.aboutTitle)}</h1>
       ${copyHtml(lang, "about") || ui.aboutParas.map((para) => `<p>${esc(para)}</p>`).join("")}`
   });
+
+  if (CONTACT_LANGS.includes(lang)) {
+    const doc = CONTACT[lang];
+    const contactPath = contactTarget(lang);
+    const contactLinks = cluster(LANGS.map((code) => ({
+      hreflang: UI[code].html,
+      path: contactTarget(code)
+    })), abs(contactTarget("en")));
+    const paras = doc.paras.map((para) => `<p>${esc(para).replaceAll("privacy@convspark.com", `<a href="mailto:privacy@convspark.com">privacy@convspark.com</a>`)}</p>`).join("");
+    renderPage({
+      file: `${contactPath}index.html`,
+      path: contactPath,
+      lang,
+      title: `${doc.title} – ConvSpark`,
+      description: doc.description,
+      links: contactLinks,
+      search: true,
+      jsonld: graph([breadcrumbLd([
+        { label: ui.homeName, path },
+        { label: doc.name, path: contactPath }
+      ])]),
+      main: `${crumbs(contactPath, ui, [{ label: ui.homeName, path }, { label: doc.name, path: contactPath }])}
+      <article class="policy"><h1>${esc(doc.title)}</h1>${paras}</article>`
+    });
+  }
 
   if (PRIVACY_LANGS.includes(lang)) {
     const doc = PRIVACY[lang];
@@ -734,7 +782,12 @@ ${themeBoot}
   <p>${esc(UI.en.notFoundBody)}</p>
   <ul class="lang-list" id="missing-langs"></ul>
   <footer class="footer">
-    <p><a id="report-problem" href="mailto:error@convspark.com" data-subject="Problem report convspark: " data-prompt="Please describe the problem. What happened, and what did you expect?">Report a problem</a></p>
+    <nav aria-label="ConvSpark">
+      <a href="${SITE}/en/${UI.en.aboutSlug}/">${esc(UI.en.aboutName)}</a>
+      <a href="${SITE}/en/${CONTACT.en.slug}/">${esc(CONTACT.en.name)}</a>
+      <a href="${SITE}/en/${UI.en.privacySlug}/">${esc(UI.en.privacyName)}</a>
+      <a id="report-problem" href="mailto:error@convspark.com" data-subject="Problem report convspark: " data-prompt="Please describe the problem. What happened, and what did you expect?">Report a problem</a>
+    </nav>
   </footer>
   <script>
   (function () {

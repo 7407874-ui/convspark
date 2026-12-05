@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es" dir="ltr" data-lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta id="theme-color" name="theme-color" content="#f3efe6">
+<meta id="color-scheme" name="color-scheme" content="light dark">
+<script>
+(function () {
+  var mode = "auto";
+  try {
+    var stored = localStorage.getItem("convspark.theme");
+    if (stored === "light" || stored === "dark" || stored === "auto") mode = stored;
+  } catch (e) {}
+  var root = document.documentElement;
+  root.setAttribute("data-theme", mode);
+  var dark = mode === "dark" || (mode !== "light" && window.matchMedia("(prefers-color-scheme: dark)").matches);
+  root.style.colorScheme = dark ? "dark" : "light";
+  var theme = document.getElementById("theme-color");
+  if (theme) theme.setAttribute("content", dark ? "#141311" : "#f3efe6");
+  var scheme = document.getElementById("color-scheme");
+  if (scheme) scheme.setAttribute("content", mode === "auto" ? "light dark" : (dark ? "dark" : "light"));
+})();
+</script>
+<title>Contacto – ConvSpark</title>
+<meta name="description" content="Escribe a ConvSpark en privacy@convspark.com. Esta página no tiene formulario ni datos personales.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://convspark.com/es/contacto/">
+<link rel="alternate" hreflang="en" href="https://convspark.com/en/contact/">
+<link rel="alternate" hreflang="es" href="https://convspark.com/es/contacto/">
+<link rel="alternate" hreflang="nb" href="https://convspark.com/no/kontakt/">
+<link rel="alternate" hreflang="zh-Hans" href="https://convspark.com/zh/lianxi/">
+<link rel="alternate" hreflang="hi" href="https://convspark.com/hi/sampark/">
+<link rel="alternate" hreflang="sv" href="https://convspark.com/sv/kontakt/">
+<link rel="alternate" hreflang="x-default" href="https://convspark.com/en/contact/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ConvSpark">
+<meta property="og:title" content="Contacto – ConvSpark">
+<meta property="og:description" content="Escribe a ConvSpark en privacy@convspark.com. Esta página no tiene formulario ni datos personales.">
+<meta property="og:url" content="https://convspark.com/es/contacto/">
+<meta property="og:locale" content="es_ES">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Contacto – ConvSpark">
+<meta name="twitter:description" content="Escribe a ConvSpark en privacy@convspark.com. Esta página no tiene formulario ni datos personales.">
+<link rel="icon" href="../../assets/favicon.svg?v=4a3795193a" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="stylesheet" href="../../assets/style.css?v=4a3795193a">
+
+<script>try{if(localStorage.getItem("convspark.consent"))document.documentElement.classList.add("consent-known");}catch(e){}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://convspark.com/es/"},{"@type":"ListItem","position":2,"name":"Contacto","item":"https://convspark.com/es/contacto/"}]}]}</script>
+</head>
+<body data-lang="es" data-root="../" data-search="../search.json">
+<a class="skip" href="#content">Saltar al contenido</a>
+<div class="wrap">
+<aside id="suggest" class="banner" hidden>
+      <p id="suggest-text"></p>
+      <div class="banner-actions">
+        <button type="button" class="btn primary" id="suggest-yes"></button>
+        <button type="button" class="btn ghost" id="suggest-no"></button>
+      </div>
+    </aside>
+    <section id="consent" class="banner" aria-labelledby="consent-title">
+      <h2 id="consent-title">Cookies y almacenamiento</h2>
+      <p>ConvSpark no pone cookies y no carga anuncios, analítica ni otro contenido de terceros. La elección de idioma y esta elección se guardan en localStorage de este dispositivo. Si más adelante hay anuncios o analítica, solo se cargan después de que lo permitas.</p>
+      <div class="banner-actions">
+        <button type="button" class="btn primary" id="consent-accept">Aceptar todo</button>
+        <button type="button" class="btn ghost" id="consent-necessary">Solo las necesarias</button>
+        <button type="button" class="btn ghost" id="consent-settings" aria-expanded="false" aria-controls="consent-panel">Ajustes</button>
+      </div>
+      <div id="consent-panel" hidden>
+        <div class="checks">
+          <label><input type="checkbox" checked disabled> <span><strong>Necesarias</strong><br><span class="hint">Guarda esta elección y tu idioma en localStorage de este dispositivo. Siempre activas.</span></span></label>
+          <label><input type="checkbox" id="consent-ads"> <span><strong>Anuncios</strong><br><span class="hint">Reservado para una red publicitaria futura. Hoy no se carga nada.</span></span></label>
+          <label><input type="checkbox" id="consent-analytics"> <span><strong>Analítica</strong><br><span class="hint">Reservado para una medición futura. Hoy no se carga nada.</span></span></label>
+        </div>
+        <p><button type="button" class="btn primary" id="consent-save">Guardar</button></p>
+      </div>
+    </section>
+<header class="top">
+      <a class="brand" href="../../es/"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+  <rect x="1" y="1" width="30" height="30" rx="8" fill="currentColor"/>
+  <path d="M7 18h5.2l1.6-4 2.7 7 1.7-4H25" fill="none" stroke="#fff7ef" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="23.5" cy="9" r="1.6" fill="#ffb089"/>
+</svg><span>ConvSpark</span></a>
+      <form class="search" role="search" action="../../es/" method="get">
+        <label class="sr-only" for="q">Buscar unidades y conversiones</label>
+        <input id="q" name="q" type="search" autocomplete="off" placeholder="Busca, por ejemplo cm a pulgadas" aria-autocomplete="list" aria-controls="search-results" aria-expanded="false" data-empty="Sin resultados.">
+        <ul id="search-results" class="search-results" role="listbox" hidden></ul>
+      </form>
+      <div class="theme">
+        <button type="button" class="theme-btn" id="theme-button" aria-haspopup="menu" aria-expanded="false" aria-controls="theme-menu" aria-label="Color theme: Auto" data-label-group="Color theme" data-label-auto="Auto" data-label-light="Light" data-label-dark="Dark">
+          <svg class="theme-icon theme-icon-auto" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 0 0 16z" fill="currentColor" stroke="none"/></svg>
+          <svg class="theme-icon theme-icon-light" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4 12H2M22 12h-2M5 5l1.5 1.5M17.5 17.5L19 19M19 5l-1.5 1.5M6.5 17.5L5 19"/></svg>
+          <svg class="theme-icon theme-icon-dark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 14.5A8.5 8.5 0 0 1 9.5 3 7 7 0 1 0 21 14.5z"/></svg>
+        </button>
+        <ul id="theme-menu" class="menu" role="menu" hidden>
+          <li role="none"><button type="button" role="menuitemradio" data-theme-choice="auto" aria-checked="true">Auto</button></li>
+          <li role="none"><button type="button" role="menuitemradio" data-theme-choice="light" aria-checked="false">Light</button></li>
+          <li role="none"><button type="button" role="menuitemradio" data-theme-choice="dark" aria-checked="false">Dark</button></li>
+        </ul>
+      </div>
+      <nav class="lang" aria-label="Idioma">
+        <button type="button" class="lang-btn" data-lang-button aria-expanded="false" aria-controls="lang-menu">
+          <img class="flag" src="../../assets/flags/es.svg?v=4a3795193a" alt="" width="20" height="14">
+          <span>Español</span>
+        </button>
+        <ul id="lang-menu" class="menu" hidden><li><a href="../../en/contact/" hreflang="en" lang="en" data-lang="en"><img class="flag" src="../../assets/flags/en.svg?v=4a3795193a" alt="" width="20" height="14">English</a></li><li><a href="../../en/contact/" hreflang="en-GB" lang="en-GB" data-lang="en-GB"><img class="flag" src="../../assets/flags/en-GB.svg?v=4a3795193a" alt="" width="20" height="14">English (UK)</a></li><li><a href="../../es/contacto/" hreflang="es" lang="es" data-lang="es" aria-current="page"><img class="flag" src="../../assets/flags/es.svg?v=4a3795193a" alt="" width="20" height="14">Español</a></li><li><a href="../../zh/lianxi/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh"><img class="flag" src="../../assets/flags/zh.svg?v=4a3795193a" alt="" width="20" height="14">中文</a></li><li><a href="../../sv/kontakt/" hreflang="sv" lang="sv" data-lang="sv"><img class="flag" src="../../assets/flags/sv.svg?v=4a3795193a" alt="" width="20" height="14">Svenska</a></li><li><a href="../../no/kontakt/" hreflang="nb" lang="nb" data-lang="no"><img class="flag" src="../../assets/flags/no.svg?v=4a3795193a" alt="" width="20" height="14">Norsk</a></li><li><a href="../../en/contact/" hreflang="da" lang="da" data-lang="da"><img class="flag" src="../../assets/flags/da.svg?v=4a3795193a" alt="" width="20" height="14">Dansk</a></li><li><a href="../../en/contact/" hreflang="cs" lang="cs" data-lang="cs"><img class="flag" src="../../assets/flags/cs.svg?v=4a3795193a" alt="" width="20" height="14">Čeština</a></li><li><a href="../../en/contact/" hreflang="de" lang="de" data-lang="de"><img class="flag" src="../../assets/flags/de.svg?v=4a3795193a" alt="" width="20" height="14">Deutsch</a></li><li><a href="../../en/contact/" hreflang="et" lang="et" data-lang="et"><img class="flag" src="../../assets/flags/et.svg?v=4a3795193a" alt="" width="20" height="14">Eesti</a></li><li><a href="../../en/contact/" hreflang="fr" lang="fr" data-lang="fr"><img class="flag" src="../../assets/flags/fr.svg?v=4a3795193a" alt="" width="20" height="14">Français</a></li><li><a href="../../en/contact/" hreflang="ha" lang="ha" data-lang="ha"><img class="flag" src="../../assets/flags/ha.svg?v=4a3795193a" alt="" width="20" height="14">Hausa</a></li><li><a href="../../en/contact/" hreflang="id" lang="id" data-lang="id"><img class="flag" src="../../assets/flags/id.svg?v=4a3795193a" alt="" width="20" height="14">Indonesia</a></li><li><a href="../../en/contact/" hreflang="it" lang="it" data-lang="it"><img class="flag" src="../../assets/flags/it.svg?v=4a3795193a" alt="" width="20" height="14">Italiano</a></li><li><a href="../../en/contact/" hreflang="sw" lang="sw" data-lang="sw"><img class="flag" src="../../assets/flags/sw.svg?v=4a3795193a" alt="" width="20" height="14">Kiswahili</a></li><li><a href="../../en/contact/" hreflang="lv" lang="lv" data-lang="lv"><img class="flag" src="../../assets/flags/lv.svg?v=4a3795193a" alt="" width="20" height="14">Latviešu</a></li><li><a href="../../en/contact/" hreflang="lt" lang="lt" data-lang="lt"><img class="flag" src="../../assets/flags/lt.svg?v=4a3795193a" alt="" width="20" height="14">Lietuvių</a></li><li><a href="../../en/contact/" hreflang="hu" lang="hu" data-lang="hu"><img class="flag" src="../../assets/flags/hu.svg?v=4a3795193a" alt="" width="20" height="14">Magyar</a></li><li><a href="../../en/contact/" hreflang="pcm" lang="pcm" data-lang="pcm"><img class="flag" src="../../assets/flags/pcm.svg?v=4a3795193a" alt="" width="20" height="14">Naijá</a></li><li><a href="../../en/contact/" hreflang="pl" lang="pl" data-lang="pl"><img class="flag" src="../../assets/flags/pl.svg?v=4a3795193a" alt="" width="20" height="14">Polski</a></li><li><a href="../../en/contact/" hreflang="pt" lang="pt" data-lang="pt"><img class="flag" src="../../assets/flags/pt.svg?v=4a3795193a" alt="" width="20" height="14">Português</a></li><li><a href="../../en/contact/" hreflang="fi" lang="fi" data-lang="fi"><img class="flag" src="../../assets/flags/fi.svg?v=4a3795193a" alt="" width="20" height="14">Suomi</a></li><li><a href="../../en/contact/" hreflang="tl" lang="tl" data-lang="tl"><img class="flag" src="../../assets/flags/tl.svg?v=4a3795193a" alt="" width="20" height="14">Tagalog</a></li><li><a href="../../en/contact/" hreflang="vi" lang="vi" data-lang="vi"><img class="flag" src="../../assets/flags/vi.svg?v=4a3795193a" alt="" width="20" height="14">Tiếng Việt</a></li><li><a href="../../en/contact/" hreflang="tr" lang="tr" data-lang="tr"><img class="flag" src="../../assets/flags/tr.svg?v=4a3795193a" alt="" width="20" height="14">Türkçe</a></li><li><a href="../../en/contact/" hreflang="ru" lang="ru" data-lang="ru"><img class="flag" src="../../assets/flags/ru.svg?v=4a3795193a" alt="" width="20" height="14">Русский</a></li><li><a href="../../en/contact/" hreflang="uk" lang="uk" data-lang="uk"><img class="flag" src="../../assets/flags/uk.svg?v=4a3795193a" alt="" width="20" height="14">Українська</a></li><li><a href="../../en/contact/" hreflang="ur" lang="ur" data-lang="ur"><img class="flag" src="../../assets/flags/ur.svg?v=4a3795193a" alt="" width="20" height="14">اردو</a></li><li><a href="../../en/contact/" hreflang="ar" lang="ar" data-lang="ar"><img class="flag" src="../../assets/flags/ar.svg?v=4a3795193a" alt="" width="20" height="14">العربية</a></li><li><a href="../../en/contact/" hreflang="pnb" lang="pnb" data-lang="pnb"><img class="flag" src="../../assets/flags/pnb.svg?v=4a3795193a" alt="" width="20" height="14">پنجابی</a></li><li><a href="../../en/contact/" hreflang="fa" lang="fa" data-lang="fa"><img class="flag" src="../../assets/flags/fa.svg?v=4a3795193a" alt="" width="20" height="14">فارسی</a></li><li><a href="../../en/contact/" hreflang="mr" lang="mr" data-lang="mr"><img class="flag" src="../../assets/flags/mr.svg?v=4a3795193a" alt="" width="20" height="14">मराठी</a></li><li><a href="../../hi/sampark/" hreflang="hi" lang="hi" data-lang="hi"><img class="flag" src="../../assets/flags/hi.svg?v=4a3795193a" alt="" width="20" height="14">हिन्दी</a></li><li><a href="../../en/contact/" hreflang="bn" lang="bn" data-lang="bn"><img class="flag" src="../../assets/flags/bn.svg?v=4a3795193a" alt="" width="20" height="14">বাংলা</a></li><li><a href="../../en/contact/" hreflang="ta" lang="ta" data-lang="ta"><img class="flag" src="../../assets/flags/ta.svg?v=4a3795193a" alt="" width="20" height="14">தமிழ்</a></li><li><a href="../../en/contact/" hreflang="te" lang="te" data-lang="te"><img class="flag" src="../../assets/flags/te.svg?v=4a3795193a" alt="" width="20" height="14">తెలుగు</a></li><li><a href="../../en/contact/" hreflang="th" lang="th" data-lang="th"><img class="flag" src="../../assets/flags/th.svg?v=4a3795193a" alt="" width="20" height="14">ไทย</a></li><li><a href="../../en/contact/" hreflang="ko" lang="ko" data-lang="ko"><img class="flag" src="../../assets/flags/ko.svg?v=4a3795193a" alt="" width="20" height="14">한국어</a></li><li><a href="../../en/contact/" hreflang="ja" lang="ja" data-lang="ja"><img class="flag" src="../../assets/flags/ja.svg?v=4a3795193a" alt="" width="20" height="14">日本語</a></li></ul>
+      </nav>
+      <nav class="site-nav" aria-label="ConvSpark"><a href="../../es/acerca/">Acerca de</a><a href="../../es/contacto/" aria-current="page">Contacto</a><a href="../../es/privacidad/">Privacidad</a></nav>
+    </header>
+<main id="content">
+<nav class="crumbs" aria-label="Miga de pan"><ol><li><a href="../../es/">Inicio</a></li><li aria-current="page">Contacto</li></ol></nav>
+      <article class="policy"><h1>Contacto</h1><p>ConvSpark es un conversor de unidades en convspark.com. No hay cuenta, ni cola de soporte, ni formulario en esta página.</p><p>Las preguntas sobre el sitio y sobre datos personales van a <a href="mailto:privacy@convspark.com">privacy@convspark.com</a>. Es la única dirección aquí.</p><p>Qué se guarda en el navegador, y cómo se describen los anuncios y el análisis, está en Privacidad. Cómo funciona la conversión está en Acerca de.</p></article>
+</main>
+<footer class="footer">
+      <nav aria-label="ConvSpark">
+        <a href="../../es/acerca/">Acerca de</a><a href="../../es/contacto/" aria-current="page">Contacto</a><a href="../../es/privacidad/">Privacidad</a>
+        <a href="mailto:privacy@convspark.com">privacy@convspark.com</a>
+        <a id="report-problem" href="mailto:error@convspark.com" data-subject="Aviso de error convspark: " data-prompt="Describe el problema. Qué ocurrió y qué esperabas?">Informar de un problema</a>
+        <button type="button" class="text-link" id="cookie-settings">Ajustes de cookies</button>
+      </nav>
+      <p>ConvSpark funciona por completo en tu navegador.</p>
+    </footer>
+</div>
+<script src="../../assets/config.js?v=4a3795193a"></script>
+<script src="../../assets/consent.js?v=4a3795193a"></script>
+<script src="../../assets/suggest.js?v=4a3795193a"></script>
+<script type="module" src="../../assets/app.js?v=4a3795193a"></script>
+</body>
+</html>

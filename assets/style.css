@@ -167,6 +167,26 @@ html.consent-known #consent { display: none; }
 .search { position: relative; flex: 1 1 100%; min-width: 0; max-width: 100%; }
 .top { max-width: 100%; }
 .lang, .theme { position: relative; }
+.site-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.15rem 1.15rem;
+  flex: 1 1 100%;
+}
+.site-nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--ink);
+  font-weight: 600;
+  text-decoration: none;
+}
+.site-nav a[aria-current="page"] {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 0.16em;
+}
 .theme-btn {
   width: 44px;
   padding: 0;

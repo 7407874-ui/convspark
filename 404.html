@@ -31,7 +31,7 @@
   var index = path.indexOf(marker);
   var root = index !== -1 ? path.slice(0, index + marker.length) : "/";
   document.write('<link rel="icon" href="' + root + 'assets/favicon.svg">');
-  document.write('<link rel="stylesheet" href="' + root + 'assets/style.css?v=a2377dbe1c">');
+  document.write('<link rel="stylesheet" href="' + root + 'assets/style.css?v=4a3795193a">');
   window.__ROOT = root;
 })();
 </script>
@@ -42,7 +42,12 @@
   <p>That page does not exist. Choose a language to continue.</p>
   <ul class="lang-list" id="missing-langs"></ul>
   <footer class="footer">
-    <p><a id="report-problem" href="mailto:error@convspark.com" data-subject="Problem report convspark: " data-prompt="Please describe the problem. What happened, and what did you expect?">Report a problem</a></p>
+    <nav aria-label="ConvSpark">
+      <a href="https://convspark.com/en/about/">About</a>
+      <a href="https://convspark.com/en/contact/">Contact</a>
+      <a href="https://convspark.com/en/privacy/">Privacy</a>
+      <a id="report-problem" href="mailto:error@convspark.com" data-subject="Problem report convspark: " data-prompt="Please describe the problem. What happened, and what did you expect?">Report a problem</a>
+    </nav>
   </footer>
   <script>
   (function () {

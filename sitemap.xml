@@ -31,6 +31,16 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/about/"/>
   </url>
   <url>
+    <loc>https://convspark.com/en/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/contact/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://convspark.com/es/contacto/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://convspark.com/no/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://convspark.com/zh/lianxi/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://convspark.com/hi/sampark/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/contact/"/>
+  </url>
+  <url>
     <loc>https://convspark.com/en/privacy/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/privacy/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://convspark.com/es/privacidad/"/>
@@ -219,6 +229,16 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://convspark.com/hi/hamare-bare/"/>
     <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/om/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/about/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/es/contacto/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/contact/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://convspark.com/es/contacto/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://convspark.com/no/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://convspark.com/zh/lianxi/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://convspark.com/hi/sampark/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/contact/"/>
   </url>
   <url>
     <loc>https://convspark.com/es/privacidad/</loc>
@@ -411,6 +431,16 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/about/"/>
   </url>
   <url>
+    <loc>https://convspark.com/no/kontakt/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/contact/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://convspark.com/es/contacto/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://convspark.com/no/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://convspark.com/zh/lianxi/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://convspark.com/hi/sampark/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/contact/"/>
+  </url>
+  <url>
     <loc>https://convspark.com/no/personvern/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/privacy/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://convspark.com/es/privacidad/"/>
@@ -599,6 +629,16 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://convspark.com/hi/hamare-bare/"/>
     <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/om/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/about/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/zh/lianxi/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/contact/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://convspark.com/es/contacto/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://convspark.com/no/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://convspark.com/zh/lianxi/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://convspark.com/hi/sampark/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/contact/"/>
   </url>
   <url>
     <loc>https://convspark.com/zh/yinsi/</loc>
@@ -791,6 +831,16 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/about/"/>
   </url>
   <url>
+    <loc>https://convspark.com/hi/sampark/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/contact/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://convspark.com/es/contacto/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://convspark.com/no/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://convspark.com/zh/lianxi/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://convspark.com/hi/sampark/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/contact/"/>
+  </url>
+  <url>
     <loc>https://convspark.com/hi/gopniyata/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/privacy/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://convspark.com/es/privacidad/"/>
@@ -979,6 +1029,16 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://convspark.com/hi/hamare-bare/"/>
     <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/om/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/about/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/kontakt/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/contact/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://convspark.com/es/contacto/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://convspark.com/no/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://convspark.com/zh/lianxi/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://convspark.com/hi/sampark/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/contact/"/>
   </url>
   <url>
     <loc>https://convspark.com/sv/integritet/</loc>
