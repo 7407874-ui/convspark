@@ -267,9 +267,12 @@ function answerLine(fromId, toId, lang) {
 }
 function directAnswerHtml(fromId, toId, lang) {
   if (lang !== "sv" && lang !== "en") return "";
-  const kicker = lang === "sv" ? "Direktsvar" : "Direct answer";
   const formula = describeConversion(UNIT_BY_ID[fromId], UNIT_BY_ID[toId], UI[lang].html);
-  return `<p class="direct-answer"><span class="kicker">${esc(kicker)}</span> <strong>${esc(answerLine(fromId, toId, lang))}</strong> <span>${esc(formula)}</span></p>`;
+  return `<p class="direct-answer"><strong>${esc(answerLine(fromId, toId, lang))}</strong><span class="answer-formula">${esc(formula)}</span></p>`;
+}
+function liveFormula(formula, lang) {
+  if (lang === "sv" || lang === "en") return "";
+  return `<p id="formula" class="formula">${esc(formula)}</p>`;
 }
 function sourceLinksHtml(lang) {
   const bipm = "https://www.bipm.org/en/publications/si-brochure";
@@ -300,9 +303,8 @@ function homeFacts(lang, fromPath) {
     const pair = PAIRS.find((item) => item.from === from && item.to === to);
     const text = answerLine(from, to, lang).replace(/\.$/, "");
     return `<a href="${esc(rel(fromPath, `${lang}/${pairSlug(pair, lang)}/`))}">${esc(text)}</a>`;
-  }).join(" · ");
-  const kicker = lang === "sv" ? "Direktsvar" : "Direct answer";
-  return `<p class="direct-answer"><span class="kicker">${esc(kicker)}</span> ${bits}</p>`;
+  }).join("");
+  return `<p class="direct-answer direct-answer-links">${bits}</p>`;
 }
 function webPageLd(path, lang) {
   return {
@@ -749,8 +751,7 @@ for (const lang of LANGS) {
         return `<a href="${esc(rel(gPath, pairPath))}">${esc(pairTitle(link, lang))}</a>`;
       }).join("");
       const relatedLabel = lang === "sv" ? "Räkna om på ConvSpark" : "Convert it on ConvSpark";
-      const kicker = lang === "sv" ? "Direktsvar" : "Direct answer";
-      const lines = guide.links.slice(0, 3).map((link) => answerLine(link.from, link.to, lang)).join(" ");
+      const lines = guide.links.slice(0, 3).map((link) => `<strong>${esc(answerLine(link.from, link.to, lang))}</strong>`).join("");
       const faqs = guide[lang].faqs || [];
       const faqTitle = lang === "sv" ? "Vanliga frågor" : "Common questions";
       const faqHtml = faqs.map((item) => `<article><h3>${esc(item.q)}</h3><p>${esc(item.a)}</p></article>`).join("");
@@ -776,7 +777,7 @@ for (const lang of LANGS) {
           { label: guide[lang].title, path: gPath }
         ])}
           <article class="guide"><h1>${esc(guide[lang].title)}</h1>
-          <p class="direct-answer"><span class="kicker">${esc(kicker)}</span> <strong>${esc(lines)}</strong></p>
+          <p class="direct-answer">${lines}</p>
           <p class="pills">${related}</p>
           ${guide[lang].blocks.map(blockHtml).join("")}
           ${sourcesHtml(guidePair?.category, lang)}
@@ -803,7 +804,7 @@ for (const lang of LANGS) {
         <p class="lead">${esc(row.blurb)}</p>
         <noscript><p>${esc(ui.noscript)}</p></noscript>
         ${converterHtml(category.id, fallback.from, fallback.to, lang)}
-        <p id="formula" class="formula">${esc(describeConversion(UNIT_BY_ID[fallback.from], UNIT_BY_ID[fallback.to], ui.html))}</p>
+        ${liveFormula(describeConversion(UNIT_BY_ID[fallback.from], UNIT_BY_ID[fallback.to], ui.html), lang)}
         ${ad(ui.adLabel, "mid", "ad-mid")}
         ${copyHtml(lang, category.id)}
         ${tableHtml(fallback.from, fallback.to, lang, ui)}${optional(sourcesHtml(category.id, lang))}${optional(updatedHtml(lang))}
@@ -860,7 +861,7 @@ for (const pair of PAIRS) {
         <p>${esc(lead)}</p>
         <noscript><p>${esc(ui.noscript)}</p></noscript>
         ${converterHtml(pair.category, pair.from, pair.to, lang)}
-        <p id="formula" class="formula">${esc(map.formula)}</p>
+        ${liveFormula(map.formula, lang)}
         ${ad(ui.adLabel, "mid", "ad-mid")}
         ${story}
         ${tableHtml(pair.from, pair.to, lang, ui)}${optional(sourcesHtml(pair.category, lang))}${optional(updatedHtml(lang))}
