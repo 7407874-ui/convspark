@@ -309,7 +309,10 @@ function homeFacts(lang, fromPath) {
   const picks = [["in", "cm"], ["lb", "kg"], ["C", "F"]];
   const bits = picks.map(([from, to]) => {
     const pair = PAIRS.find((item) => item.from === from && item.to === to);
-    return `<a href="${esc(rel(fromPath, `${lang}/${pairSlug(pair, lang)}/`))}">${answerHtml(from, to, lang, { endPeriod: false })}</a>`;
+    const text = from === "lb" && to === "kg"
+      ? esc(`1 ${UNIT_BY_ID.lb.name[lang]} = ${formatNumber(convert(1, UNIT_BY_ID.lb, UNIT_BY_ID.g), UI[lang].html, "sig", 8)} ${lang === "sv" ? "gram" : "grams"}`)
+      : answerHtml(from, to, lang, { endPeriod: false });
+    return `<a href="${esc(rel(fromPath, `${lang}/${pairSlug(pair, lang)}/`))}">${text}</a>`;
   }).join("");
   return `<p class="direct-answer direct-answer-links">${bits}</p>`;
 }
