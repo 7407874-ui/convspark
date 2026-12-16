@@ -484,6 +484,10 @@ caption { text-align: start; font-weight: 650; margin-bottom: 0.4rem; }
 @media (min-width: 960px) {
   .layout { grid-template-columns: minmax(0, 1fr) 300px; align-items: start; }
   .cards { grid-template-columns: repeat(4, 1fr); }
+  /* Startsida: rutan ligger i main före .layout, som reserverar en tom sidokolumn. */
+  main > .direct-answer:has(+ .layout) {
+    width: calc(100% - 300px - 1.25rem);
+  }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
