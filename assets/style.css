@@ -295,6 +295,25 @@ label { font-size: 0.92rem; color: var(--muted); }
 .field { display: grid; gap: 0.25rem; flex: 1 1 12rem; }
 
 .lead { color: var(--muted); font-size: 1.08rem; max-width: 40rem; }
+.direct-answer {
+  margin: 0 0 1rem;
+  padding: 0.75rem 1rem;
+  background: var(--surface);
+  border-inline-start: 4px solid var(--accent);
+  border-radius: 12px;
+  font-size: 1.15rem;
+  line-height: 1.35;
+}
+.direct-answer .kicker {
+  display: block;
+  margin-bottom: 0.2rem;
+  color: var(--muted);
+  font-size: 0.72rem;
+  font-weight: 650;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.sources, .updated { color: var(--muted); font-size: 0.95rem; }
 .cards {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -356,6 +375,7 @@ label { font-size: 0.92rem; color: var(--muted); }
   font-family: Palatino, Georgia, serif;
   font-size: clamp(1.45rem, 3vw, 2.15rem);
   line-height: 1.25;
+  min-height: 1.25em;
   margin: 0.9rem 0;
   overflow-wrap: anywhere;
 }

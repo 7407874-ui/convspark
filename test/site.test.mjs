@@ -193,4 +193,35 @@ test("hreflang, canonical and sitemap stay consistent", () => {
   assert.equal(readFileSync(join(root, "en", "cm-to-inches", "index.html"), "utf8").includes("ad-side"), false);
   assert.equal(readFileSync(join(root, "en", "cm-to-inches", "index.html"), "utf8").includes("ad-top"), false);
   assert.match(readFileSync(join(root, "en-GB", "litres-to-gallons", "index.html"), "utf8"), /litre/);
+  const svInch = readFileSync(join(root, "sv", "tum-till-cm", "index.html"), "utf8");
+  const enInch = readFileSync(join(root, "en", "inches-to-cm", "index.html"), "utf8");
+  const deInch = readFileSync(join(root, "de", "zoll-in-cm", "index.html"), "utf8");
+  assert.match(svInch, /class="direct-answer"/);
+  assert.match(enInch, /class="direct-answer"/);
+  assert.equal(deInch.includes("direct-answer"), false);
+  assert.match(svInch, /datetime="2026-12-16"/);
+  assert.match(svInch, /bipm\.org\/en\/publications\/si-brochure/);
+  assert.match(enInch, /nist\.gov\/pml\/special-publication-811/);
+  assert.equal(deInch.includes("2026-12-16"), false);
+  for (const file of ["sv/tum-till-cm/index.html", "en/inches-to-cm/index.html", "sv/guider/tum-till-centimeter/index.html", "en/guides/inch-to-cm/index.html", "sv/guider/millimeter-till-tum/index.html"]) {
+    const html = readFileSync(join(root, file), "utf8");
+    const raw = html.match(/<script type="application\/ld\+json">([^<]+)<\/script>/)[1];
+    const data = JSON.parse(raw);
+    const types = data["@graph"].map((node) => node["@type"]);
+    assert.ok(types.includes("BreadcrumbList"), file);
+    assert.ok(types.includes("FAQPage"), file);
+    assert.ok(types.includes("WebPage"), file);
+    const page = data["@graph"].find((node) => node["@type"] === "WebPage");
+    assert.equal(page.dateModified, "2026-12-16", file);
+    const faq = data["@graph"].find((node) => node["@type"] === "FAQPage");
+    for (const question of faq.mainEntity) {
+      assert.equal(html.includes(question.name), true, `${file} ${question.name}`);
+      assert.equal(html.includes(question.acceptedAnswer.text), true, `${file} ${question.acceptedAnswer.text}`);
+    }
+    assert.equal(html.includes("HowTo"), false, file);
+  }
+  assert.match(readFileSync(join(root, "sv", "om", "index.html"), "utf8"), /BIPM/);
+  assert.equal(readFileSync(join(root, "sv", "om", "index.html"), "utf8").includes("Fredrik"), false);
+  assert.match(readFileSync(join(root, "sv", "search.json"), "utf8"), /millimeter-till-tum/);
+  assert.equal(readFileSync(join(root, "de", "search.json"), "utf8").includes("\"k\":\"guide\""), false);
 });

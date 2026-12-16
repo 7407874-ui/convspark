@@ -22,6 +22,8 @@ const PAGE_COPY_BASE = {
     "Längd, massa och volym använder definierade samband. En tum är exakt 2,54 cm, en fot är 0,3048 m och en engelsk mil är 1,609344 km. Ett avoirdupois-pund är 0,45359237 kg. En amerikansk gallon är 3,785411784 liter och en brittisk gallon är 4,54609 liter. Temperatur följer de vanliga skalorna: Fahrenheit har 32 vid fryspunkten och 212 vid kokpunkten, kelvin ligger 273,15 över Celsius.",
     "Data har två räknesätt. kB, MB och GB på den här sajten är potenser av 1 000. KiB, MiB och GiB är potenser av 1 024. Metrisk hästkraft är 735,49875 watt. Mekanisk hästkraft är 745,6998715822702 watt. Ett år, där det används, är 365,25 dygn. Bränsle är omvänt: högre mpg är lägre liter per 100 km.",
     "Sajten omvandlar inte valuta, tidszoner eller skattesatser. Den skiljer på massa och kraft, på fluid ounce och vikt-uns, och på amerikansk och brittisk gallon när enheterna faktiskt skiljer sig. Avrundningen på skärmen är till för läsning. Om du ska såga, dosera eller deklarera, behåll fler siffror än det första talet som syns.",
+    "SI-enheterna följer SI-broschyren som BIPM ger ut. Tum, pund och acre följer yard- och pundöverenskommelsen från 1959, samma omräkningar som NIST SP 811 tar upp. När två definitioner finns, som gallon och cup, är de egna enheter.",
+    "Svenska och engelska sidor gicks igenom 16 december 2026. Datumet står på omvandlarna och guiderna. Räkningen ändras inte mellan besök: samma faktor, i webbläsaren.",
     "Vad som sparas lokalt, och när analys får laddas, står på sidan Integritet. Adressen till sajten står på sidan Kontakt."
   ],
   "en:about": [
@@ -29,6 +31,8 @@ const PAGE_COPY_BASE = {
     "Length, mass and volume use defined relationships. An inch is exactly 2.54 cm, a foot is 0.3048 m and a statute mile is 1.609344 km. An avoirdupois pound is 0.45359237 kg. A US gallon is 3.785411784 litres and an imperial gallon is 4.54609 litres. Temperature follows the usual scales: Fahrenheit has 32 at freezing and 212 at boiling, and kelvin sits 273.15 above Celsius.",
     "Data has two counting systems. kB, MB and GB on this site are powers of 1,000. KiB, MiB and GiB are powers of 1,024. Metric horsepower is 735.49875 watts. Mechanical horsepower is 745.6998715822702 watts. A year, where it is used, is 365.25 days. Fuel runs backwards: a higher mpg is a lower litres per 100 km.",
     "The site does not convert currency, time zones or tax rates. It keeps mass apart from force, fluid ounces apart from weight ounces, and the US gallon apart from the imperial gallon where the units really differ. The rounding on screen is there so the number can be read. If you are cutting, dosing or filing a figure, keep more digits than the first one you see.",
+    "SI units follow the SI Brochure published by the BIPM. The inch, the pound and the acre follow the 1959 international yard and pound agreement, the conversions NIST SP 811 tabulates. Where two definitions exist, such as the gallon and the cup, each one is its own unit.",
+    "The Swedish and English pages were reviewed on 16 December 2026. That date is printed on the converters and the guides. The arithmetic does not change between visits: the same factor, in the browser.",
     "What is stored locally, and when analytics may load, is on the Privacy page. The address for the site is on the Contact page."
   ],
   "sv:length": [

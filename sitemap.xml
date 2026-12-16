@@ -165,6 +165,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/guides/gb-to-gib/"/>
   </url>
   <url>
+    <loc>https://convspark.com/en/guides/millimetre-to-inch/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/guides/millimetre-to-inch/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/guider/millimeter-till-tum/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/guides/millimetre-to-inch/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/guides/acre-to-hectare/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/guides/acre-to-hectare/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/guider/acre-till-hektar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/guides/acre-to-hectare/"/>
+  </url>
+  <url>
     <loc>https://convspark.com/en/length/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/length/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://convspark.com/es/longitud/"/>
@@ -1277,6 +1289,18 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/guides/gb-to-gib/"/>
     <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/guider/gb-till-gib/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/guides/gb-to-gib/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/guider/millimeter-till-tum/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/guides/millimetre-to-inch/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/guider/millimeter-till-tum/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/guides/millimetre-to-inch/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/guider/acre-till-hektar/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/guides/acre-to-hectare/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/guider/acre-till-hektar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/guides/acre-to-hectare/"/>
   </url>
   <url>
     <loc>https://convspark.com/sv/langd/</loc>
