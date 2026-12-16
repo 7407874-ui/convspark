@@ -11,6 +11,7 @@ import { PAGE_COPY } from "../src/pages.mjs";
 import { PRIVACY, PRIVACY_LANGS } from "../src/privacy.mjs";
 import { CONTACT, CONTACT_LABEL, CONTACT_LANGS } from "../src/contact.mjs";
 import { GUIDES } from "../src/guides.mjs";
+import { SOURCES } from "../src/sources.mjs";
 import { SWITCH_LANGS } from "../src/switch-order.mjs";
 
 const LANGS = ACTIVE_LANGS;
@@ -253,6 +254,80 @@ function guideLinkHtml(path, lang, from, to) {
   const label = lang === "sv" ? "Längre guide" : "Longer guide";
   return `<p><a href="${esc(rel(path, guidePath(lang, guide)))}">${esc(label)}: ${esc(guide[lang].title)}</a></p>`;
 }
+function answerLine(fromId, toId, lang) {
+  const ui = UI[lang];
+  const from = UNIT_BY_ID[fromId];
+  const to = UNIT_BY_ID[toId];
+  const anchors = { C: [0, 100], F: [32, 212], K: [0, 273.15] };
+  const fmt = (value) => formatNumber(value, ui.html, "sig", 8);
+  if (from.type === "affine" && anchors[from.id]) {
+    return `${anchors[from.id].map((sample) => `${fmt(sample)} ${from.name[lang]} = ${fmt(convert(sample, from, to))} ${to.name[lang]}`).join(". ")}.`;
+  }
+  return `1 ${from.name[lang]} = ${fmt(convert(1, from, to))} ${to.name[lang]}.`;
+}
+function directAnswerHtml(fromId, toId, lang) {
+  if (lang !== "sv" && lang !== "en") return "";
+  const kicker = lang === "sv" ? "Direktsvar" : "Direct answer";
+  const formula = describeConversion(UNIT_BY_ID[fromId], UNIT_BY_ID[toId], UI[lang].html);
+  return `<p class="direct-answer"><span class="kicker">${esc(kicker)}</span> <strong>${esc(answerLine(fromId, toId, lang))}</strong> <span>${esc(formula)}</span></p>`;
+}
+function sourceLinksHtml(lang) {
+  const bipm = "https://www.bipm.org/en/publications/si-brochure";
+  const nist = "https://www.nist.gov/pml/special-publication-811";
+  const brochure = lang === "sv" ? "SI-broschyren (BIPM)" : "SI Brochure (BIPM)";
+  return `<a href="${bipm}">${esc(brochure)}</a>. <a href="${nist}">NIST SP 811</a>.`;
+}
+function sourcesHtml(categoryId, lang) {
+  if (lang !== "sv" && lang !== "en") return "";
+  const text = SOURCES[lang]?.[categoryId];
+  if (!text) return "";
+  const label = lang === "sv" ? "Källor" : "Sources";
+  return `<p class="sources"><strong>${esc(label)}.</strong> ${esc(text)} ${sourceLinksHtml(lang)}</p>`;
+}
+function updatedHtml(lang) {
+  if (lang !== "sv" && lang !== "en") return "";
+  const label = lang === "sv" ? "Senast uppdaterad" : "Last updated";
+  const shown = lang === "sv" ? "16 december 2026" : "16 December 2026";
+  return `<p class="updated"><time datetime="2026-12-16">${esc(label)} ${esc(shown)}</time></p>`;
+}
+function optional(html) {
+  return html ? `\n        ${html}` : "";
+}
+function homeFacts(lang, fromPath) {
+  if (lang !== "sv" && lang !== "en") return "";
+  const picks = [["in", "cm"], ["lb", "kg"], ["C", "F"]];
+  const bits = picks.map(([from, to]) => {
+    const pair = PAIRS.find((item) => item.from === from && item.to === to);
+    const text = answerLine(from, to, lang).replace(/\.$/, "");
+    return `<a href="${esc(rel(fromPath, `${lang}/${pairSlug(pair, lang)}/`))}">${esc(text)}</a>`;
+  }).join(" · ");
+  const kicker = lang === "sv" ? "Direktsvar" : "Direct answer";
+  return `<p class="direct-answer"><span class="kicker">${esc(kicker)}</span> ${bits}</p>`;
+}
+function webPageLd(path, lang) {
+  return {
+    "@type": "WebPage",
+    "@id": abs(path),
+    url: abs(path),
+    inLanguage: UI[lang].html,
+    dateModified: "2026-12-16",
+    isPartOf: { "@type": "WebSite", name: "ConvSpark", url: `${SITE}/` }
+  };
+}
+function faqLd(faqs) {
+  return {
+    "@type": "FAQPage",
+    mainEntity: faqs.map((item) => ({
+      "@type": "Question",
+      name: item.q,
+      acceptedAnswer: { "@type": "Answer", text: item.a }
+    }))
+  };
+}
+function reviewed(lang, nodes, path) {
+  if (lang === "sv" || lang === "en") nodes.push(webPageLd(path, lang));
+  return nodes;
+}
 function blockHtml(block) {
   if (block.type === "h2") return `<h2>${esc(block.text)}</h2>`;
   if (block.type === "p") return `<p>${esc(block.text)}</p>`;
@@ -490,6 +565,7 @@ hash.update(JSON.stringify(ARTICLES));
 hash.update(JSON.stringify(PAGE_COPY));
 hash.update(JSON.stringify(CONTACT));
 hash.update(JSON.stringify(GUIDES));
+hash.update(JSON.stringify(SOURCES));
 hash.update(sourceApp);
 version = hash.digest("hex").slice(0, 10);
 write("assets/app.js", sourceApp.replaceAll("__V__", version).replaceAll("__ACTIVE_LANGS__", JSON.stringify(LANGS)));
@@ -538,12 +614,12 @@ for (const lang of LANGS) {
     return `<a class="card" href="${esc(row.slug)}/"><span class="icon">${ICONS[category.id]}</span><strong>${esc(row.name)}</strong><span>${esc(row.blurb)}</span></a>`;
   }).join("");
   const popular = PAIRS.filter((pair) => pair.home).map((pair) => `<a href="${esc(pairSlug(pair, lang))}/">${esc(pairTitle(pair, lang))}</a>`).join("");
-  const main = `<h1>${esc(ui.homeH1)}</h1><p class="lead">${esc(ui.tagline)}</p>
+  const main = `<h1>${esc(ui.homeH1)}</h1><p class="lead">${esc(ui.tagline)}</p>${optional(homeFacts(lang, path))}
     <div class="layout"><div class="primary">
       ${ad(ui.adLabel, "mid", "ad-mid")}
       <section class="home-categories"><h2>${esc(ui.categoriesHeading)}</h2><div class="cards">${cards}</div></section>
       <section class="home-popular"><h2>${esc(ui.popularHeading)}</h2><div class="pills">${popular}</div></section>
-      ${copyHtml(lang, "home")}
+      ${copyHtml(lang, "home")}${optional(updatedHtml(lang))}
       ${ad(ui.adLabel, "bottom", "ad-bottom")}
     </div></div>`;
   renderPage({
@@ -554,7 +630,7 @@ for (const lang of LANGS) {
     description: ui.homeDescription,
     links: homeLinks,
     search: true,
-    jsonld: graph([websiteLd(path, lang), appLd(path, lang)]),
+    jsonld: graph(reviewed(lang, [websiteLd(path, lang), appLd(path, lang)], path)),
     main
   });
 
@@ -568,13 +644,13 @@ for (const lang of LANGS) {
     description: ui.aboutParas[0],
     links: aboutLinks,
     search: true,
-    jsonld: graph([breadcrumbLd([
+    jsonld: graph(reviewed(lang, [breadcrumbLd([
       { label: ui.homeName, path },
       { label: ui.aboutName, path: aboutPath }
-    ])]),
+    ])], aboutPath)),
     main: `${crumbs(aboutPath, ui, [{ label: ui.homeName, path }, { label: ui.aboutName, path: aboutPath }])}
       <h1>${esc(ui.aboutTitle)}</h1>
-      ${copyHtml(lang, "about") || ui.aboutParas.map((para) => `<p>${esc(para)}</p>`).join("")}`
+      ${copyHtml(lang, "about") || ui.aboutParas.map((para) => `<p>${esc(para)}</p>`).join("")}${lang === "sv" || lang === "en" ? optional(`<p class="sources">${sourceLinksHtml(lang)}</p><p class="pills"><a href="${esc(rel(aboutPath, guideListPath(lang)))}">${lang === "sv" ? "Guider" : "Guides"}</a><a href="${esc(rel(aboutPath, `${lang}/${pairSlug(PAIRS.find((item) => item.from === "in" && item.to === "cm"), lang)}/`))}">${esc(pairTitle(PAIRS.find((item) => item.from === "in" && item.to === "cm"), lang))}</a></p>${updatedHtml(lang)}`) : ""}`
   });
 
   if (CONTACT_LANGS.includes(lang)) {
@@ -651,14 +727,16 @@ for (const lang of LANGS) {
       description: listDescription,
       links: listLinks,
       search: true,
-      jsonld: graph([breadcrumbLd([
+      jsonld: graph(reviewed(lang, [breadcrumbLd([
         { label: ui.homeName, path },
         { label: listLabel, path: listPath }
-      ])]),
+      ])], listPath)),
       main: `${crumbs(listPath, ui, [{ label: ui.homeName, path }, { label: listLabel, path: listPath }])}
         <h1>${esc(listTitle)}</h1>
+        ${homeFacts(lang, listPath)}
         <p>${esc(intro)}</p>
-        <div class="cards">${cards}</div>`
+        <div class="cards">${cards}</div>
+        ${updatedHtml(lang)}`
     });
     for (const guide of GUIDES) {
       const gPath = guidePath(lang, guide);
@@ -671,6 +749,18 @@ for (const lang of LANGS) {
         return `<a href="${esc(rel(gPath, pairPath))}">${esc(pairTitle(link, lang))}</a>`;
       }).join("");
       const relatedLabel = lang === "sv" ? "Räkna om på ConvSpark" : "Convert it on ConvSpark";
+      const kicker = lang === "sv" ? "Direktsvar" : "Direct answer";
+      const lines = guide.links.slice(0, 3).map((link) => answerLine(link.from, link.to, lang)).join(" ");
+      const faqs = guide[lang].faqs || [];
+      const faqTitle = lang === "sv" ? "Vanliga frågor" : "Common questions";
+      const faqHtml = faqs.map((item) => `<article><h3>${esc(item.q)}</h3><p>${esc(item.a)}</p></article>`).join("");
+      const guidePair = PAIRS.find((item) => item.from === guide.links[0].from && item.to === guide.links[0].to);
+      const guideNodes = [breadcrumbLd([
+        { label: ui.homeName, path },
+        { label: listLabel, path: listPath },
+        { label: guide[lang].title, path: gPath }
+      ])];
+      if (faqs.length) guideNodes.push(faqLd(faqs));
       renderPage({
         file: `${gPath}index.html`,
         path: gPath,
@@ -679,18 +769,19 @@ for (const lang of LANGS) {
         description: guide[lang].description,
         links: gLinks,
         search: true,
-        jsonld: graph([breadcrumbLd([
-          { label: ui.homeName, path },
-          { label: listLabel, path: listPath },
-          { label: guide[lang].title, path: gPath }
-        ])]),
+        jsonld: graph(reviewed(lang, guideNodes, gPath)),
         main: `${crumbs(gPath, ui, [
           { label: ui.homeName, path },
           { label: listLabel, path: listPath },
           { label: guide[lang].title, path: gPath }
         ])}
           <article class="guide"><h1>${esc(guide[lang].title)}</h1>
+          <p class="direct-answer"><span class="kicker">${esc(kicker)}</span> <strong>${esc(lines)}</strong></p>
+          <p class="pills">${related}</p>
           ${guide[lang].blocks.map(blockHtml).join("")}
+          ${sourcesHtml(guidePair?.category, lang)}
+          ${updatedHtml(lang)}
+          <section class="faq" aria-labelledby="guide-faq-title"><h2 id="guide-faq-title">${esc(faqTitle)}</h2>${faqHtml}</section>
           <h2>${esc(relatedLabel)}</h2>
           <p class="pills">${related}</p>
           </article>`
@@ -708,14 +799,14 @@ for (const lang of LANGS) {
     const fallback = PAIRS.find((pair) => pair.category === category.id && pair.home) || PAIRS.find((pair) => pair.category === category.id);
     const main = `${crumbs(catPath, ui, [{ label: ui.homeName, path }, { label: row.name, path: catPath }])}
       <div class="layout"><div class="primary">
-        <h1>${esc(row.name)}</h1>
+        <h1>${esc(row.name)}</h1>${optional(directAnswerHtml(fallback.from, fallback.to, lang))}
         <p class="lead">${esc(row.blurb)}</p>
         <noscript><p>${esc(ui.noscript)}</p></noscript>
         ${converterHtml(category.id, fallback.from, fallback.to, lang)}
         <p id="formula" class="formula">${esc(describeConversion(UNIT_BY_ID[fallback.from], UNIT_BY_ID[fallback.to], ui.html))}</p>
         ${ad(ui.adLabel, "mid", "ad-mid")}
         ${copyHtml(lang, category.id)}
-        ${tableHtml(fallback.from, fallback.to, lang, ui)}
+        ${tableHtml(fallback.from, fallback.to, lang, ui)}${optional(sourcesHtml(category.id, lang))}${optional(updatedHtml(lang))}
         ${ad(ui.adLabel, "bottom", "ad-bottom")}
       </div><aside class="sidebar">${relatedHtml(category.id, lang, "")}</aside></div>`;
     renderPage({
@@ -726,10 +817,10 @@ for (const lang of LANGS) {
       description: fill(ui.metaCategory, { name: row.name }),
       links: catLinks,
       search: true,
-      jsonld: graph([
+      jsonld: graph(reviewed(lang, [
         breadcrumbLd([{ label: ui.homeName, path }, { label: row.name, path: catPath }]),
         appLd(catPath, lang)
-      ]),
+      ], catPath)),
       main
     });
   }
@@ -765,18 +856,18 @@ for (const pair of PAIRS) {
     const faqHtml = faqs.map((item) => `<article><h3>${esc(item.q)}</h3><p>${esc(item.a)}</p></article>`).join("");
     const main = `${crumbs(path, ui, [{ label: ui.homeName, path: home }, { label: category.name, path: catPath }, { label: title, path }])}
       <div class="layout"><div class="primary">
-        <h1>${esc(title)}</h1>
+        <h1>${esc(title)}</h1>${optional(directAnswerHtml(pair.from, pair.to, lang))}${optional(guideLinkHtml(path, lang, pair.from, pair.to))}
         <p>${esc(lead)}</p>
         <noscript><p>${esc(ui.noscript)}</p></noscript>
         ${converterHtml(pair.category, pair.from, pair.to, lang)}
         <p id="formula" class="formula">${esc(map.formula)}</p>
         ${ad(ui.adLabel, "mid", "ad-mid")}
         ${story}
-        ${tableHtml(pair.from, pair.to, lang, ui)}
+        ${tableHtml(pair.from, pair.to, lang, ui)}${optional(sourcesHtml(pair.category, lang))}${optional(updatedHtml(lang))}
         <section class="faq" aria-labelledby="faq-title"><h2 id="faq-title">${esc(ui.formulaHeading)}</h2>
           ${faqHtml}
         </section>
-        ${guideLinkHtml(path, lang, pair.from, pair.to)}
+        ${lang === "sv" || lang === "en" ? "" : guideLinkHtml(path, lang, pair.from, pair.to)}
         ${ad(ui.adLabel, "bottom", "ad-bottom")}
       </div><aside class="sidebar">${relatedHtml(pair.category, lang, slug)}</aside></div>`;
     renderPage({
@@ -787,21 +878,14 @@ for (const pair of PAIRS) {
       description: fill(ui.metaPair, map),
       links,
       search: true,
-      jsonld: graph([
+      jsonld: graph(reviewed(lang, [
         breadcrumbLd([
           { label: ui.homeName, path: home },
           { label: category.name, path: catPath },
           { label: title, path }
         ]),
-        {
-          "@type": "FAQPage",
-          mainEntity: faqs.map((item) => ({
-            "@type": "Question",
-            name: item.q,
-            acceptedAnswer: { "@type": "Answer", text: item.a }
-          }))
-        }
-      ]),
+        faqLd(faqs)
+      ], path)),
       main
     });
   }
@@ -833,6 +917,16 @@ for (const lang of LANGS) {
       s: `${pairSlug(pair, lang)}/`,
       k: "pair"
     });
+  }
+  if (lang === "sv" || lang === "en") {
+    for (const guide of GUIDES) {
+      items.push({
+        t: guide[lang].title,
+        q: `${guide[lang].title} ${guide[lang].description} ${guide[lang].slug}`,
+        s: `${guideFolder(lang)}/${guide[lang].slug}/`,
+        k: "guide"
+      });
+    }
   }
   for (const category of CATEGORIES) {
     for (const id of category.units) {

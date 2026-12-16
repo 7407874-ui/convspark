@@ -63,7 +63,7 @@ for (const name of assetNames) copyFile(join(root, "assets", name), join(out, "a
 for (const flag of ["sv.svg", "en.svg"]) copyFile(join(root, "assets", "flags", flag), join(out, "assets", "flags", flag));
 
 const files = walk(out);
-const zipPath = join(artifacts, "convspark-preview-static.zip");
+const zipPath = join(artifacts, process.env.PREVIEW_ZIP || "convspark-preview-static.zip");
 await new Promise((resolve, reject) => {
   const zip = spawn("zip", ["-qr", zipPath, "."], { cwd: out });
   zip.on("exit", (code) => code === 0 ? resolve() : reject(new Error(`zip ${code}`)));
@@ -122,7 +122,7 @@ export default {
 };
 `;
 
-const workerPath = join(artifacts, "convspark-preview-worker.js");
+const workerPath = join(artifacts, process.env.PREVIEW_WORKER || "convspark-preview-worker.js");
 writeFileSync(workerPath, worker);
 const raw = Buffer.byteLength(worker);
 const gz = gzipSync(worker).length;

@@ -54,6 +54,9 @@ function guideTexts() {
           paras.push(block.caption, ...block.headers, ...block.rows.flat());
         }
       }
+      if (doc.faqs) {
+        for (const item of doc.faqs) paras.push(item.q, item.a);
+      }
       pages.push({ id: `${lang}:guide:${guide.id}`, paras, words: words(paras.join(" ")).length });
     }
   }
