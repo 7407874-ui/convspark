@@ -254,21 +254,29 @@ function guideLinkHtml(path, lang, from, to) {
   const label = lang === "sv" ? "Längre guide" : "Longer guide";
   return `<p><a href="${esc(rel(path, guidePath(lang, guide)))}">${esc(label)}: ${esc(guide[lang].title)}</a></p>`;
 }
-function answerLine(fromId, toId, lang) {
+function answerParts(fromId, toId, lang) {
   const ui = UI[lang];
   const from = UNIT_BY_ID[fromId];
   const to = UNIT_BY_ID[toId];
   const anchors = { C: [0, 100], F: [32, 212], K: [0, 273.15] };
   const fmt = (value) => formatNumber(value, ui.html, "sig", 8);
   if (from.type === "affine" && anchors[from.id]) {
-    return `${anchors[from.id].map((sample) => `${fmt(sample)} ${from.name[lang]} = ${fmt(convert(sample, from, to))} ${to.name[lang]}`).join(". ")}.`;
+    return anchors[from.id].map((sample) => `${fmt(sample)} ${from.name[lang]} = ${fmt(convert(sample, from, to))} ${to.name[lang]}`);
   }
-  return `1 ${from.name[lang]} = ${fmt(convert(1, from, to))} ${to.name[lang]}.`;
+  return [`1 ${from.name[lang]} = ${fmt(convert(1, from, to))} ${to.name[lang]}`];
+}
+function answerHtml(fromId, toId, lang, { endPeriod = true } = {}) {
+  const from = UNIT_BY_ID[fromId];
+  const to = UNIT_BY_ID[toId];
+  const parts = answerParts(fromId, toId, lang);
+  const breakCelsius = (lang === "sv" || lang === "en") && from.id === "C" && to.id === "F" && parts.length > 1;
+  const body = parts.map((part) => esc(part)).join(breakCelsius ? ".<br>" : ". ");
+  return endPeriod ? `${body}.` : body;
 }
 function directAnswerHtml(fromId, toId, lang) {
   if (lang !== "sv" && lang !== "en") return "";
   const formula = describeConversion(UNIT_BY_ID[fromId], UNIT_BY_ID[toId], UI[lang].html);
-  return `<p class="direct-answer"><strong>${esc(answerLine(fromId, toId, lang))}</strong><span class="answer-formula">${esc(formula)}</span></p>`;
+  return `<p class="direct-answer"><strong>${answerHtml(fromId, toId, lang)}</strong><span class="answer-formula">${esc(formula)}</span></p>`;
 }
 function liveFormula(formula, lang) {
   if (lang === "sv" || lang === "en") return "";
@@ -301,8 +309,7 @@ function homeFacts(lang, fromPath) {
   const picks = [["in", "cm"], ["lb", "kg"], ["C", "F"]];
   const bits = picks.map(([from, to]) => {
     const pair = PAIRS.find((item) => item.from === from && item.to === to);
-    const text = answerLine(from, to, lang).replace(/\.$/, "");
-    return `<a href="${esc(rel(fromPath, `${lang}/${pairSlug(pair, lang)}/`))}">${esc(text)}</a>`;
+    return `<a href="${esc(rel(fromPath, `${lang}/${pairSlug(pair, lang)}/`))}">${answerHtml(from, to, lang, { endPeriod: false })}</a>`;
   }).join("");
   return `<p class="direct-answer direct-answer-links">${bits}</p>`;
 }
@@ -751,7 +758,7 @@ for (const lang of LANGS) {
         return `<a href="${esc(rel(gPath, pairPath))}">${esc(pairTitle(link, lang))}</a>`;
       }).join("");
       const relatedLabel = lang === "sv" ? "Räkna om på ConvSpark" : "Convert it on ConvSpark";
-      const lines = guide.links.slice(0, 3).map((link) => `<strong>${esc(answerLine(link.from, link.to, lang))}</strong>`).join("");
+      const lines = guide.links.slice(0, 3).map((link) => `<strong>${answerHtml(link.from, link.to, lang)}</strong>`).join("");
       const faqs = guide[lang].faqs || [];
       const faqTitle = lang === "sv" ? "Vanliga frågor" : "Common questions";
       const faqHtml = faqs.map((item) => `<article><h3>${esc(item.q)}</h3><p>${esc(item.a)}</p></article>`).join("");
