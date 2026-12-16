@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="sv" dir="ltr" data-lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta id="theme-color" name="theme-color" content="#f3efe6">
+<meta id="color-scheme" name="color-scheme" content="light dark">
+<script>
+(function () {
+  var mode = "auto";
+  try {
+    var stored = localStorage.getItem("convspark.theme");
+    if (stored === "light" || stored === "dark" || stored === "auto") mode = stored;
+  } catch (e) {}
+  var root = document.documentElement;
+  root.setAttribute("data-theme", mode);
+  var dark = mode === "dark" || (mode !== "light" && window.matchMedia("(prefers-color-scheme: dark)").matches);
+  root.style.colorScheme = dark ? "dark" : "light";
+  var theme = document.getElementById("theme-color");
+  if (theme) theme.setAttribute("content", dark ? "#141311" : "#f3efe6");
+  var scheme = document.getElementById("color-scheme");
+  if (scheme) scheme.setAttribute("content", mode === "auto" ? "light dark" : (dark ? "dark" : "light"));
+})();
+</script>
+<title>Hur mycket är en cup i dl? – ConvSpark</title>
+<meta name="description" content="En amerikansk cup är 2,365882 dl. En metrisk kopp är 2,5 dl. Så räknar du utan att blanda ihop dem.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://convspark.com/sv/guider/cup-till-dl/">
+<link rel="alternate" hreflang="en" href="https://convspark.com/en/guides/cup-to-dl/">
+<link rel="alternate" hreflang="sv" href="https://convspark.com/sv/guider/cup-till-dl/">
+<link rel="alternate" hreflang="x-default" href="https://convspark.com/en/guides/cup-to-dl/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ConvSpark">
+<meta property="og:title" content="Hur mycket är en cup i dl? – ConvSpark">
+<meta property="og:description" content="En amerikansk cup är 2,365882 dl. En metrisk kopp är 2,5 dl. Så räknar du utan att blanda ihop dem.">
+<meta property="og:url" content="https://convspark.com/sv/guider/cup-till-dl/">
+<meta property="og:locale" content="sv_SE">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Hur mycket är en cup i dl? – ConvSpark">
+<meta name="twitter:description" content="En amerikansk cup är 2,365882 dl. En metrisk kopp är 2,5 dl. Så räknar du utan att blanda ihop dem.">
+<link rel="icon" href="../../../assets/favicon.svg?v=98a14ce007" type="image/svg+xml">
+<link rel="manifest" href="../../../manifest.webmanifest">
+<link rel="stylesheet" href="../../../assets/style.css?v=98a14ce007">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5635643956039757" crossorigin="anonymous"></script>
+<script>try{if(localStorage.getItem("convspark.consent"))document.documentElement.classList.add("consent-known");}catch(e){}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Start","item":"https://convspark.com/sv/"},{"@type":"ListItem","position":2,"name":"Guider","item":"https://convspark.com/sv/guider/"},{"@type":"ListItem","position":3,"name":"Hur mycket är en cup i dl?","item":"https://convspark.com/sv/guider/cup-till-dl/"}]}]}</script>
+</head>
+<body data-lang="sv" data-root="../" data-search="../search.json">
+<a class="skip" href="#content">Hoppa till innehållet</a>
+<div class="wrap">
+<aside id="suggest" class="banner" hidden>
+      <p id="suggest-text"></p>
+      <div class="banner-actions">
+        <button type="button" class="btn primary" id="suggest-yes"></button>
+        <button type="button" class="btn ghost" id="suggest-no"></button>
+      </div>
+    </aside>
+    <section id="consent" class="banner" aria-labelledby="consent-title">
+      <h2 id="consent-title">Kakor och lagring</h2>
+      <p>ConvSpark sätter inga egna kakor. Analys laddas bara efter att du har tillåtit den. Googles annonsskript kan laddas på svenska och engelska sidor, utom integritetssidan. Personanpassade annonser styrs av Googles samtyckesmeddelande. Språk, tema och det här valet sparas i localStorage på den här enheten.</p>
+      <div class="banner-actions">
+        <button type="button" class="btn primary" id="consent-accept">Acceptera alla</button>
+        <button type="button" class="btn ghost" id="consent-necessary">Endast nödvändiga</button>
+        <button type="button" class="btn ghost" id="consent-settings" aria-expanded="false" aria-controls="consent-panel">Inställningar</button>
+      </div>
+      <div id="consent-panel" hidden>
+        <div class="checks">
+          <label><input type="checkbox" checked disabled> <span><strong>Nödvändiga</strong><br><span class="hint">Sparar det här valet och ditt språk i localStorage på enheten. Alltid på.</span></span></label>
+          <label><input type="checkbox" id="consent-ads"> <span><strong>Annonser</strong><br><span class="hint">Egna annonsytor är avstängda. Googles samtyckesmeddelande styr personanpassade annonser.</span></span></label>
+          <label><input type="checkbox" id="consent-analytics"> <span><strong>Analys</strong><br><span class="hint">Cloudflare Web Analytics. Skriptet laddas bara om du tillåter analys, och bara på convspark.com.</span></span></label>
+        </div>
+        <p><button type="button" class="btn primary" id="consent-save">Spara val</button></p>
+      </div>
+    </section>
+<header class="top">
+      <a class="brand" href="../../../sv/"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+  <rect x="1" y="1" width="30" height="30" rx="8" fill="currentColor"/>
+  <path d="M7 18h5.2l1.6-4 2.7 7 1.7-4H25" fill="none" stroke="#fff7ef" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="23.5" cy="9" r="1.6" fill="#ffb089"/>
+</svg><span>ConvSpark</span></a>
+      <form class="search" role="search" action="../../../sv/" method="get">
+        <label class="sr-only" for="q">Sök enheter och omvandlingar</label>
+        <input id="q" name="q" type="search" autocomplete="off" placeholder="Sök, till exempel cm till tum" aria-autocomplete="list" aria-controls="search-results" aria-expanded="false" data-empty="Inga träffar.">
+        <ul id="search-results" class="search-results" role="listbox" hidden></ul>
+      </form>
+      <div class="theme">
+        <button type="button" class="theme-btn" id="theme-button" aria-haspopup="menu" aria-expanded="false" aria-controls="theme-menu" aria-label="Färgläge: Auto" data-label-group="Färgläge" data-label-auto="Auto" data-label-light="Ljust" data-label-dark="Mörkt">
+          <svg class="theme-icon theme-icon-auto" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 0 0 16z" fill="currentColor" stroke="none"/></svg>
+          <svg class="theme-icon theme-icon-light" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4 12H2M22 12h-2M5 5l1.5 1.5M17.5 17.5L19 19M19 5l-1.5 1.5M6.5 17.5L5 19"/></svg>
+          <svg class="theme-icon theme-icon-dark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 14.5A8.5 8.5 0 0 1 9.5 3 7 7 0 1 0 21 14.5z"/></svg>
+        </button>
+        <ul id="theme-menu" class="menu" role="menu" hidden>
+          <li role="none"><button type="button" role="menuitemradio" data-theme-choice="auto" aria-checked="true">Auto</button></li>
+          <li role="none"><button type="button" role="menuitemradio" data-theme-choice="light" aria-checked="false">Ljust</button></li>
+          <li role="none"><button type="button" role="menuitemradio" data-theme-choice="dark" aria-checked="false">Mörkt</button></li>
+        </ul>
+      </div>
+      <nav class="lang" aria-label="Språk">
+        <button type="button" class="lang-btn" data-lang-button aria-expanded="false" aria-controls="lang-menu">
+          <img class="flag" src="../../../assets/flags/sv.svg?v=98a14ce007" alt="" width="20" height="14">
+          <span>Svenska</span>
+        </button>
+        <ul id="lang-menu" class="menu" hidden><li><a href="../../../en/guides/cup-to-dl/" hreflang="en" lang="en" data-lang="en"><img class="flag" src="../../../assets/flags/en.svg?v=98a14ce007" alt="" width="20" height="14">English</a></li><li><a href="../../../en-GB/" hreflang="en-GB" lang="en-GB" data-lang="en-GB"><img class="flag" src="../../../assets/flags/en-GB.svg?v=98a14ce007" alt="" width="20" height="14">English (UK)</a></li><li><a href="../../../es/" hreflang="es" lang="es" data-lang="es"><img class="flag" src="../../../assets/flags/es.svg?v=98a14ce007" alt="" width="20" height="14">Español</a></li><li><a href="../../../zh/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh"><img class="flag" src="../../../assets/flags/zh.svg?v=98a14ce007" alt="" width="20" height="14">中文</a></li><li><a href="../../../sv/guider/cup-till-dl/" hreflang="sv" lang="sv" data-lang="sv" aria-current="page"><img class="flag" src="../../../assets/flags/sv.svg?v=98a14ce007" alt="" width="20" height="14">Svenska</a></li><li><a href="../../../no/" hreflang="nb" lang="nb" data-lang="no"><img class="flag" src="../../../assets/flags/no.svg?v=98a14ce007" alt="" width="20" height="14">Norsk</a></li><li><a href="../../../da/" hreflang="da" lang="da" data-lang="da"><img class="flag" src="../../../assets/flags/da.svg?v=98a14ce007" alt="" width="20" height="14">Dansk</a></li><li><a href="../../../cs/" hreflang="cs" lang="cs" data-lang="cs"><img class="flag" src="../../../assets/flags/cs.svg?v=98a14ce007" alt="" width="20" height="14">Čeština</a></li><li><a href="../../../de/" hreflang="de" lang="de" data-lang="de"><img class="flag" src="../../../assets/flags/de.svg?v=98a14ce007" alt="" width="20" height="14">Deutsch</a></li><li><a href="../../../et/" hreflang="et" lang="et" data-lang="et"><img class="flag" src="../../../assets/flags/et.svg?v=98a14ce007" alt="" width="20" height="14">Eesti</a></li><li><a href="../../../fr/" hreflang="fr" lang="fr" data-lang="fr"><img class="flag" src="../../../assets/flags/fr.svg?v=98a14ce007" alt="" width="20" height="14">Français</a></li><li><a href="../../../ha/" hreflang="ha" lang="ha" data-lang="ha"><img class="flag" src="../../../assets/flags/ha.svg?v=98a14ce007" alt="" width="20" height="14">Hausa</a></li><li><a href="../../../id/" hreflang="id" lang="id" data-lang="id"><img class="flag" src="../../../assets/flags/id.svg?v=98a14ce007" alt="" width="20" height="14">Indonesia</a></li><li><a href="../../../it/" hreflang="it" lang="it" data-lang="it"><img class="flag" src="../../../assets/flags/it.svg?v=98a14ce007" alt="" width="20" height="14">Italiano</a></li><li><a href="../../../sw/" hreflang="sw" lang="sw" data-lang="sw"><img class="flag" src="../../../assets/flags/sw.svg?v=98a14ce007" alt="" width="20" height="14">Kiswahili</a></li><li><a href="../../../lv/" hreflang="lv" lang="lv" data-lang="lv"><img class="flag" src="../../../assets/flags/lv.svg?v=98a14ce007" alt="" width="20" height="14">Latviešu</a></li><li><a href="../../../lt/" hreflang="lt" lang="lt" data-lang="lt"><img class="flag" src="../../../assets/flags/lt.svg?v=98a14ce007" alt="" width="20" height="14">Lietuvių</a></li><li><a href="../../../hu/" hreflang="hu" lang="hu" data-lang="hu"><img class="flag" src="../../../assets/flags/hu.svg?v=98a14ce007" alt="" width="20" height="14">Magyar</a></li><li><a href="../../../pcm/" hreflang="pcm" lang="pcm" data-lang="pcm"><img class="flag" src="../../../assets/flags/pcm.svg?v=98a14ce007" alt="" width="20" height="14">Naijá</a></li><li><a href="../../../pl/" hreflang="pl" lang="pl" data-lang="pl"><img class="flag" src="../../../assets/flags/pl.svg?v=98a14ce007" alt="" width="20" height="14">Polski</a></li><li><a href="../../../pt/" hreflang="pt" lang="pt" data-lang="pt"><img class="flag" src="../../../assets/flags/pt.svg?v=98a14ce007" alt="" width="20" height="14">Português</a></li><li><a href="../../../fi/" hreflang="fi" lang="fi" data-lang="fi"><img class="flag" src="../../../assets/flags/fi.svg?v=98a14ce007" alt="" width="20" height="14">Suomi</a></li><li><a href="../../../tl/" hreflang="tl" lang="tl" data-lang="tl"><img class="flag" src="../../../assets/flags/tl.svg?v=98a14ce007" alt="" width="20" height="14">Tagalog</a></li><li><a href="../../../vi/" hreflang="vi" lang="vi" data-lang="vi"><img class="flag" src="../../../assets/flags/vi.svg?v=98a14ce007" alt="" width="20" height="14">Tiếng Việt</a></li><li><a href="../../../tr/" hreflang="tr" lang="tr" data-lang="tr"><img class="flag" src="../../../assets/flags/tr.svg?v=98a14ce007" alt="" width="20" height="14">Türkçe</a></li><li><a href="../../../ru/" hreflang="ru" lang="ru" data-lang="ru"><img class="flag" src="../../../assets/flags/ru.svg?v=98a14ce007" alt="" width="20" height="14">Русский</a></li><li><a href="../../../uk/" hreflang="uk" lang="uk" data-lang="uk"><img class="flag" src="../../../assets/flags/uk.svg?v=98a14ce007" alt="" width="20" height="14">Українська</a></li><li><a href="../../../ur/" hreflang="ur" lang="ur" data-lang="ur"><img class="flag" src="../../../assets/flags/ur.svg?v=98a14ce007" alt="" width="20" height="14">اردو</a></li><li><a href="../../../ar/" hreflang="ar" lang="ar" data-lang="ar"><img class="flag" src="../../../assets/flags/ar.svg?v=98a14ce007" alt="" width="20" height="14">العربية</a></li><li><a href="../../../pnb/" hreflang="pnb" lang="pnb" data-lang="pnb"><img class="flag" src="../../../assets/flags/pnb.svg?v=98a14ce007" alt="" width="20" height="14">پنجابی</a></li><li><a href="../../../fa/" hreflang="fa" lang="fa" data-lang="fa"><img class="flag" src="../../../assets/flags/fa.svg?v=98a14ce007" alt="" width="20" height="14">فارسی</a></li><li><a href="../../../mr/" hreflang="mr" lang="mr" data-lang="mr"><img class="flag" src="../../../assets/flags/mr.svg?v=98a14ce007" alt="" width="20" height="14">मराठी</a></li><li><a href="../../../hi/" hreflang="hi" lang="hi" data-lang="hi"><img class="flag" src="../../../assets/flags/hi.svg?v=98a14ce007" alt="" width="20" height="14">हिन्दी</a></li><li><a href="../../../bn/" hreflang="bn" lang="bn" data-lang="bn"><img class="flag" src="../../../assets/flags/bn.svg?v=98a14ce007" alt="" width="20" height="14">বাংলা</a></li><li><a href="../../../ta/" hreflang="ta" lang="ta" data-lang="ta"><img class="flag" src="../../../assets/flags/ta.svg?v=98a14ce007" alt="" width="20" height="14">தமிழ்</a></li><li><a href="../../../te/" hreflang="te" lang="te" data-lang="te"><img class="flag" src="../../../assets/flags/te.svg?v=98a14ce007" alt="" width="20" height="14">తెలుగు</a></li><li><a href="../../../th/" hreflang="th" lang="th" data-lang="th"><img class="flag" src="../../../assets/flags/th.svg?v=98a14ce007" alt="" width="20" height="14">ไทย</a></li><li><a href="../../../ko/" hreflang="ko" lang="ko" data-lang="ko"><img class="flag" src="../../../assets/flags/ko.svg?v=98a14ce007" alt="" width="20" height="14">한국어</a></li><li><a href="../../../ja/" hreflang="ja" lang="ja" data-lang="ja"><img class="flag" src="../../../assets/flags/ja.svg?v=98a14ce007" alt="" width="20" height="14">日本語</a></li></ul>
+      </nav>
+      <nav class="site-nav" aria-label="ConvSpark"><a href="../../../sv/">Omvandlare</a><a href="../../../sv/guider/" aria-current="page">Guider</a><a href="../../../sv/om/">Om sidan</a><a href="../../../sv/kontakt/">Kontakt</a><a href="../../../sv/integritet/">Integritet</a></nav>
+    </header>
+<main id="content">
+<nav class="crumbs" aria-label="Brödsmulor"><ol><li><a href="../../../sv/">Start</a></li><li><a href="../../../sv/guider/">Guider</a></li><li aria-current="page">Hur mycket är en cup i dl?</li></ol></nav>
+          <article class="guide"><h1>Hur mycket är en cup i dl?</h1>
+          <h2>Två koppar som inte är samma</h2><p>En svensk receptbok mäter nästan alltid i deciliter. En amerikansk mäter i cups. Frågan hur mycket en cup är i dl har därför två riktiga svar, och det är blandningen av dem som gör att en kaka blir torr eller en smet för lös. ConvSpark använder den cup som följer av den amerikanska gallonen, inte en avrundad köksregel och inte den kopp som står i ett europeiskt måttset.</p><p>En amerikansk gallon är 3,785411784 liter. Cupen är en sextondel av den gallonen. 3,785411784 liter delat med 16 är 0,2365882365 liter, alltså 236,5882365 milliliter. En deciliter är 100 milliliter, så samma cup är 2,365882365 dl. Det talet avrundas ofta till 2,37 dl eller till 2,4 dl. Avrundningen är läsning. Faktorn i omvandlaren är den exakta.</p><p>Den metriska koppen på sajten är 250 milliliter, alltså exakt 2,5 dl. Den är en kvarts liter och en fjärdedels decimeter i kubik. Två sådana koppar är 5 dl. Tre är 7,5 dl. Den amerikanska cupen är mindre: två cups är 473,176473 ml, eller 4,731765 dl, inte 5 dl. Skillnaden på en enda kopp är 13,4 ml. På tre koppar sockerlag är den ungefär 40 ml, nog för att märkas.</p><p>Det finns ytterligare en siffra som dyker upp i näringsvärdestexter från USA. Food and Drug Administration använder en cup på 240 ml, alltså 2,4 dl, när energiinnehåll räknas per portion. Den är en märkningsenhet, inte den sextondels gallon som bakböcker och den här omvandlaren använder. 240 och 236,6 ligger nära varandra. De är ändå inte samma definition, och ingen av dem är 250.</p><h2>Så räknar du för hand</h2><p>Har receptet cups och du vill ha deciliter, gångra antalet cups med 2,365882365. En halv amerikansk cup är 1,182941 dl. En tredjedels cup är 0,788627 dl. En kvarts cup är 0,591471 dl. Vill du bara ha ett överslag i huvudet kan du ta 2,4 dl per cup och sedan lägga till en knapp tesked om det är en vätska som måste vara exakt. För mjöl är volymen ändå ett sämre mått än vikten, så överslaget duger ofta.</p><p>Går du åt andra hållet, från ett svenskt recept till cups, dela deciliterna med 2,365882365. 5 dl är 2,113 cups, inte 2 cups. 2,5 dl är 1,057 cups, alltså nästan en metrisk kopp men lite mer än en amerikansk. 1 dl är 0,423 cups. Skriver du om ett recept till en amerikansk vän och byter 1 dl mot en halv cup har du gett dem 18 procent för mycket.</p><div class="table-wrap"><table><caption>Amerikansk cup och metrisk kopp i deciliter</caption><thead><tr><th>Mått</th><th>Milliliter</th><th>Deciliter</th></tr></thead><tbody><tr><td>1/4 US cup</td><td>59,147</td><td>0,591</td></tr><tr><td>1/2 US cup</td><td>118,294</td><td>1,183</td></tr><tr><td>1 US cup</td><td>236,588</td><td>2,366</td></tr><tr><td>2 US cups</td><td>473,176</td><td>4,732</td></tr><tr><td>1 metrisk kopp</td><td>250</td><td>2,5</td></tr><tr><td>2 metriska koppar</td><td>500</td><td>5</td></tr></tbody></table></div><h2>Tre exempel</h2><p>Ett pannkaksrecept säger 2 cups mjölk. Det är 4,732 dl, inte 5 dl. Häller du upp en halv liter har du lagt i 27 ml extra, ungefär två matskedar. Smaken märks kanske inte. Konsistensen på en tunn pannkaka gör det.</p><p>En browniesmet säger 1 3/4 cups socker. Det är 1,75 × 2,365882 = 4,140 dl. En metrisk läsning som tar 1,75 × 2,5 ger 4,375 dl. Skillnaden är 23 ml socker. I en liten form blir kakan märkbart sötare om du tar den större koppen.</p><p>En sås säger 3/4 cup grädde och du bara har ett decilitermått. 0,75 × 2,365882 = 1,774 dl. Fyll 1 dl, sedan 7 dl-strecket på ett mindre mått om du har ett, eller 77 ml i en spruta. Att säga ungefär 2 dl är 12 procent för mycket grädde.</p><h2>Vanliga fel</h2><ul><li>Att ta 2,5 dl för en amerikansk cup. Det är den metriska koppen, 13 ml för stor.</li><li>Att väga en cup. En cup socker och en cup mjöl har inte samma massa. Omvandlaren ger volym.</li><li>Att blanda US cup med fluid ounces i huvudet och glömma att det går 8 fluid ounces på cupen, inte 16. Sexton är viktunsen.</li><li>Att använda en kaffekopp från skåpet. Den rymmer ofta 1,5 till 2,5 dl och är inte en cup.</li></ul><p>När receptet kommer från USA, Kanada i äldre böcker, eller en blogg som skriver cups utan att säga metric, använd 2,365882 dl. När receptet säger metric cup, cup (250 ml) eller är australiskt i modern tappning, använd 2,5 dl och kontrollera att boken verkligen menar det. Osäkerhet löser du genom att väga nästa gång, inte genom att medelvärdesbilda de två kopparna.</p>
+          <h2>Räkna om på ConvSpark</h2>
+          <p class="pills"><a href="../../../sv/cup-till-ml/">cup (US) till milliliter</a><a href="../../../sv/kopp-250-till-ml/">kopp (250 ml) till milliliter</a></p>
+          </article>
+</main>
+<footer class="footer">
+      <nav aria-label="ConvSpark">
+        <a href="../../../sv/">Omvandlare</a><a href="../../../sv/guider/" aria-current="page">Guider</a><a href="../../../sv/om/">Om sidan</a><a href="../../../sv/kontakt/">Kontakt</a><a href="../../../sv/integritet/">Integritet</a>
+        <a href="mailto:privacy@convspark.com">privacy@convspark.com</a>
+        <a id="report-problem" href="mailto:error@convspark.com" data-subject="Felanmälan convspark: " data-prompt="Beskriv felet här. Vad hände, och vad förväntade du dig?">Rapportera ett fel</a>
+        <button type="button" class="text-link" id="cookie-settings">Cookie-inställningar</button>
+      </nav>
+      <p>ConvSpark körs helt i din webbläsare.</p>
+    </footer>
+</div>
+<script src="../../../assets/config.js?v=98a14ce007"></script>
+<script src="../../../assets/consent.js?v=98a14ce007"></script>
+<script src="../../../assets/suggest.js?v=98a14ce007"></script>
+<script type="module" src="../../../assets/app.js?v=98a14ce007"></script>
+</body>
+</html>

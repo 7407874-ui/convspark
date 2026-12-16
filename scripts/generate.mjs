@@ -10,6 +10,7 @@ import { ARTICLES } from "../src/articles.mjs";
 import { PAGE_COPY } from "../src/pages.mjs";
 import { PRIVACY, PRIVACY_LANGS } from "../src/privacy.mjs";
 import { CONTACT, CONTACT_LABEL, CONTACT_LANGS } from "../src/contact.mjs";
+import { GUIDES } from "../src/guides.mjs";
 import { SWITCH_LANGS } from "../src/switch-order.mjs";
 
 const LANGS = ACTIVE_LANGS;
@@ -104,6 +105,10 @@ for (const lang of LANGS) {
   claim(lang, UI[lang].aboutSlug, "about");
   claim(lang, UI[lang].privacySlug, "privacy");
   if (CONTACT_LANGS.includes(lang)) claim(lang, CONTACT[lang].slug, "contact");
+  if (lang === "sv" || lang === "en") {
+    claim(lang, guideFolder(lang), "guides");
+    for (const guide of GUIDES) claim(lang, `${guideFolder(lang)}/${guide[lang].slug}`, `guide:${guide.id}`);
+  }
   for (const category of CATEGORIES) claim(lang, UI[lang].categories[category.id].slug, `category:${category.id}`);
 }
 for (const pair of PAIRS) {
@@ -131,7 +136,7 @@ function crumbs(path, ui, items) {
 function langLinks(path, links, current) {
   return SWITCH_LANGS.map((lang) => {
     const entry = links.find((link) => link.hreflang === UI[lang].html);
-    const href = rel(path, entry.href.replace(`${SITE}/`, ""));
+    const href = entry ? rel(path, entry.href.replace(`${SITE}/`, "")) : rel(path, `${lang}/`);
     const currentAttr = lang === current ? ' aria-current="page"' : "";
     return `<li><a href="${esc(href)}" hreflang="${esc(UI[lang].html)}" lang="${esc(UI[lang].html)}" data-lang="${lang}"${currentAttr}><img class="flag" src="${esc(rel(path, `assets/flags/${lang}.svg?v=${version}`))}" alt="" width="20" height="14">${esc(UI[lang].name)}</a></li>`;
   }).join("");
@@ -209,17 +214,52 @@ function contactLabel(lang) {
   if (CONTACT[lang]) return CONTACT[lang].name;
   return CONTACT_LABEL[lang] || CONTACT.en.name;
 }
+function guideFolder(lang) {
+  return lang === "sv" ? "guider" : "guides";
+}
+function guidePath(lang, guide) {
+  return `${lang}/${guideFolder(lang)}/${guide[lang].slug}/`;
+}
+function guideListPath(lang) {
+  return `${lang}/${guideFolder(lang)}/`;
+}
 function siteLinks(path, lang) {
   const ui = UI[lang];
-  const items = [
-    { href: `${lang}/${ui.aboutSlug}/`, label: ui.aboutName },
-    { href: contactTarget(lang), label: contactLabel(lang) },
-    { href: privacyTarget(lang), label: ui.privacyName }
-  ];
+  const items = lang === "sv" || lang === "en"
+    ? [
+      { href: `${lang}/`, label: lang === "sv" ? "Omvandlare" : "Converter" },
+      { href: guideListPath(lang), label: lang === "sv" ? "Guider" : "Guides", prefix: guideListPath(lang) },
+      { href: `${lang}/${ui.aboutSlug}/`, label: ui.aboutName },
+      { href: contactTarget(lang), label: contactLabel(lang) },
+      { href: privacyTarget(lang), label: ui.privacyName }
+    ]
+    : [
+      { href: `${lang}/${ui.aboutSlug}/`, label: ui.aboutName },
+      { href: contactTarget(lang), label: contactLabel(lang) },
+      { href: privacyTarget(lang), label: ui.privacyName }
+    ];
   return items.map((item) => {
-    const current = item.href === path ? ' aria-current="page"' : "";
-    return `<a href="${esc(rel(path, item.href))}"${current}>${esc(item.label)}</a>`;
+    const current = item.prefix ? path.startsWith(item.prefix) : item.href === path;
+    return `<a href="${esc(rel(path, item.href))}"${current ? ' aria-current="page"' : ""}>${esc(item.label)}</a>`;
   }).join("");
+}
+function guideForPair(lang, from, to) {
+  if (lang !== "sv" && lang !== "en") return null;
+  return GUIDES.find((guide) => guide.links.some((link) => link.from === from && link.to === to)) || null;
+}
+function guideLinkHtml(path, lang, from, to) {
+  const guide = guideForPair(lang, from, to);
+  if (!guide) return "";
+  const label = lang === "sv" ? "Längre guide" : "Longer guide";
+  return `<p><a href="${esc(rel(path, guidePath(lang, guide)))}">${esc(label)}: ${esc(guide[lang].title)}</a></p>`;
+}
+function blockHtml(block) {
+  if (block.type === "h2") return `<h2>${esc(block.text)}</h2>`;
+  if (block.type === "p") return `<p>${esc(block.text)}</p>`;
+  if (block.type === "ul") return `<ul>${block.items.map((item) => `<li>${esc(item)}</li>`).join("")}</ul>`;
+  const head = block.headers.map((cell) => `<th>${esc(cell)}</th>`).join("");
+  const rows = block.rows.map((row) => `<tr>${row.map((cell) => `<td>${esc(cell)}</td>`).join("")}</tr>`).join("");
+  return `<div class="table-wrap"><table><caption>${esc(block.caption)}</caption><thead><tr>${head}</tr></thead><tbody>${rows}</tbody></table></div>`;
 }
 function footer(path, lang) {
   const ui = UI[lang];
@@ -240,6 +280,7 @@ function copyHtml(lang, id) {
 }
 function policyHtml(doc) {
   const linked = (text) => esc(text)
+    .replaceAll("error@convspark.com", `<a href="mailto:error@convspark.com">error@convspark.com</a>`)
     .replaceAll("privacy@convspark.com", `<a href="mailto:privacy@convspark.com">privacy@convspark.com</a>`)
     .replaceAll("https://policies.google.com/technologies/partner-sites", `<a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a>`)
     .replaceAll("https://adssettings.google.com", `<a href="https://adssettings.google.com">https://adssettings.google.com</a>`)
@@ -448,6 +489,7 @@ hash.update(JSON.stringify(PRIVACY));
 hash.update(JSON.stringify(ARTICLES));
 hash.update(JSON.stringify(PAGE_COPY));
 hash.update(JSON.stringify(CONTACT));
+hash.update(JSON.stringify(GUIDES));
 hash.update(sourceApp);
 version = hash.digest("hex").slice(0, 10);
 write("assets/app.js", sourceApp.replaceAll("__V__", version).replaceAll("__ACTIVE_LANGS__", JSON.stringify(LANGS)));
@@ -542,7 +584,9 @@ for (const lang of LANGS) {
       hreflang: UI[code].html,
       path: contactTarget(code)
     })), abs(contactTarget("en")));
-    const paras = doc.paras.map((para) => `<p>${esc(para).replaceAll("privacy@convspark.com", `<a href="mailto:privacy@convspark.com">privacy@convspark.com</a>`)}</p>`).join("");
+    const paras = doc.paras.map((para) => `<p>${esc(para)
+      .replaceAll("error@convspark.com", `<a href="mailto:error@convspark.com">error@convspark.com</a>`)
+      .replaceAll("privacy@convspark.com", `<a href="mailto:privacy@convspark.com">privacy@convspark.com</a>`)}</p>`).join("");
     renderPage({
       file: `${contactPath}index.html`,
       path: contactPath,
@@ -582,6 +626,76 @@ for (const lang of LANGS) {
       main: `${crumbs(privacyPath, ui, [{ label: ui.homeName, path }, { label: doc.title, path: privacyPath }])}
       <article class="policy"><h1>${esc(doc.title)}</h1>${policyHtml(doc)}</article>`
     });
+  }
+
+  if (lang === "sv" || lang === "en") {
+    const listPath = guideListPath(lang);
+    const listLabel = lang === "sv" ? "Guider" : "Guides";
+    const listTitle = lang === "sv" ? "Guider till vanliga omvandlingar" : "Guides to common conversions";
+    const listDescription = lang === "sv"
+      ? "Längre förklaringar av de omvandlingar som söks oftast, med exakta faktorer, tabeller och vanliga fel."
+      : "Longer explanations of the conversions people look up most, with exact factors, tables and common mistakes.";
+    const listLinks = cluster([
+      { hreflang: "en", path: guideListPath("en") },
+      { hreflang: "sv", path: guideListPath("sv") }
+    ], abs(guideListPath("en")));
+    const cards = GUIDES.map((guide) => `<a class="card" href="${esc(guide[lang].slug)}/"><strong>${esc(guide[lang].title)}</strong><span>${esc(guide[lang].description)}</span></a>`).join("");
+    const intro = lang === "sv"
+      ? "Varje guide räknar med samma faktorer som omvandlaren. En amerikansk cup är inte en metrisk kopp, en gallon är inte alltid samma gallon, och en tum är exakt 2,54 cm."
+      : "Each guide uses the same factors as the converter. A US cup is not a metric cup, a gallon is not always the same gallon, and an inch is exactly 2.54 cm.";
+    renderPage({
+      file: `${listPath}index.html`,
+      path: listPath,
+      lang,
+      title: `${listTitle} – ConvSpark`,
+      description: listDescription,
+      links: listLinks,
+      search: true,
+      jsonld: graph([breadcrumbLd([
+        { label: ui.homeName, path },
+        { label: listLabel, path: listPath }
+      ])]),
+      main: `${crumbs(listPath, ui, [{ label: ui.homeName, path }, { label: listLabel, path: listPath }])}
+        <h1>${esc(listTitle)}</h1>
+        <p>${esc(intro)}</p>
+        <div class="cards">${cards}</div>`
+    });
+    for (const guide of GUIDES) {
+      const gPath = guidePath(lang, guide);
+      const gLinks = cluster([
+        { hreflang: "en", path: guidePath("en", guide) },
+        { hreflang: "sv", path: guidePath("sv", guide) }
+      ], abs(guidePath("en", guide)));
+      const related = guide.links.map((link) => {
+        const pairPath = `${lang}/${pairSlug(link, lang)}/`;
+        return `<a href="${esc(rel(gPath, pairPath))}">${esc(pairTitle(link, lang))}</a>`;
+      }).join("");
+      const relatedLabel = lang === "sv" ? "Räkna om på ConvSpark" : "Convert it on ConvSpark";
+      renderPage({
+        file: `${gPath}index.html`,
+        path: gPath,
+        lang,
+        title: `${guide[lang].title} – ConvSpark`,
+        description: guide[lang].description,
+        links: gLinks,
+        search: true,
+        jsonld: graph([breadcrumbLd([
+          { label: ui.homeName, path },
+          { label: listLabel, path: listPath },
+          { label: guide[lang].title, path: gPath }
+        ])]),
+        main: `${crumbs(gPath, ui, [
+          { label: ui.homeName, path },
+          { label: listLabel, path: listPath },
+          { label: guide[lang].title, path: gPath }
+        ])}
+          <article class="guide"><h1>${esc(guide[lang].title)}</h1>
+          ${guide[lang].blocks.map(blockHtml).join("")}
+          <h2>${esc(relatedLabel)}</h2>
+          <p class="pills">${related}</p>
+          </article>`
+      });
+    }
   }
 
   for (const category of CATEGORIES) {
@@ -662,6 +776,7 @@ for (const pair of PAIRS) {
         <section class="faq" aria-labelledby="faq-title"><h2 id="faq-title">${esc(ui.formulaHeading)}</h2>
           ${faqHtml}
         </section>
+        ${guideLinkHtml(path, lang, pair.from, pair.to)}
         ${ad(ui.adLabel, "bottom", "ad-bottom")}
       </div><aside class="sidebar">${relatedHtml(pair.category, lang, slug)}</aside></div>`;
     renderPage({

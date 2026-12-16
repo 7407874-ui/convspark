@@ -11,7 +11,7 @@ export const PRIVACY = {
       {
         h: "Personuppgiftsansvarig",
         paras: [
-          "Personuppgiftsansvarig för convspark.com är Fredrik Nilsson. Kontakt är privacy@convspark.com. Det finns inget bolag och inget organisationsnummer kopplat till sidan."
+          "Personuppgiftsansvarig för convspark.com är Fredrik Nilsson. Frågor om personuppgifter skickas till privacy@convspark.com. Allmänna frågor om sajten skickas till error@convspark.com. Det finns inget bolag och inget organisationsnummer kopplat till sidan."
         ]
       },
       {
@@ -82,7 +82,7 @@ export const PRIVACY = {
       {
         h: "Controller",
         paras: [
-          "The controller for convspark.com is Fredrik Nilsson. Contact privacy@convspark.com. There is no company and no organisation number behind the site."
+          "The controller for convspark.com is Fredrik Nilsson. Questions about personal data go to privacy@convspark.com. General questions about the site go to error@convspark.com. There is no company and no organisation number behind the site."
         ]
       },
       {

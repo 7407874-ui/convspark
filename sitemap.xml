@@ -51,6 +51,120 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/privacy/"/>
   </url>
   <url>
+    <loc>https://convspark.com/en/guides/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/guides/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/guider/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/guides/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/guides/cup-to-dl/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/guides/cup-to-dl/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/guider/cup-till-dl/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/guides/cup-to-dl/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/guides/ounce-to-grams/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/guides/ounce-to-grams/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/guider/uns-till-gram/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/guides/ounce-to-grams/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/guides/pound-to-kg/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/guides/pound-to-kg/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/guider/pund-till-kilogram/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/guides/pound-to-kg/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/guides/fahrenheit-to-celsius/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/guides/fahrenheit-to-celsius/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/guider/fahrenheit-till-celsius/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/guides/fahrenheit-to-celsius/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/guides/inch-to-cm/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/guides/inch-to-cm/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/guider/tum-till-centimeter/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/guides/inch-to-cm/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/guides/foot-to-metre/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/guides/foot-to-metre/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/guider/fot-till-meter/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/guides/foot-to-metre/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/guides/mile-to-km/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/guides/mile-to-km/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/guider/engelsk-mil-till-kilometer/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/guides/mile-to-km/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/guides/mph-to-kmh/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/guides/mph-to-kmh/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/guider/mph-till-kmh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/guides/mph-to-kmh/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/guides/gallon-to-litres/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/guides/gallon-to-litres/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/guider/gallon-till-liter/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/guides/gallon-to-litres/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/guides/spoon-to-ml/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/guides/spoon-to-ml/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/guider/sked-till-ml/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/guides/spoon-to-ml/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/guides/square-foot-to-square-metre/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/guides/square-foot-to-square-metre/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/guider/kvadratfot-till-kvadratmeter/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/guides/square-foot-to-square-metre/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/guides/psi-to-bar/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/guides/psi-to-bar/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/guider/psi-till-bar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/guides/psi-to-bar/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/guides/kcal-to-kj/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/guides/kcal-to-kj/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/guider/kcal-till-kj/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/guides/kcal-to-kj/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/guides/fluid-ounce-to-ml/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/guides/fluid-ounce-to-ml/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/guider/fluid-ounce-till-ml/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/guides/fluid-ounce-to-ml/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/guides/stone-to-kg/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/guides/stone-to-kg/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/guider/stone-till-kg/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/guides/stone-to-kg/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/guides/celsius-to-kelvin/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/guides/celsius-to-kelvin/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/guider/celsius-till-kelvin/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/guides/celsius-to-kelvin/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/guides/kwh-to-mj/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/guides/kwh-to-mj/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/guider/kwh-till-mj/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/guides/kwh-to-mj/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/en/guides/gb-to-gib/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/guides/gb-to-gib/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/guider/gb-till-gib/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/guides/gb-to-gib/"/>
+  </url>
+  <url>
     <loc>https://convspark.com/en/length/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/length/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://convspark.com/es/longitud/"/>
@@ -1049,6 +1163,120 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://convspark.com/hi/gopniyata/"/>
     <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/integritet/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/privacy/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/guider/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/guides/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/guider/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/guides/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/guider/cup-till-dl/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/guides/cup-to-dl/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/guider/cup-till-dl/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/guides/cup-to-dl/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/guider/uns-till-gram/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/guides/ounce-to-grams/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/guider/uns-till-gram/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/guides/ounce-to-grams/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/guider/pund-till-kilogram/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/guides/pound-to-kg/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/guider/pund-till-kilogram/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/guides/pound-to-kg/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/guider/fahrenheit-till-celsius/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/guides/fahrenheit-to-celsius/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/guider/fahrenheit-till-celsius/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/guides/fahrenheit-to-celsius/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/guider/tum-till-centimeter/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/guides/inch-to-cm/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/guider/tum-till-centimeter/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/guides/inch-to-cm/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/guider/fot-till-meter/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/guides/foot-to-metre/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/guider/fot-till-meter/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/guides/foot-to-metre/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/guider/engelsk-mil-till-kilometer/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/guides/mile-to-km/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/guider/engelsk-mil-till-kilometer/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/guides/mile-to-km/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/guider/mph-till-kmh/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/guides/mph-to-kmh/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/guider/mph-till-kmh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/guides/mph-to-kmh/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/guider/gallon-till-liter/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/guides/gallon-to-litres/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/guider/gallon-till-liter/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/guides/gallon-to-litres/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/guider/sked-till-ml/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/guides/spoon-to-ml/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/guider/sked-till-ml/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/guides/spoon-to-ml/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/guider/kvadratfot-till-kvadratmeter/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/guides/square-foot-to-square-metre/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/guider/kvadratfot-till-kvadratmeter/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/guides/square-foot-to-square-metre/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/guider/psi-till-bar/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/guides/psi-to-bar/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/guider/psi-till-bar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/guides/psi-to-bar/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/guider/kcal-till-kj/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/guides/kcal-to-kj/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/guider/kcal-till-kj/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/guides/kcal-to-kj/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/guider/fluid-ounce-till-ml/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/guides/fluid-ounce-to-ml/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/guider/fluid-ounce-till-ml/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/guides/fluid-ounce-to-ml/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/guider/stone-till-kg/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/guides/stone-to-kg/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/guider/stone-till-kg/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/guides/stone-to-kg/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/guider/celsius-till-kelvin/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/guides/celsius-to-kelvin/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/guider/celsius-till-kelvin/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/guides/celsius-to-kelvin/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/guider/kwh-till-mj/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/guides/kwh-to-mj/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/guider/kwh-till-mj/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/guides/kwh-to-mj/"/>
+  </url>
+  <url>
+    <loc>https://convspark.com/sv/guider/gb-till-gib/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://convspark.com/en/guides/gb-to-gib/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://convspark.com/sv/guider/gb-till-gib/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convspark.com/en/guides/gb-to-gib/"/>
   </url>
   <url>
     <loc>https://convspark.com/sv/langd/</loc>

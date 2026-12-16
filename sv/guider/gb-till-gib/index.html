@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="sv" dir="ltr" data-lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta id="theme-color" name="theme-color" content="#f3efe6">
+<meta id="color-scheme" name="color-scheme" content="light dark">
+<script>
+(function () {
+  var mode = "auto";
+  try {
+    var stored = localStorage.getItem("convspark.theme");
+    if (stored === "light" || stored === "dark" || stored === "auto") mode = stored;
+  } catch (e) {}
+  var root = document.documentElement;
+  root.setAttribute("data-theme", mode);
+  var dark = mode === "dark" || (mode !== "light" && window.matchMedia("(prefers-color-scheme: dark)").matches);
+  root.style.colorScheme = dark ? "dark" : "light";
+  var theme = document.getElementById("theme-color");
+  if (theme) theme.setAttribute("content", dark ? "#141311" : "#f3efe6");
+  var scheme = document.getElementById("color-scheme");
+  if (scheme) scheme.setAttribute("content", mode === "auto" ? "light dark" : (dark ? "dark" : "light"));
+})();
+</script>
+<title>Varför är disken mindre än kartongen? – ConvSpark</title>
+<meta name="description" content="1 GB är 0,931322575 GiB. 1 GiB är 1,073741824 GB. Skillnaden är basen 1 000 mot 1 024.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://convspark.com/sv/guider/gb-till-gib/">
+<link rel="alternate" hreflang="en" href="https://convspark.com/en/guides/gb-to-gib/">
+<link rel="alternate" hreflang="sv" href="https://convspark.com/sv/guider/gb-till-gib/">
+<link rel="alternate" hreflang="x-default" href="https://convspark.com/en/guides/gb-to-gib/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ConvSpark">
+<meta property="og:title" content="Varför är disken mindre än kartongen? – ConvSpark">
+<meta property="og:description" content="1 GB är 0,931322575 GiB. 1 GiB är 1,073741824 GB. Skillnaden är basen 1 000 mot 1 024.">
+<meta property="og:url" content="https://convspark.com/sv/guider/gb-till-gib/">
+<meta property="og:locale" content="sv_SE">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Varför är disken mindre än kartongen? – ConvSpark">
+<meta name="twitter:description" content="1 GB är 0,931322575 GiB. 1 GiB är 1,073741824 GB. Skillnaden är basen 1 000 mot 1 024.">
+<link rel="icon" href="../../../assets/favicon.svg?v=98a14ce007" type="image/svg+xml">
+<link rel="manifest" href="../../../manifest.webmanifest">
+<link rel="stylesheet" href="../../../assets/style.css?v=98a14ce007">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5635643956039757" crossorigin="anonymous"></script>
+<script>try{if(localStorage.getItem("convspark.consent"))document.documentElement.classList.add("consent-known");}catch(e){}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Start","item":"https://convspark.com/sv/"},{"@type":"ListItem","position":2,"name":"Guider","item":"https://convspark.com/sv/guider/"},{"@type":"ListItem","position":3,"name":"Varför är disken mindre än kartongen?","item":"https://convspark.com/sv/guider/gb-till-gib/"}]}]}</script>
+</head>
+<body data-lang="sv" data-root="../" data-search="../search.json">
+<a class="skip" href="#content">Hoppa till innehållet</a>
+<div class="wrap">
+<aside id="suggest" class="banner" hidden>
+      <p id="suggest-text"></p>
+      <div class="banner-actions">
+        <button type="button" class="btn primary" id="suggest-yes"></button>
+        <button type="button" class="btn ghost" id="suggest-no"></button>
+      </div>
+    </aside>
+    <section id="consent" class="banner" aria-labelledby="consent-title">
+      <h2 id="consent-title">Kakor och lagring</h2>
+      <p>ConvSpark sätter inga egna kakor. Analys laddas bara efter att du har tillåtit den. Googles annonsskript kan laddas på svenska och engelska sidor, utom integritetssidan. Personanpassade annonser styrs av Googles samtyckesmeddelande. Språk, tema och det här valet sparas i localStorage på den här enheten.</p>
+      <div class="banner-actions">
+        <button type="button" class="btn primary" id="consent-accept">Acceptera alla</button>
+        <button type="button" class="btn ghost" id="consent-necessary">Endast nödvändiga</button>
+        <button type="button" class="btn ghost" id="consent-settings" aria-expanded="false" aria-controls="consent-panel">Inställningar</button>
+      </div>
+      <div id="consent-panel" hidden>
+        <div class="checks">
+          <label><input type="checkbox" checked disabled> <span><strong>Nödvändiga</strong><br><span class="hint">Sparar det här valet och ditt språk i localStorage på enheten. Alltid på.</span></span></label>
+          <label><input type="checkbox" id="consent-ads"> <span><strong>Annonser</strong><br><span class="hint">Egna annonsytor är avstängda. Googles samtyckesmeddelande styr personanpassade annonser.</span></span></label>
+          <label><input type="checkbox" id="consent-analytics"> <span><strong>Analys</strong><br><span class="hint">Cloudflare Web Analytics. Skriptet laddas bara om du tillåter analys, och bara på convspark.com.</span></span></label>
+        </div>
+        <p><button type="button" class="btn primary" id="consent-save">Spara val</button></p>
+      </div>
+    </section>
+<header class="top">
+      <a class="brand" href="../../../sv/"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+  <rect x="1" y="1" width="30" height="30" rx="8" fill="currentColor"/>
+  <path d="M7 18h5.2l1.6-4 2.7 7 1.7-4H25" fill="none" stroke="#fff7ef" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="23.5" cy="9" r="1.6" fill="#ffb089"/>
+</svg><span>ConvSpark</span></a>
+      <form class="search" role="search" action="../../../sv/" method="get">
+        <label class="sr-only" for="q">Sök enheter och omvandlingar</label>
+        <input id="q" name="q" type="search" autocomplete="off" placeholder="Sök, till exempel cm till tum" aria-autocomplete="list" aria-controls="search-results" aria-expanded="false" data-empty="Inga träffar.">
+        <ul id="search-results" class="search-results" role="listbox" hidden></ul>
+      </form>
+      <div class="theme">
+        <button type="button" class="theme-btn" id="theme-button" aria-haspopup="menu" aria-expanded="false" aria-controls="theme-menu" aria-label="Färgläge: Auto" data-label-group="Färgläge" data-label-auto="Auto" data-label-light="Ljust" data-label-dark="Mörkt">
+          <svg class="theme-icon theme-icon-auto" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 0 0 16z" fill="currentColor" stroke="none"/></svg>
+          <svg class="theme-icon theme-icon-light" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4 12H2M22 12h-2M5 5l1.5 1.5M17.5 17.5L19 19M19 5l-1.5 1.5M6.5 17.5L5 19"/></svg>
+          <svg class="theme-icon theme-icon-dark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 14.5A8.5 8.5 0 0 1 9.5 3 7 7 0 1 0 21 14.5z"/></svg>
+        </button>
+        <ul id="theme-menu" class="menu" role="menu" hidden>
+          <li role="none"><button type="button" role="menuitemradio" data-theme-choice="auto" aria-checked="true">Auto</button></li>
+          <li role="none"><button type="button" role="menuitemradio" data-theme-choice="light" aria-checked="false">Ljust</button></li>
+          <li role="none"><button type="button" role="menuitemradio" data-theme-choice="dark" aria-checked="false">Mörkt</button></li>
+        </ul>
+      </div>
+      <nav class="lang" aria-label="Språk">
+        <button type="button" class="lang-btn" data-lang-button aria-expanded="false" aria-controls="lang-menu">
+          <img class="flag" src="../../../assets/flags/sv.svg?v=98a14ce007" alt="" width="20" height="14">
+          <span>Svenska</span>
+        </button>
+        <ul id="lang-menu" class="menu" hidden><li><a href="../../../en/guides/gb-to-gib/" hreflang="en" lang="en" data-lang="en"><img class="flag" src="../../../assets/flags/en.svg?v=98a14ce007" alt="" width="20" height="14">English</a></li><li><a href="../../../en-GB/" hreflang="en-GB" lang="en-GB" data-lang="en-GB"><img class="flag" src="../../../assets/flags/en-GB.svg?v=98a14ce007" alt="" width="20" height="14">English (UK)</a></li><li><a href="../../../es/" hreflang="es" lang="es" data-lang="es"><img class="flag" src="../../../assets/flags/es.svg?v=98a14ce007" alt="" width="20" height="14">Español</a></li><li><a href="../../../zh/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh"><img class="flag" src="../../../assets/flags/zh.svg?v=98a14ce007" alt="" width="20" height="14">中文</a></li><li><a href="../../../sv/guider/gb-till-gib/" hreflang="sv" lang="sv" data-lang="sv" aria-current="page"><img class="flag" src="../../../assets/flags/sv.svg?v=98a14ce007" alt="" width="20" height="14">Svenska</a></li><li><a href="../../../no/" hreflang="nb" lang="nb" data-lang="no"><img class="flag" src="../../../assets/flags/no.svg?v=98a14ce007" alt="" width="20" height="14">Norsk</a></li><li><a href="../../../da/" hreflang="da" lang="da" data-lang="da"><img class="flag" src="../../../assets/flags/da.svg?v=98a14ce007" alt="" width="20" height="14">Dansk</a></li><li><a href="../../../cs/" hreflang="cs" lang="cs" data-lang="cs"><img class="flag" src="../../../assets/flags/cs.svg?v=98a14ce007" alt="" width="20" height="14">Čeština</a></li><li><a href="../../../de/" hreflang="de" lang="de" data-lang="de"><img class="flag" src="../../../assets/flags/de.svg?v=98a14ce007" alt="" width="20" height="14">Deutsch</a></li><li><a href="../../../et/" hreflang="et" lang="et" data-lang="et"><img class="flag" src="../../../assets/flags/et.svg?v=98a14ce007" alt="" width="20" height="14">Eesti</a></li><li><a href="../../../fr/" hreflang="fr" lang="fr" data-lang="fr"><img class="flag" src="../../../assets/flags/fr.svg?v=98a14ce007" alt="" width="20" height="14">Français</a></li><li><a href="../../../ha/" hreflang="ha" lang="ha" data-lang="ha"><img class="flag" src="../../../assets/flags/ha.svg?v=98a14ce007" alt="" width="20" height="14">Hausa</a></li><li><a href="../../../id/" hreflang="id" lang="id" data-lang="id"><img class="flag" src="../../../assets/flags/id.svg?v=98a14ce007" alt="" width="20" height="14">Indonesia</a></li><li><a href="../../../it/" hreflang="it" lang="it" data-lang="it"><img class="flag" src="../../../assets/flags/it.svg?v=98a14ce007" alt="" width="20" height="14">Italiano</a></li><li><a href="../../../sw/" hreflang="sw" lang="sw" data-lang="sw"><img class="flag" src="../../../assets/flags/sw.svg?v=98a14ce007" alt="" width="20" height="14">Kiswahili</a></li><li><a href="../../../lv/" hreflang="lv" lang="lv" data-lang="lv"><img class="flag" src="../../../assets/flags/lv.svg?v=98a14ce007" alt="" width="20" height="14">Latviešu</a></li><li><a href="../../../lt/" hreflang="lt" lang="lt" data-lang="lt"><img class="flag" src="../../../assets/flags/lt.svg?v=98a14ce007" alt="" width="20" height="14">Lietuvių</a></li><li><a href="../../../hu/" hreflang="hu" lang="hu" data-lang="hu"><img class="flag" src="../../../assets/flags/hu.svg?v=98a14ce007" alt="" width="20" height="14">Magyar</a></li><li><a href="../../../pcm/" hreflang="pcm" lang="pcm" data-lang="pcm"><img class="flag" src="../../../assets/flags/pcm.svg?v=98a14ce007" alt="" width="20" height="14">Naijá</a></li><li><a href="../../../pl/" hreflang="pl" lang="pl" data-lang="pl"><img class="flag" src="../../../assets/flags/pl.svg?v=98a14ce007" alt="" width="20" height="14">Polski</a></li><li><a href="../../../pt/" hreflang="pt" lang="pt" data-lang="pt"><img class="flag" src="../../../assets/flags/pt.svg?v=98a14ce007" alt="" width="20" height="14">Português</a></li><li><a href="../../../fi/" hreflang="fi" lang="fi" data-lang="fi"><img class="flag" src="../../../assets/flags/fi.svg?v=98a14ce007" alt="" width="20" height="14">Suomi</a></li><li><a href="../../../tl/" hreflang="tl" lang="tl" data-lang="tl"><img class="flag" src="../../../assets/flags/tl.svg?v=98a14ce007" alt="" width="20" height="14">Tagalog</a></li><li><a href="../../../vi/" hreflang="vi" lang="vi" data-lang="vi"><img class="flag" src="../../../assets/flags/vi.svg?v=98a14ce007" alt="" width="20" height="14">Tiếng Việt</a></li><li><a href="../../../tr/" hreflang="tr" lang="tr" data-lang="tr"><img class="flag" src="../../../assets/flags/tr.svg?v=98a14ce007" alt="" width="20" height="14">Türkçe</a></li><li><a href="../../../ru/" hreflang="ru" lang="ru" data-lang="ru"><img class="flag" src="../../../assets/flags/ru.svg?v=98a14ce007" alt="" width="20" height="14">Русский</a></li><li><a href="../../../uk/" hreflang="uk" lang="uk" data-lang="uk"><img class="flag" src="../../../assets/flags/uk.svg?v=98a14ce007" alt="" width="20" height="14">Українська</a></li><li><a href="../../../ur/" hreflang="ur" lang="ur" data-lang="ur"><img class="flag" src="../../../assets/flags/ur.svg?v=98a14ce007" alt="" width="20" height="14">اردو</a></li><li><a href="../../../ar/" hreflang="ar" lang="ar" data-lang="ar"><img class="flag" src="../../../assets/flags/ar.svg?v=98a14ce007" alt="" width="20" height="14">العربية</a></li><li><a href="../../../pnb/" hreflang="pnb" lang="pnb" data-lang="pnb"><img class="flag" src="../../../assets/flags/pnb.svg?v=98a14ce007" alt="" width="20" height="14">پنجابی</a></li><li><a href="../../../fa/" hreflang="fa" lang="fa" data-lang="fa"><img class="flag" src="../../../assets/flags/fa.svg?v=98a14ce007" alt="" width="20" height="14">فارسی</a></li><li><a href="../../../mr/" hreflang="mr" lang="mr" data-lang="mr"><img class="flag" src="../../../assets/flags/mr.svg?v=98a14ce007" alt="" width="20" height="14">मराठी</a></li><li><a href="../../../hi/" hreflang="hi" lang="hi" data-lang="hi"><img class="flag" src="../../../assets/flags/hi.svg?v=98a14ce007" alt="" width="20" height="14">हिन्दी</a></li><li><a href="../../../bn/" hreflang="bn" lang="bn" data-lang="bn"><img class="flag" src="../../../assets/flags/bn.svg?v=98a14ce007" alt="" width="20" height="14">বাংলা</a></li><li><a href="../../../ta/" hreflang="ta" lang="ta" data-lang="ta"><img class="flag" src="../../../assets/flags/ta.svg?v=98a14ce007" alt="" width="20" height="14">தமிழ்</a></li><li><a href="../../../te/" hreflang="te" lang="te" data-lang="te"><img class="flag" src="../../../assets/flags/te.svg?v=98a14ce007" alt="" width="20" height="14">తెలుగు</a></li><li><a href="../../../th/" hreflang="th" lang="th" data-lang="th"><img class="flag" src="../../../assets/flags/th.svg?v=98a14ce007" alt="" width="20" height="14">ไทย</a></li><li><a href="../../../ko/" hreflang="ko" lang="ko" data-lang="ko"><img class="flag" src="../../../assets/flags/ko.svg?v=98a14ce007" alt="" width="20" height="14">한국어</a></li><li><a href="../../../ja/" hreflang="ja" lang="ja" data-lang="ja"><img class="flag" src="../../../assets/flags/ja.svg?v=98a14ce007" alt="" width="20" height="14">日本語</a></li></ul>
+      </nav>
+      <nav class="site-nav" aria-label="ConvSpark"><a href="../../../sv/">Omvandlare</a><a href="../../../sv/guider/" aria-current="page">Guider</a><a href="../../../sv/om/">Om sidan</a><a href="../../../sv/kontakt/">Kontakt</a><a href="../../../sv/integritet/">Integritet</a></nav>
+    </header>
+<main id="content">
+<nav class="crumbs" aria-label="Brödsmulor"><ol><li><a href="../../../sv/">Start</a></li><li><a href="../../../sv/guider/">Guider</a></li><li aria-current="page">Varför är disken mindre än kartongen?</li></ol></nav>
+          <article class="guide"><h1>Varför är disken mindre än kartongen?</h1>
+          <h2>Tusen eller 1 024</h2><p>En gigabyte i den här omvandlaren är 1 000 000 000 byte, tusen upphöjt till tre. En gibibyte är 1 024 × 1 024 × 1 024 byte, 1 073 741 824 byte. Delar man gigabyten med det talet får man 0,9313225746 gibibyte. En gibibyte är alltså 1,073741824 gigabyte. En disk som säljs som 1 TB, tusen gigabyte, visas i en dator som räknar tebibyte som ungefär 931 GiB. De saknade gigabytena är inte borta. De är en annan räkning.</p><p>Butiken använder nästan alltid tusen, för det är SI-prefixet och det ger ett större tal på kartongen. Operativsystem har ofta räknat i 1 024 och skrivit GB ändå. ConvSpark skiljer GB och GiB åt. 256 GB är 238,4 GiB. 512 GB är 476,8 GiB. 500 GB är 465,7 GiB. Skillnaden är omkring 6,9 procent, samma åt båda håll i den meningen att 1 024/1 000 är 1,024 och tre sådana steg blir 1,0737.</p><p>Megabit är ett tredje ord. En byte är 8 bit, så en hastighet i megabit per sekund är inte en filstorlek i megabyte. Den här guiden handlar om hur mycket som får plats, inte om hur fort det laddas. Blanda inte Mbit med MB och inte MB med MiB.</p><h2>Exempel</h2><p>Kartongen säger 1 TB. I GiB är det 931,3. Finder eller Utforskaren kan visa 931 GB och mena det binära talet. Filerna du redan har, mätta i GiB, ska bytas till samma enhet innan du ser om de får plats.</p><p>En film är 8 GiB. I den decimala räkningen är det 8,59 GB. Tio sådana filmer är 85,9 GB, inte 80. På en disk märkt 128 GB, 119,2 GiB, får det plats 14 sådana filmer och en stump, inte 16.</p><p>Ett minne sagt som 16 GB RAM är ofta 16 GiB i praktiken, för RAM räknas i tvåpotenser. En SSD märkt 16 GB är oftare 16 000 000 000 byte. Läs om det står GB eller GiB, och lita inte på att branschen är konsekvent.</p><div class="table-wrap"><table><caption>GB och GiB</caption><thead><tr><th>GB (tusen)</th><th>GiB</th></tr></thead><tbody><tr><td>16</td><td>14,90</td></tr><tr><td>128</td><td>119,2</td></tr><tr><td>256</td><td>238,4</td></tr><tr><td>512</td><td>476,8</td></tr><tr><td>1 000</td><td>931,3</td></tr></tbody></table></div><h2>Fel</h2><ul><li>Att kräva de saknade procenten som en trasig disk.</li><li>Att ta 1 024 bara ett steg. Tre steg ger 1,0737, inte 1,024.</li><li>Att blanda megabit och megabyte.</li><li>Att lägga ihop GiB-filer och GB-filer utan att byta enhet.</li></ul><p>Skriv enheten när du jämför kartong och skärm. Sju procent är verkliga, men de är två sätt att räkna, inte en försvunnen del av disken. Omvandlaren byter talet. Den formaterar inte om hårddisken.</p><h2>Innan du köper en disk till</h2><p>Räkna det du redan har i samma enhet som disken du tänker köpa. Har du 400 GiB filer och tittar på en disk märkt 500 GB, är filerna 429,5 GB och disken 500 GB, så marginalen är 70 GB, inte 100. Formatering äter ytterligare en bit, ofta några procent, som omvandlaren inte drar av. En disk märkt 1 TB, 931 GiB, med 900 GiB redan filmer, har 31 GiB kvar före formatering. Det är två långfilmer, inte hundra gigabyte. Skriv GB eller GiB i filnamnets anteckning så att framtida du inte lägger ihop dem. 1 024 MiB är 1 GiB. 1 000 MB är 1 GB. De fyra orden är fyra olika tal så fort prefixet och basen inte följs åt. När programmet säger GB och du misstänker att det menar GiB, dela med 1,0737 och se om siffran plötsligt stämmer med kartongen.</p><p>En minnesregel som inte ljuger: dra av sju procent när du går från GB på kartongen till det GiB datorn visar, och lägg på sju procent åt andra hållet. 7 procent av 1 000 är 70, och 931 ligger nära 930. För 256 är sju procent 18, och 238 ligger nära 256 minus 18. Regeln är en överslagsräkning. Omvandlaren använder 1 073 741 824 mot 1 000 000 000, kvoten 1,073741824. Använd regeln i butiken och faktorn hemma när du ska se om en mapp får plats.</p>
+          <h2>Räkna om på ConvSpark</h2>
+          <p class="pills"><a href="../../../sv/gb-till-gib/">gigabyte till gibibyte</a></p>
+          </article>
+</main>
+<footer class="footer">
+      <nav aria-label="ConvSpark">
+        <a href="../../../sv/">Omvandlare</a><a href="../../../sv/guider/" aria-current="page">Guider</a><a href="../../../sv/om/">Om sidan</a><a href="../../../sv/kontakt/">Kontakt</a><a href="../../../sv/integritet/">Integritet</a>
+        <a href="mailto:privacy@convspark.com">privacy@convspark.com</a>
+        <a id="report-problem" href="mailto:error@convspark.com" data-subject="Felanmälan convspark: " data-prompt="Beskriv felet här. Vad hände, och vad förväntade du dig?">Rapportera ett fel</a>
+        <button type="button" class="text-link" id="cookie-settings">Cookie-inställningar</button>
+      </nav>
+      <p>ConvSpark körs helt i din webbläsare.</p>
+    </footer>
+</div>
+<script src="../../../assets/config.js?v=98a14ce007"></script>
+<script src="../../../assets/consent.js?v=98a14ce007"></script>
+<script src="../../../assets/suggest.js?v=98a14ce007"></script>
+<script type="module" src="../../../assets/app.js?v=98a14ce007"></script>
+</body>
+</html>

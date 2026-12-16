@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta id="theme-color" name="theme-color" content="#f3efe6">
+<meta id="color-scheme" name="color-scheme" content="light dark">
+<script>
+(function () {
+  var mode = "auto";
+  try {
+    var stored = localStorage.getItem("convspark.theme");
+    if (stored === "light" || stored === "dark" || stored === "auto") mode = stored;
+  } catch (e) {}
+  var root = document.documentElement;
+  root.setAttribute("data-theme", mode);
+  var dark = mode === "dark" || (mode !== "light" && window.matchMedia("(prefers-color-scheme: dark)").matches);
+  root.style.colorScheme = dark ? "dark" : "light";
+  var theme = document.getElementById("theme-color");
+  if (theme) theme.setAttribute("content", dark ? "#141311" : "#f3efe6");
+  var scheme = document.getElementById("color-scheme");
+  if (scheme) scheme.setAttribute("content", mode === "auto" ? "light dark" : (dark ? "dark" : "light"));
+})();
+</script>
+<title>How many kilojoules are in a kilocalorie? – ConvSpark</title>
+<meta name="description" content="One kilocalorie is 4.184 kilojoules. 2,000 kcal is 8,368 kJ.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://convspark.com/en/guides/kcal-to-kj/">
+<link rel="alternate" hreflang="en" href="https://convspark.com/en/guides/kcal-to-kj/">
+<link rel="alternate" hreflang="sv" href="https://convspark.com/sv/guider/kcal-till-kj/">
+<link rel="alternate" hreflang="x-default" href="https://convspark.com/en/guides/kcal-to-kj/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ConvSpark">
+<meta property="og:title" content="How many kilojoules are in a kilocalorie? – ConvSpark">
+<meta property="og:description" content="One kilocalorie is 4.184 kilojoules. 2,000 kcal is 8,368 kJ.">
+<meta property="og:url" content="https://convspark.com/en/guides/kcal-to-kj/">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="How many kilojoules are in a kilocalorie? – ConvSpark">
+<meta name="twitter:description" content="One kilocalorie is 4.184 kilojoules. 2,000 kcal is 8,368 kJ.">
+<link rel="icon" href="../../../assets/favicon.svg?v=98a14ce007" type="image/svg+xml">
+<link rel="manifest" href="../../../manifest.webmanifest">
+<link rel="stylesheet" href="../../../assets/style.css?v=98a14ce007">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5635643956039757" crossorigin="anonymous"></script>
+<script>try{if(localStorage.getItem("convspark.consent"))document.documentElement.classList.add("consent-known");}catch(e){}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://convspark.com/en/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://convspark.com/en/guides/"},{"@type":"ListItem","position":3,"name":"How many kilojoules are in a kilocalorie?","item":"https://convspark.com/en/guides/kcal-to-kj/"}]}]}</script>
+</head>
+<body data-lang="en" data-root="../" data-search="../search.json">
+<a class="skip" href="#content">Skip to content</a>
+<div class="wrap">
+<aside id="suggest" class="banner" hidden>
+      <p id="suggest-text"></p>
+      <div class="banner-actions">
+        <button type="button" class="btn primary" id="suggest-yes"></button>
+        <button type="button" class="btn ghost" id="suggest-no"></button>
+      </div>
+    </aside>
+    <section id="consent" class="banner" aria-labelledby="consent-title">
+      <h2 id="consent-title">Cookies and storage</h2>
+      <p>ConvSpark sets no cookies of its own. Analytics loads only after you allow it. Google&#39;s ad script can load on Swedish and English pages, except the privacy page. Personalised ads are controlled by Google&#39;s consent message. Your language, theme and this choice are stored in localStorage on this device.</p>
+      <div class="banner-actions">
+        <button type="button" class="btn primary" id="consent-accept">Accept all</button>
+        <button type="button" class="btn ghost" id="consent-necessary">Necessary only</button>
+        <button type="button" class="btn ghost" id="consent-settings" aria-expanded="false" aria-controls="consent-panel">Settings</button>
+      </div>
+      <div id="consent-panel" hidden>
+        <div class="checks">
+          <label><input type="checkbox" checked disabled> <span><strong>Necessary</strong><br><span class="hint">Stores this choice and your language in localStorage on this device. Always on.</span></span></label>
+          <label><input type="checkbox" id="consent-ads"> <span><strong>Ads</strong><br><span class="hint">Our own ad slots are off. Google&#39;s consent message controls personalised ads.</span></span></label>
+          <label><input type="checkbox" id="consent-analytics"> <span><strong>Analytics</strong><br><span class="hint">Cloudflare Web Analytics. The script loads only if you allow analytics, and only on convspark.com.</span></span></label>
+        </div>
+        <p><button type="button" class="btn primary" id="consent-save">Save choices</button></p>
+      </div>
+    </section>
+<header class="top">
+      <a class="brand" href="../../../en/"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+  <rect x="1" y="1" width="30" height="30" rx="8" fill="currentColor"/>
+  <path d="M7 18h5.2l1.6-4 2.7 7 1.7-4H25" fill="none" stroke="#fff7ef" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="23.5" cy="9" r="1.6" fill="#ffb089"/>
+</svg><span>ConvSpark</span></a>
+      <form class="search" role="search" action="../../../en/" method="get">
+        <label class="sr-only" for="q">Search units and conversions</label>
+        <input id="q" name="q" type="search" autocomplete="off" placeholder="Search, for example cm to inches" aria-autocomplete="list" aria-controls="search-results" aria-expanded="false" data-empty="No matches.">
+        <ul id="search-results" class="search-results" role="listbox" hidden></ul>
+      </form>
+      <div class="theme">
+        <button type="button" class="theme-btn" id="theme-button" aria-haspopup="menu" aria-expanded="false" aria-controls="theme-menu" aria-label="Color theme: Auto" data-label-group="Color theme" data-label-auto="Auto" data-label-light="Light" data-label-dark="Dark">
+          <svg class="theme-icon theme-icon-auto" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 0 0 16z" fill="currentColor" stroke="none"/></svg>
+          <svg class="theme-icon theme-icon-light" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4 12H2M22 12h-2M5 5l1.5 1.5M17.5 17.5L19 19M19 5l-1.5 1.5M6.5 17.5L5 19"/></svg>
+          <svg class="theme-icon theme-icon-dark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 14.5A8.5 8.5 0 0 1 9.5 3 7 7 0 1 0 21 14.5z"/></svg>
+        </button>
+        <ul id="theme-menu" class="menu" role="menu" hidden>
+          <li role="none"><button type="button" role="menuitemradio" data-theme-choice="auto" aria-checked="true">Auto</button></li>
+          <li role="none"><button type="button" role="menuitemradio" data-theme-choice="light" aria-checked="false">Light</button></li>
+          <li role="none"><button type="button" role="menuitemradio" data-theme-choice="dark" aria-checked="false">Dark</button></li>
+        </ul>
+      </div>
+      <nav class="lang" aria-label="Language">
+        <button type="button" class="lang-btn" data-lang-button aria-expanded="false" aria-controls="lang-menu">
+          <img class="flag" src="../../../assets/flags/en.svg?v=98a14ce007" alt="" width="20" height="14">
+          <span>English</span>
+        </button>
+        <ul id="lang-menu" class="menu" hidden><li><a href="../../../en/guides/kcal-to-kj/" hreflang="en" lang="en" data-lang="en" aria-current="page"><img class="flag" src="../../../assets/flags/en.svg?v=98a14ce007" alt="" width="20" height="14">English</a></li><li><a href="../../../en-GB/" hreflang="en-GB" lang="en-GB" data-lang="en-GB"><img class="flag" src="../../../assets/flags/en-GB.svg?v=98a14ce007" alt="" width="20" height="14">English (UK)</a></li><li><a href="../../../es/" hreflang="es" lang="es" data-lang="es"><img class="flag" src="../../../assets/flags/es.svg?v=98a14ce007" alt="" width="20" height="14">Español</a></li><li><a href="../../../zh/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh"><img class="flag" src="../../../assets/flags/zh.svg?v=98a14ce007" alt="" width="20" height="14">中文</a></li><li><a href="../../../sv/guider/kcal-till-kj/" hreflang="sv" lang="sv" data-lang="sv"><img class="flag" src="../../../assets/flags/sv.svg?v=98a14ce007" alt="" width="20" height="14">Svenska</a></li><li><a href="../../../no/" hreflang="nb" lang="nb" data-lang="no"><img class="flag" src="../../../assets/flags/no.svg?v=98a14ce007" alt="" width="20" height="14">Norsk</a></li><li><a href="../../../da/" hreflang="da" lang="da" data-lang="da"><img class="flag" src="../../../assets/flags/da.svg?v=98a14ce007" alt="" width="20" height="14">Dansk</a></li><li><a href="../../../cs/" hreflang="cs" lang="cs" data-lang="cs"><img class="flag" src="../../../assets/flags/cs.svg?v=98a14ce007" alt="" width="20" height="14">Čeština</a></li><li><a href="../../../de/" hreflang="de" lang="de" data-lang="de"><img class="flag" src="../../../assets/flags/de.svg?v=98a14ce007" alt="" width="20" height="14">Deutsch</a></li><li><a href="../../../et/" hreflang="et" lang="et" data-lang="et"><img class="flag" src="../../../assets/flags/et.svg?v=98a14ce007" alt="" width="20" height="14">Eesti</a></li><li><a href="../../../fr/" hreflang="fr" lang="fr" data-lang="fr"><img class="flag" src="../../../assets/flags/fr.svg?v=98a14ce007" alt="" width="20" height="14">Français</a></li><li><a href="../../../ha/" hreflang="ha" lang="ha" data-lang="ha"><img class="flag" src="../../../assets/flags/ha.svg?v=98a14ce007" alt="" width="20" height="14">Hausa</a></li><li><a href="../../../id/" hreflang="id" lang="id" data-lang="id"><img class="flag" src="../../../assets/flags/id.svg?v=98a14ce007" alt="" width="20" height="14">Indonesia</a></li><li><a href="../../../it/" hreflang="it" lang="it" data-lang="it"><img class="flag" src="../../../assets/flags/it.svg?v=98a14ce007" alt="" width="20" height="14">Italiano</a></li><li><a href="../../../sw/" hreflang="sw" lang="sw" data-lang="sw"><img class="flag" src="../../../assets/flags/sw.svg?v=98a14ce007" alt="" width="20" height="14">Kiswahili</a></li><li><a href="../../../lv/" hreflang="lv" lang="lv" data-lang="lv"><img class="flag" src="../../../assets/flags/lv.svg?v=98a14ce007" alt="" width="20" height="14">Latviešu</a></li><li><a href="../../../lt/" hreflang="lt" lang="lt" data-lang="lt"><img class="flag" src="../../../assets/flags/lt.svg?v=98a14ce007" alt="" width="20" height="14">Lietuvių</a></li><li><a href="../../../hu/" hreflang="hu" lang="hu" data-lang="hu"><img class="flag" src="../../../assets/flags/hu.svg?v=98a14ce007" alt="" width="20" height="14">Magyar</a></li><li><a href="../../../pcm/" hreflang="pcm" lang="pcm" data-lang="pcm"><img class="flag" src="../../../assets/flags/pcm.svg?v=98a14ce007" alt="" width="20" height="14">Naijá</a></li><li><a href="../../../pl/" hreflang="pl" lang="pl" data-lang="pl"><img class="flag" src="../../../assets/flags/pl.svg?v=98a14ce007" alt="" width="20" height="14">Polski</a></li><li><a href="../../../pt/" hreflang="pt" lang="pt" data-lang="pt"><img class="flag" src="../../../assets/flags/pt.svg?v=98a14ce007" alt="" width="20" height="14">Português</a></li><li><a href="../../../fi/" hreflang="fi" lang="fi" data-lang="fi"><img class="flag" src="../../../assets/flags/fi.svg?v=98a14ce007" alt="" width="20" height="14">Suomi</a></li><li><a href="../../../tl/" hreflang="tl" lang="tl" data-lang="tl"><img class="flag" src="../../../assets/flags/tl.svg?v=98a14ce007" alt="" width="20" height="14">Tagalog</a></li><li><a href="../../../vi/" hreflang="vi" lang="vi" data-lang="vi"><img class="flag" src="../../../assets/flags/vi.svg?v=98a14ce007" alt="" width="20" height="14">Tiếng Việt</a></li><li><a href="../../../tr/" hreflang="tr" lang="tr" data-lang="tr"><img class="flag" src="../../../assets/flags/tr.svg?v=98a14ce007" alt="" width="20" height="14">Türkçe</a></li><li><a href="../../../ru/" hreflang="ru" lang="ru" data-lang="ru"><img class="flag" src="../../../assets/flags/ru.svg?v=98a14ce007" alt="" width="20" height="14">Русский</a></li><li><a href="../../../uk/" hreflang="uk" lang="uk" data-lang="uk"><img class="flag" src="../../../assets/flags/uk.svg?v=98a14ce007" alt="" width="20" height="14">Українська</a></li><li><a href="../../../ur/" hreflang="ur" lang="ur" data-lang="ur"><img class="flag" src="../../../assets/flags/ur.svg?v=98a14ce007" alt="" width="20" height="14">اردو</a></li><li><a href="../../../ar/" hreflang="ar" lang="ar" data-lang="ar"><img class="flag" src="../../../assets/flags/ar.svg?v=98a14ce007" alt="" width="20" height="14">العربية</a></li><li><a href="../../../pnb/" hreflang="pnb" lang="pnb" data-lang="pnb"><img class="flag" src="../../../assets/flags/pnb.svg?v=98a14ce007" alt="" width="20" height="14">پنجابی</a></li><li><a href="../../../fa/" hreflang="fa" lang="fa" data-lang="fa"><img class="flag" src="../../../assets/flags/fa.svg?v=98a14ce007" alt="" width="20" height="14">فارسی</a></li><li><a href="../../../mr/" hreflang="mr" lang="mr" data-lang="mr"><img class="flag" src="../../../assets/flags/mr.svg?v=98a14ce007" alt="" width="20" height="14">मराठी</a></li><li><a href="../../../hi/" hreflang="hi" lang="hi" data-lang="hi"><img class="flag" src="../../../assets/flags/hi.svg?v=98a14ce007" alt="" width="20" height="14">हिन्दी</a></li><li><a href="../../../bn/" hreflang="bn" lang="bn" data-lang="bn"><img class="flag" src="../../../assets/flags/bn.svg?v=98a14ce007" alt="" width="20" height="14">বাংলা</a></li><li><a href="../../../ta/" hreflang="ta" lang="ta" data-lang="ta"><img class="flag" src="../../../assets/flags/ta.svg?v=98a14ce007" alt="" width="20" height="14">தமிழ்</a></li><li><a href="../../../te/" hreflang="te" lang="te" data-lang="te"><img class="flag" src="../../../assets/flags/te.svg?v=98a14ce007" alt="" width="20" height="14">తెలుగు</a></li><li><a href="../../../th/" hreflang="th" lang="th" data-lang="th"><img class="flag" src="../../../assets/flags/th.svg?v=98a14ce007" alt="" width="20" height="14">ไทย</a></li><li><a href="../../../ko/" hreflang="ko" lang="ko" data-lang="ko"><img class="flag" src="../../../assets/flags/ko.svg?v=98a14ce007" alt="" width="20" height="14">한국어</a></li><li><a href="../../../ja/" hreflang="ja" lang="ja" data-lang="ja"><img class="flag" src="../../../assets/flags/ja.svg?v=98a14ce007" alt="" width="20" height="14">日本語</a></li></ul>
+      </nav>
+      <nav class="site-nav" aria-label="ConvSpark"><a href="../../../en/">Converter</a><a href="../../../en/guides/" aria-current="page">Guides</a><a href="../../../en/about/">About</a><a href="../../../en/contact/">Contact</a><a href="../../../en/privacy/">Privacy</a></nav>
+    </header>
+<main id="content">
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../../en/">Home</a></li><li><a href="../../../en/guides/">Guides</a></li><li aria-current="page">How many kilojoules are in a kilocalorie?</li></ol></nav>
+          <article class="guide"><h1>How many kilojoules are in a kilocalorie?</h1>
+          <h2>The packet means the large calorie</h2><p>The small calorie is 4.184 joules. That is the thermochemical calorie the converter uses. A kilocalorie is a thousand of them, 4,184 joules, or 4.184 kilojoules. On a food packet the letters kcal and kJ often sit side by side, and the word calorie there almost always means kilocalorie. One hundred kcal is 418.4 kJ. Two thousand kcal, a round daily figure in older writing, is 8,368 kJ.</p><p>Typing 100 into the small-calorie field when the packet says 100 kcal makes the energy a thousand times too small. Enter 100,000 cal or, more simply, convert kilocalories to kilojoules. 1 kcal × 4.184 = 4.184 kJ. The factor is exact for the definition this site chose. Older calories exist, with other decimals. They do not belong here.</p><p>Kilojoules and kilocalories are energy. Power is how fast that energy is used. A kilowatt-hour is 3.6 megajoules and has another guide. Saying a 500 kcal meal is half a kilowatt-hour is a further sum: 500 × 4.184 = 2,092 kJ, divided by 3,600 is 0.581 kWh. It says something about electricity, not about what the body keeps.</p><h2>Examples</h2><p>A yoghurt says 150 kcal. 150 × 4.184 = 627.6 kJ. If the line below says 628 kJ, the rounding is one joule, not a different food.</p><p>A run that a watch calls 400 kcal is 1,673.6 kJ. The watch guessed from pulse and weight. The conversion is exact. The guess is not.</p><p>A data sheet says 250 kJ per serving and you want to compare it with a book in kcal. 250 / 4.184 = 59.75 kcal. Saying 60 kcal is fair. Saying 250 kcal would be forgetting the thousand.</p><div class="table-wrap"><table><caption>kcal and kJ</caption><thead><tr><th>kcal</th><th>kJ</th></tr></thead><tbody><tr><td>1</td><td>4.184</td></tr><tr><td>100</td><td>418.4</td></tr><tr><td>250</td><td>1,046</td></tr><tr><td>500</td><td>2,092</td></tr><tr><td>2,000</td><td>8,368</td></tr></tbody></table></div><h2>Mistakes</h2><ul><li>Using 4.2 and dropping 0.016 kJ per kcal. On 2,000 kcal that is 32 kJ.</li><li>Reading cal on the packet as the small calorie.</li><li>Mixing in kWh without going through 3.6 MJ.</li><li>Thinking the conversion says what the body absorbs.</li></ul><p>Use 4.184 when you compare two packets. Round to whole kilojoules on the shelf and keep a decimal only when two products sit close. The energy in the number is not the benefit in the meal.</p><h2>Two lines on the same packet</h2><p>Most European packets print both kJ and kcal on the same line. You should be able to divide by 4.184 and land on the other figure, within rounding. 840 kJ divided by 4.184 is 200.8 kcal. If the packet says 201 kcal it is the same food. If it says 840 kcal the printer swapped the unit and the energy is 4.184 times too high. That error shows up on imported goods and is worth spotting before you compare two breakfasts. A drink at 180 kJ is 43 kcal. A bun at 1,200 kJ is 287 kcal. Add a day&#39;s food in one unit. Adding 180 and 287 as if both were kcal gives 467 and misses that the first figure was kilojoules. The total then looks like a light breakfast and is not.</p><p>A day of 2,200 kcal is 9,205 kJ. A day of 1,800 kcal is 7,531 kJ. The gap, 400 kcal, is 1,674 kJ, about a solid lunch, not a biscuit. When an app shows one unit and a packet shows the other, move everything into kJ or everything into kcal before you subtract. Subtracting 400 from 7,531 as if they were the same unit produces a number that means nothing. 4.184 is the factor. 4.2 is fine in your head. Over a week of 14,000 kcal the gap between 4.184 and 4.2 is about 224 kJ, a small piece of fruit, so the head may use 4.2 and the spreadsheet should use 4.184.</p>
+          <h2>Convert it on ConvSpark</h2>
+          <p class="pills"><a href="../../../en/cal-to-j/">calorie to joule</a><a href="../../../en/j-to-kj/">joule to kilojoule</a></p>
+          </article>
+</main>
+<footer class="footer">
+      <nav aria-label="ConvSpark">
+        <a href="../../../en/">Converter</a><a href="../../../en/guides/" aria-current="page">Guides</a><a href="../../../en/about/">About</a><a href="../../../en/contact/">Contact</a><a href="../../../en/privacy/">Privacy</a>
+        <a href="mailto:privacy@convspark.com">privacy@convspark.com</a>
+        <a id="report-problem" href="mailto:error@convspark.com" data-subject="Problem report convspark: " data-prompt="Please describe the problem. What happened, and what did you expect?">Report a problem</a>
+        <button type="button" class="text-link" id="cookie-settings">Cookie settings</button>
+      </nav>
+      <p>ConvSpark runs entirely in your browser.</p>
+    </footer>
+</div>
+<script src="../../../assets/config.js?v=98a14ce007"></script>
+<script src="../../../assets/consent.js?v=98a14ce007"></script>
+<script src="../../../assets/suggest.js?v=98a14ce007"></script>
+<script type="module" src="../../../assets/app.js?v=98a14ce007"></script>
+</body>
+</html>
