@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="sv" dir="ltr" data-lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta id="theme-color" name="theme-color" content="#f3efe6">
+<meta id="color-scheme" name="color-scheme" content="light dark">
+<script>
+(function () {
+  var mode = "auto";
+  try {
+    var stored = localStorage.getItem("convspark.theme");
+    if (stored === "light" || stored === "dark" || stored === "auto") mode = stored;
+  } catch (e) {}
+  var root = document.documentElement;
+  root.setAttribute("data-theme", mode);
+  var dark = mode === "dark" || (mode !== "light" && window.matchMedia("(prefers-color-scheme: dark)").matches);
+  root.style.colorScheme = dark ? "dark" : "light";
+  var theme = document.getElementById("theme-color");
+  if (theme) theme.setAttribute("content", dark ? "#141311" : "#f3efe6");
+  var scheme = document.getElementById("color-scheme");
+  if (scheme) scheme.setAttribute("content", mode === "auto" ? "light dark" : (dark ? "dark" : "light"));
+})();
+</script>
+<title>Hur många meter är en fot? – ConvSpark</title>
+<meta name="description" content="En fot är exakt 0,3048 meter. Tre fot är en yard, 0,9144 m.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://convspark.com/sv/guider/fot-till-meter/">
+<link rel="alternate" hreflang="en" href="https://convspark.com/en/guides/foot-to-metre/">
+<link rel="alternate" hreflang="sv" href="https://convspark.com/sv/guider/fot-till-meter/">
+<link rel="alternate" hreflang="x-default" href="https://convspark.com/en/guides/foot-to-metre/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ConvSpark">
+<meta property="og:title" content="Hur många meter är en fot? – ConvSpark">
+<meta property="og:description" content="En fot är exakt 0,3048 meter. Tre fot är en yard, 0,9144 m.">
+<meta property="og:url" content="https://convspark.com/sv/guider/fot-till-meter/">
+<meta property="og:locale" content="sv_SE">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Hur många meter är en fot? – ConvSpark">
+<meta name="twitter:description" content="En fot är exakt 0,3048 meter. Tre fot är en yard, 0,9144 m.">
+<link rel="icon" href="../../../assets/favicon.svg?v=98a14ce007" type="image/svg+xml">
+<link rel="manifest" href="../../../manifest.webmanifest">
+<link rel="stylesheet" href="../../../assets/style.css?v=98a14ce007">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5635643956039757" crossorigin="anonymous"></script>
+<script>try{if(localStorage.getItem("convspark.consent"))document.documentElement.classList.add("consent-known");}catch(e){}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Start","item":"https://convspark.com/sv/"},{"@type":"ListItem","position":2,"name":"Guider","item":"https://convspark.com/sv/guider/"},{"@type":"ListItem","position":3,"name":"Hur många meter är en fot?","item":"https://convspark.com/sv/guider/fot-till-meter/"}]}]}</script>
+</head>
+<body data-lang="sv" data-root="../" data-search="../search.json">
+<a class="skip" href="#content">Hoppa till innehållet</a>
+<div class="wrap">
+<aside id="suggest" class="banner" hidden>
+      <p id="suggest-text"></p>
+      <div class="banner-actions">
+        <button type="button" class="btn primary" id="suggest-yes"></button>
+        <button type="button" class="btn ghost" id="suggest-no"></button>
+      </div>
+    </aside>
+    <section id="consent" class="banner" aria-labelledby="consent-title">
+      <h2 id="consent-title">Kakor och lagring</h2>
+      <p>ConvSpark sätter inga egna kakor. Analys laddas bara efter att du har tillåtit den. Googles annonsskript kan laddas på svenska och engelska sidor, utom integritetssidan. Personanpassade annonser styrs av Googles samtyckesmeddelande. Språk, tema och det här valet sparas i localStorage på den här enheten.</p>
+      <div class="banner-actions">
+        <button type="button" class="btn primary" id="consent-accept">Acceptera alla</button>
+        <button type="button" class="btn ghost" id="consent-necessary">Endast nödvändiga</button>
+        <button type="button" class="btn ghost" id="consent-settings" aria-expanded="false" aria-controls="consent-panel">Inställningar</button>
+      </div>
+      <div id="consent-panel" hidden>
+        <div class="checks">
+          <label><input type="checkbox" checked disabled> <span><strong>Nödvändiga</strong><br><span class="hint">Sparar det här valet och ditt språk i localStorage på enheten. Alltid på.</span></span></label>
+          <label><input type="checkbox" id="consent-ads"> <span><strong>Annonser</strong><br><span class="hint">Egna annonsytor är avstängda. Googles samtyckesmeddelande styr personanpassade annonser.</span></span></label>
+          <label><input type="checkbox" id="consent-analytics"> <span><strong>Analys</strong><br><span class="hint">Cloudflare Web Analytics. Skriptet laddas bara om du tillåter analys, och bara på convspark.com.</span></span></label>
+        </div>
+        <p><button type="button" class="btn primary" id="consent-save">Spara val</button></p>
+      </div>
+    </section>
+<header class="top">
+      <a class="brand" href="../../../sv/"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+  <rect x="1" y="1" width="30" height="30" rx="8" fill="currentColor"/>
+  <path d="M7 18h5.2l1.6-4 2.7 7 1.7-4H25" fill="none" stroke="#fff7ef" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="23.5" cy="9" r="1.6" fill="#ffb089"/>
+</svg><span>ConvSpark</span></a>
+      <form class="search" role="search" action="../../../sv/" method="get">
+        <label class="sr-only" for="q">Sök enheter och omvandlingar</label>
+        <input id="q" name="q" type="search" autocomplete="off" placeholder="Sök, till exempel cm till tum" aria-autocomplete="list" aria-controls="search-results" aria-expanded="false" data-empty="Inga träffar.">
+        <ul id="search-results" class="search-results" role="listbox" hidden></ul>
+      </form>
+      <div class="theme">
+        <button type="button" class="theme-btn" id="theme-button" aria-haspopup="menu" aria-expanded="false" aria-controls="theme-menu" aria-label="Färgläge: Auto" data-label-group="Färgläge" data-label-auto="Auto" data-label-light="Ljust" data-label-dark="Mörkt">
+          <svg class="theme-icon theme-icon-auto" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 0 0 16z" fill="currentColor" stroke="none"/></svg>
+          <svg class="theme-icon theme-icon-light" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4 12H2M22 12h-2M5 5l1.5 1.5M17.5 17.5L19 19M19 5l-1.5 1.5M6.5 17.5L5 19"/></svg>
+          <svg class="theme-icon theme-icon-dark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 14.5A8.5 8.5 0 0 1 9.5 3 7 7 0 1 0 21 14.5z"/></svg>
+        </button>
+        <ul id="theme-menu" class="menu" role="menu" hidden>
+          <li role="none"><button type="button" role="menuitemradio" data-theme-choice="auto" aria-checked="true">Auto</button></li>
+          <li role="none"><button type="button" role="menuitemradio" data-theme-choice="light" aria-checked="false">Ljust</button></li>
+          <li role="none"><button type="button" role="menuitemradio" data-theme-choice="dark" aria-checked="false">Mörkt</button></li>
+        </ul>
+      </div>
+      <nav class="lang" aria-label="Språk">
+        <button type="button" class="lang-btn" data-lang-button aria-expanded="false" aria-controls="lang-menu">
+          <img class="flag" src="../../../assets/flags/sv.svg?v=98a14ce007" alt="" width="20" height="14">
+          <span>Svenska</span>
+        </button>
+        <ul id="lang-menu" class="menu" hidden><li><a href="../../../en/guides/foot-to-metre/" hreflang="en" lang="en" data-lang="en"><img class="flag" src="../../../assets/flags/en.svg?v=98a14ce007" alt="" width="20" height="14">English</a></li><li><a href="../../../en-GB/" hreflang="en-GB" lang="en-GB" data-lang="en-GB"><img class="flag" src="../../../assets/flags/en-GB.svg?v=98a14ce007" alt="" width="20" height="14">English (UK)</a></li><li><a href="../../../es/" hreflang="es" lang="es" data-lang="es"><img class="flag" src="../../../assets/flags/es.svg?v=98a14ce007" alt="" width="20" height="14">Español</a></li><li><a href="../../../zh/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh"><img class="flag" src="../../../assets/flags/zh.svg?v=98a14ce007" alt="" width="20" height="14">中文</a></li><li><a href="../../../sv/guider/fot-till-meter/" hreflang="sv" lang="sv" data-lang="sv" aria-current="page"><img class="flag" src="../../../assets/flags/sv.svg?v=98a14ce007" alt="" width="20" height="14">Svenska</a></li><li><a href="../../../no/" hreflang="nb" lang="nb" data-lang="no"><img class="flag" src="../../../assets/flags/no.svg?v=98a14ce007" alt="" width="20" height="14">Norsk</a></li><li><a href="../../../da/" hreflang="da" lang="da" data-lang="da"><img class="flag" src="../../../assets/flags/da.svg?v=98a14ce007" alt="" width="20" height="14">Dansk</a></li><li><a href="../../../cs/" hreflang="cs" lang="cs" data-lang="cs"><img class="flag" src="../../../assets/flags/cs.svg?v=98a14ce007" alt="" width="20" height="14">Čeština</a></li><li><a href="../../../de/" hreflang="de" lang="de" data-lang="de"><img class="flag" src="../../../assets/flags/de.svg?v=98a14ce007" alt="" width="20" height="14">Deutsch</a></li><li><a href="../../../et/" hreflang="et" lang="et" data-lang="et"><img class="flag" src="../../../assets/flags/et.svg?v=98a14ce007" alt="" width="20" height="14">Eesti</a></li><li><a href="../../../fr/" hreflang="fr" lang="fr" data-lang="fr"><img class="flag" src="../../../assets/flags/fr.svg?v=98a14ce007" alt="" width="20" height="14">Français</a></li><li><a href="../../../ha/" hreflang="ha" lang="ha" data-lang="ha"><img class="flag" src="../../../assets/flags/ha.svg?v=98a14ce007" alt="" width="20" height="14">Hausa</a></li><li><a href="../../../id/" hreflang="id" lang="id" data-lang="id"><img class="flag" src="../../../assets/flags/id.svg?v=98a14ce007" alt="" width="20" height="14">Indonesia</a></li><li><a href="../../../it/" hreflang="it" lang="it" data-lang="it"><img class="flag" src="../../../assets/flags/it.svg?v=98a14ce007" alt="" width="20" height="14">Italiano</a></li><li><a href="../../../sw/" hreflang="sw" lang="sw" data-lang="sw"><img class="flag" src="../../../assets/flags/sw.svg?v=98a14ce007" alt="" width="20" height="14">Kiswahili</a></li><li><a href="../../../lv/" hreflang="lv" lang="lv" data-lang="lv"><img class="flag" src="../../../assets/flags/lv.svg?v=98a14ce007" alt="" width="20" height="14">Latviešu</a></li><li><a href="../../../lt/" hreflang="lt" lang="lt" data-lang="lt"><img class="flag" src="../../../assets/flags/lt.svg?v=98a14ce007" alt="" width="20" height="14">Lietuvių</a></li><li><a href="../../../hu/" hreflang="hu" lang="hu" data-lang="hu"><img class="flag" src="../../../assets/flags/hu.svg?v=98a14ce007" alt="" width="20" height="14">Magyar</a></li><li><a href="../../../pcm/" hreflang="pcm" lang="pcm" data-lang="pcm"><img class="flag" src="../../../assets/flags/pcm.svg?v=98a14ce007" alt="" width="20" height="14">Naijá</a></li><li><a href="../../../pl/" hreflang="pl" lang="pl" data-lang="pl"><img class="flag" src="../../../assets/flags/pl.svg?v=98a14ce007" alt="" width="20" height="14">Polski</a></li><li><a href="../../../pt/" hreflang="pt" lang="pt" data-lang="pt"><img class="flag" src="../../../assets/flags/pt.svg?v=98a14ce007" alt="" width="20" height="14">Português</a></li><li><a href="../../../fi/" hreflang="fi" lang="fi" data-lang="fi"><img class="flag" src="../../../assets/flags/fi.svg?v=98a14ce007" alt="" width="20" height="14">Suomi</a></li><li><a href="../../../tl/" hreflang="tl" lang="tl" data-lang="tl"><img class="flag" src="../../../assets/flags/tl.svg?v=98a14ce007" alt="" width="20" height="14">Tagalog</a></li><li><a href="../../../vi/" hreflang="vi" lang="vi" data-lang="vi"><img class="flag" src="../../../assets/flags/vi.svg?v=98a14ce007" alt="" width="20" height="14">Tiếng Việt</a></li><li><a href="../../../tr/" hreflang="tr" lang="tr" data-lang="tr"><img class="flag" src="../../../assets/flags/tr.svg?v=98a14ce007" alt="" width="20" height="14">Türkçe</a></li><li><a href="../../../ru/" hreflang="ru" lang="ru" data-lang="ru"><img class="flag" src="../../../assets/flags/ru.svg?v=98a14ce007" alt="" width="20" height="14">Русский</a></li><li><a href="../../../uk/" hreflang="uk" lang="uk" data-lang="uk"><img class="flag" src="../../../assets/flags/uk.svg?v=98a14ce007" alt="" width="20" height="14">Українська</a></li><li><a href="../../../ur/" hreflang="ur" lang="ur" data-lang="ur"><img class="flag" src="../../../assets/flags/ur.svg?v=98a14ce007" alt="" width="20" height="14">اردو</a></li><li><a href="../../../ar/" hreflang="ar" lang="ar" data-lang="ar"><img class="flag" src="../../../assets/flags/ar.svg?v=98a14ce007" alt="" width="20" height="14">العربية</a></li><li><a href="../../../pnb/" hreflang="pnb" lang="pnb" data-lang="pnb"><img class="flag" src="../../../assets/flags/pnb.svg?v=98a14ce007" alt="" width="20" height="14">پنجابی</a></li><li><a href="../../../fa/" hreflang="fa" lang="fa" data-lang="fa"><img class="flag" src="../../../assets/flags/fa.svg?v=98a14ce007" alt="" width="20" height="14">فارسی</a></li><li><a href="../../../mr/" hreflang="mr" lang="mr" data-lang="mr"><img class="flag" src="../../../assets/flags/mr.svg?v=98a14ce007" alt="" width="20" height="14">मराठी</a></li><li><a href="../../../hi/" hreflang="hi" lang="hi" data-lang="hi"><img class="flag" src="../../../assets/flags/hi.svg?v=98a14ce007" alt="" width="20" height="14">हिन्दी</a></li><li><a href="../../../bn/" hreflang="bn" lang="bn" data-lang="bn"><img class="flag" src="../../../assets/flags/bn.svg?v=98a14ce007" alt="" width="20" height="14">বাংলা</a></li><li><a href="../../../ta/" hreflang="ta" lang="ta" data-lang="ta"><img class="flag" src="../../../assets/flags/ta.svg?v=98a14ce007" alt="" width="20" height="14">தமிழ்</a></li><li><a href="../../../te/" hreflang="te" lang="te" data-lang="te"><img class="flag" src="../../../assets/flags/te.svg?v=98a14ce007" alt="" width="20" height="14">తెలుగు</a></li><li><a href="../../../th/" hreflang="th" lang="th" data-lang="th"><img class="flag" src="../../../assets/flags/th.svg?v=98a14ce007" alt="" width="20" height="14">ไทย</a></li><li><a href="../../../ko/" hreflang="ko" lang="ko" data-lang="ko"><img class="flag" src="../../../assets/flags/ko.svg?v=98a14ce007" alt="" width="20" height="14">한국어</a></li><li><a href="../../../ja/" hreflang="ja" lang="ja" data-lang="ja"><img class="flag" src="../../../assets/flags/ja.svg?v=98a14ce007" alt="" width="20" height="14">日本語</a></li></ul>
+      </nav>
+      <nav class="site-nav" aria-label="ConvSpark"><a href="../../../sv/">Omvandlare</a><a href="../../../sv/guider/" aria-current="page">Guider</a><a href="../../../sv/om/">Om sidan</a><a href="../../../sv/kontakt/">Kontakt</a><a href="../../../sv/integritet/">Integritet</a></nav>
+    </header>
+<main id="content">
+<nav class="crumbs" aria-label="Brödsmulor"><ol><li><a href="../../../sv/">Start</a></li><li><a href="../../../sv/guider/">Guider</a></li><li aria-current="page">Hur många meter är en fot?</li></ol></nav>
+          <article class="guide"><h1>Hur många meter är en fot?</h1>
+          <h2>Fot, inte ungefär 30 centimeter</h2><p>Den internationella foten är exakt 0,3048 meter, eller 30,48 centimeter. Den är tolv internationella tum, och varje tum är 2,54 cm, så 12 × 2,54 = 30,48 utan rest. Tre fot är en yard, 0,9144 m. Säger du att en fot är 30 cm har du tappat 4,8 mm. På en tio fots vägg är det 4,8 cm, en list som inte möter hörnet.</p><p>Fot används fortfarande i takhöjd, båtlängd, flyghöjd i en del länder och i amerikanska byggbeskrivningar. I Sverige är meter och centimeter det som står på ritningen. Omvandlingen är till för att läsa den utländska siffran en gång, inte för att tänka i fot resten av dagen.</p><p>Fot och kvadratfot är olika frågor. En sida på 10 fot är 3,048 m. En yta på 10 fot gånger 10 fot är 100 kvadratfot, ungefär 9,29 kvadratmeter, inte 3 meter något. Längdgångern och ytfaktorn får inte bytas. Den här guiden är bara längden.</p><h2>Tal att ha i huvudet och tal att räkna med</h2><p>1 fot = 0,3048 m. 3 fot = 0,9144 m. 6 fot = 1,8288 m, en vanlig kroppslängd i engelska mått. 10 fot = 3,048 m. 50 fot = 15,24 m. 100 fot = 30,48 m. För en person räcker två decimaler i meter, eller hela centimeter. För en bro eller en mast, behåll centimetern.</p><p>Åt andra hållet är en meter 3,28084 fot. 2 meter är 6,56168 fot. En takhöjd på 2,40 m är 7,874 fot, alltså 7 fot och 0,874 × 12 = 10,5 tum. Att säga 8 fot är 2,44 m, fyra centimeter för högt. I en dörröppning är de fyra centimetrarna skillnaden mellan att gå rak och att luta sig.</p><div class="table-wrap"><table><caption>Fot och meter</caption><thead><tr><th>Fot</th><th>Meter</th><th>Centimeter</th></tr></thead><tbody><tr><td>1</td><td>0,3048</td><td>30,48</td></tr><tr><td>3</td><td>0,9144</td><td>91,44</td></tr><tr><td>6</td><td>1,8288</td><td>182,88</td></tr><tr><td>10</td><td>3,048</td><td>304,8</td></tr><tr><td>100</td><td>30,48</td><td>3 048</td></tr></tbody></table></div><h2>Exempel</h2><p>En båt annonseras som 28 fot. 28 × 0,3048 = 8,534 m. Det är skrovlängden i den enhet annonsen valde, inte nödvändigtvis längden över allt enligt en svensk mäklare. Jämför samma definition, inte bara talet.</p><p>En takhöjd är 8 fot. 8 × 0,3048 = 2,438 m. En svensk våning med 2,40 i tak är alltså något lägre. En bokhylla på 240 cm går inte in utan att sågas.</p><p>Någon säger 5 fot 11 tum. Fem fot är 1,524 m och elva tum är 0,2794 m. Summan är 1,8034 m, eller 180 cm. Att läsa 5,11 fot som ett decimaltal ger 1,558 m och en person som plötsligt blivit 25 cm kortare.</p><h2>Fel</h2><ul><li>Att ta 30 cm per fot. Felet är 4,8 mm per fot.</li><li>Att skriva fot och tum som ett decimaltal. 5 fot 10 tum är inte 5,10 fot.</li><li>Att använda fotfaktorn på en yta.</li><li>Att blanda survey foot och internationell fot. Skillnaden är liten, men på en lång kartering finns den. Sajten använder 0,3048 m.</li></ul><p>Mät i den enhet ritningen redan använder och översätt en gång på slutet. Att byta varje delmått och avrunda däremellan bygger ett snett rum. För en människa räcker centimeter. För ett passningsmått, stanna i millimeter.</p><h2>Fot och tum i samma mått</h2><p>Byggbeskrivningar skriver sällan bara fot. 9 fot är 2,7432 m och 6 tum är 0,1524 m, tillsammans 2,8956 m. Avrunda till 2,90 m om du ska köpa en list, och såga efter millimetern om listen ska in i ett spår. Gör du om 9,6 fot i stället har du räknat 2,926 m och köpt tre centimeter för mycket. Skriv alltid fot och tum som två tal. En höjd på 7 fot 2 tum är 2,184 m. En person på 188 cm är 6 fot 2 tum, inte 6,2 fot. 6,2 fot vore 1,890 m, två millimeter mer, vilket råkar ligga nära, men 6 fot 10 tum är inte 6,10 fot. 6,10 fot är 1,859 m, medan 6 fot 10 tum är 2,083 m. Decimalpunkten är inte ett skiljetecken mellan fot och tum.</p>
+          <h2>Räkna om på ConvSpark</h2>
+          <p class="pills"><a href="../../../sv/fot-till-m/">fot till meter</a></p>
+          </article>
+</main>
+<footer class="footer">
+      <nav aria-label="ConvSpark">
+        <a href="../../../sv/">Omvandlare</a><a href="../../../sv/guider/" aria-current="page">Guider</a><a href="../../../sv/om/">Om sidan</a><a href="../../../sv/kontakt/">Kontakt</a><a href="../../../sv/integritet/">Integritet</a>
+        <a href="mailto:privacy@convspark.com">privacy@convspark.com</a>
+        <a id="report-problem" href="mailto:error@convspark.com" data-subject="Felanmälan convspark: " data-prompt="Beskriv felet här. Vad hände, och vad förväntade du dig?">Rapportera ett fel</a>
+        <button type="button" class="text-link" id="cookie-settings">Cookie-inställningar</button>
+      </nav>
+      <p>ConvSpark körs helt i din webbläsare.</p>
+    </footer>
+</div>
+<script src="../../../assets/config.js?v=98a14ce007"></script>
+<script src="../../../assets/consent.js?v=98a14ce007"></script>
+<script src="../../../assets/suggest.js?v=98a14ce007"></script>
+<script type="module" src="../../../assets/app.js?v=98a14ce007"></script>
+</body>
+</html>

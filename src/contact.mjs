@@ -6,22 +6,22 @@ export const CONTACT = {
     name: "Kontakt",
     slug: "kontakt",
     title: "Kontakt",
-    description: "Skriv till ConvSpark på privacy@convspark.com. Sidan har ingen blankett och inga personuppgifter.",
+    description: "Skriv till ConvSpark på error@convspark.com. Sidan har ingen blankett och inga personuppgifter.",
     paras: [
       "ConvSpark är en enhetsomvandlare på convspark.com. Det finns inget konto, ingen supportkö och ingen blankett på den här sidan.",
-      "Frågor om sajten och om personuppgifter skickas till privacy@convspark.com. Det är den enda adressen här.",
-      "Vad som sparas i webbläsaren, och hur annonser och analys beskrivs, står på sidan Integritet. Hur omräkningen fungerar står på Om sidan."
+      "Allmänna frågor om sajten skickas till error@convspark.com.",
+      "Frågor om personuppgifter skickas till privacy@convspark.com. Den adressen står också på sidan Integritet."
     ]
   },
   en: {
     name: "Contact",
     slug: "contact",
     title: "Contact",
-    description: "Write to ConvSpark at privacy@convspark.com. This page has no form and no personal data.",
+    description: "Write to ConvSpark at error@convspark.com. This page has no form and no personal data.",
     paras: [
       "ConvSpark is a unit converter at convspark.com. There is no account, no support queue and no form on this page.",
-      "Questions about the site and about personal data go to privacy@convspark.com. That is the only address here.",
-      "What is stored in the browser, and how ads and analytics are described, is on the Privacy page. How the conversion works is on the About page."
+      "General questions about the site go to error@convspark.com.",
+      "Questions about personal data go to privacy@convspark.com. That address is also on the Privacy page."
     ]
   },
   es: {

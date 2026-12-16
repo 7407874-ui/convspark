@@ -110,7 +110,8 @@ test("hreflang, canonical and sitemap stay consistent", () => {
     const lang = pageLang(file);
     if (INDEXED_LANGS.includes(lang)) {
       assert.match(html, /<meta name="robots" content="index,follow">/, rel(file));
-      assert.deepEqual(alternates, indexedHreflang, rel(file));
+      const guideOnly = rel(file).includes("/guides/") || rel(file).includes("/guider/");
+      assert.deepEqual(alternates, guideOnly ? ["en", "sv", "x-default"] : indexedHreflang, rel(file));
     } else {
       assert.match(html, /<meta name="robots" content="noindex,follow">/, rel(file));
       assert.deepEqual(alternates, [], rel(file));
@@ -169,14 +170,19 @@ test("hreflang, canonical and sitemap stay consistent", () => {
   assert.equal(existsSync(join(root, "en", "contact", "index.html")), true);
   assert.equal(existsSync(join(root, "sv", "kontakt", "index.html")), true);
   const enContact = readFileSync(join(root, "en", "contact", "index.html"), "utf8");
-  assert.match(enContact, /mailto:privacy@convspark.com/);
+  assert.match(enContact, /mailto:error@convspark.com/);
+  assert.match(enPolicy, /mailto:error@convspark.com/);
+  assert.match(enPolicy, /mailto:privacy@convspark.com/);
   assert.equal(enContact.includes("Fredrik"), false);
   assert.equal(readFileSync(join(root, "en", "about", "index.html"), "utf8").includes("Fredrik"), false);
   const svHome = readFileSync(join(root, "sv", "index.html"), "utf8");
   assert.match(svHome, /class="site-nav"/);
+  assert.match(svHome, /href="\.\.\/sv\/"/);
+  assert.match(svHome, /href="\.\.\/sv\/guider\/"/);
   assert.match(svHome, /href="\.\.\/sv\/om\/"/);
   assert.match(svHome, /href="\.\.\/sv\/kontakt\/"/);
   assert.match(svHome, /href="\.\.\/sv\/integritet\/"/);
+  assert.match(svHome, /Omvandlare/);
   assert.equal(readFileSync(join(root, "ads.txt"), "utf8"), "google.com, pub-5635643956039757, DIRECT, f08c47fec0942fa0\n");
   assert.equal(readFileSync(join(root, "es", "index.html"), "utf8").includes("adsbygoogle"), false);
   assert.equal(readFileSync(join(root, "zh", "index.html"), "utf8").includes("adsbygoogle"), false);
